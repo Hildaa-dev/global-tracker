@@ -135,3 +135,36 @@ app.addEventListener("change",e=>{if(guideChange(e)||careerLabChange(e)||practic
 app.addEventListener("input",e=>{if(practiceInput(e))return;const d=e.target.dataset;if(d.weekField){getWeek()[d.weekField]=e.target.value;save(false)}else if(d.roleField&&e.target.tagName==="TEXTAREA"){roleBy(state.selectedRole)[d.roleField]=e.target.value;save(false)}});
 save(false);
 render();
+
+
+// GLOBAL_TRACK_COLLAPSIBLE_NAV_V1
+(function(){
+ const sidebar=document.getElementById("gt-sidebar"),toggle=document.getElementById("gt-sidebar-toggle"),close=document.getElementById("gt-sidebar-close"),backdrop=document.getElementById("gt-sidebar-backdrop"),main=document.querySelector("main");
+ if(!sidebar||!toggle||!close||!backdrop||!main)return;
+ const narrow=window.matchMedia("(max-width: 1024px)"),key="gt-sidebar-collapsed-v1";
+ let compact=false,drawer=false;
+ try{compact=localStorage.getItem(key)==="1"}catch{}
+ function sync(){
+  const mobile=narrow.matches,open=mobile?drawer:!compact;
+  document.body.classList.toggle("gt-nav-hidden",!mobile&&compact);
+  document.body.classList.toggle("gt-nav-drawer",mobile&&drawer);
+  sidebar.inert=!open;sidebar.setAttribute("aria-hidden",String(!open));
+  if(mobile&&open){sidebar.setAttribute("role","dialog");sidebar.setAttribute("aria-modal","true")}else{sidebar.removeAttribute("role");sidebar.removeAttribute("aria-modal")}
+  main.inert=mobile&&drawer;
+  backdrop.hidden=!(mobile&&drawer);
+  toggle.setAttribute("aria-expanded",String(open));toggle.setAttribute("aria-label",open?"Tutup navigasi":"Buka navigasi");toggle.title=open?"Tutup navigasi":"Buka navigasi";
+ }
+ function closeDrawer(focus=true){if(!drawer)return;drawer=false;sync();if(focus)toggle.focus()}
+ toggle.addEventListener("click",()=>{if(narrow.matches){drawer=!drawer;sync();if(drawer)close.focus();else toggle.focus()}else{compact=!compact;try{localStorage.setItem(key,compact?"1":"0")}catch{}sync()}});
+ close.addEventListener("click",()=>{if(narrow.matches)closeDrawer();else{compact=true;try{localStorage.setItem(key,"1")}catch{}sync();toggle.focus()}});
+ backdrop.addEventListener("click",()=>closeDrawer());
+ sidebar.addEventListener("click",e=>{if(!drawer)return;const b=e.target.closest("button[data-tab],#toolsOpen,#backup");if(b)closeDrawer(b.id!=="toolsOpen"&&b.id!=="backup")});
+ document.addEventListener("keydown",e=>{
+  if(!drawer)return;
+  if(e.key==="Escape"){e.preventDefault();closeDrawer();return}
+  if(e.key==="Tab"){const nodes=[...sidebar.querySelectorAll("button:not([disabled])")].filter(b=>b.getClientRects().length);if(!nodes.length)return;const first=nodes[0],last=nodes[nodes.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}
+ });
+ const changed=()=>{drawer=false;sync()};
+ if(narrow.addEventListener)narrow.addEventListener("change",changed);else narrow.addListener(changed);
+ sync();
+})();

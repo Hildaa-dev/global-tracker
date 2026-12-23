@@ -108,3 +108,47 @@ main{margin-left:248px}
  .sidebar nav .side-link{font-size:11px}
 }
 @media(prefers-reduced-transparency:reduce){.sidebar,.tools-menu{background:#f4f9fc}}
+
+
+/* GLOBAL_TRACK_COLLAPSIBLE_NAV_V1 · sidebar / mobile drawer */
+.gt-sidebar-toggle,.gt-sidebar-close{display:grid;place-items:center;width:40px;height:40px;flex:0 0 40px;border-radius:13px;border:1px solid #fff;background:linear-gradient(145deg,#ffffffd9,#e5f1f5c9);color:#275c60;box-shadow:0 3px 10px #244a5a13;cursor:pointer}
+.gt-sidebar-toggle:hover,.gt-sidebar-close:hover{background:#fff}
+.gt-sidebar-toggle:focus-visible,.gt-sidebar-close:focus-visible{outline:2px solid #328d7e;outline-offset:2px}
+.gt-sidebar-toggle svg,.gt-sidebar-close svg{width:21px;height:21px}
+.gt-topbar-start{display:flex;align-items:center;gap:13px;min-width:0}
+.gt-topbar-start .breadcrumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gt-sidebar-close{display:none;align-self:flex-end;margin-bottom:10px}
+.gt-sidebar-backdrop[hidden]{display:none!important}
+.gt-sidebar-backdrop{position:fixed;inset:0;background:#17343d55;border:0;border-radius:0;z-index:30;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.topbar{position:sticky;top:0;z-index:12}
+.practice-timer{top:78px}
+@media(min-width:1025px){
+ .sidebar,main{transition:transform .19s ease,margin-left .19s ease}
+ body.gt-nav-hidden .sidebar{transform:translateX(-105%);visibility:hidden;pointer-events:none}
+ body.gt-nav-hidden main{margin-left:0}
+}
+@media(max-width:1024px){
+ main{margin:0;padding-bottom:env(safe-area-inset-bottom,0px)}
+ body .sidebar{position:fixed;inset:0 auto 0 0;width:min(320px,85vw);max-width:none;height:100%;height:100dvh;margin:0;padding:calc(18px + env(safe-area-inset-top,0px)) 16px calc(18px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;border-radius:0 23px 23px 0;border:1px solid #fff;background:linear-gradient(150deg,#f8fdfd,#e4f0f3);box-shadow:10px 0 50px #17343d30;z-index:31;transform:translateX(-105%);visibility:hidden;pointer-events:none;transition:transform .19s ease}
+ body.gt-nav-drawer .sidebar{transform:translateX(0);visibility:visible;pointer-events:auto}
+ body.gt-nav-drawer{overflow:hidden}
+ body .sidebar .brand{display:flex;margin:0 6px 32px}
+ body .sidebar .brand small,body .sidebar .sidebar-bottom,body .side-section-caption{display:block}
+ body .sidebar nav{display:flex;flex-direction:column;gap:6px;align-items:stretch}
+ body .sidebar nav .side-link{min-height:48px;flex-direction:row;justify-content:flex-start;align-items:center;padding:10px 12px;gap:11px;font-size:14px;text-align:left;white-space:normal}
+ body .sidebar .launcher-copy{display:grid;flex:1}
+ body .sidebar .launcher-extra{display:block}
+ body .sidebar .launcher-copy small:not([hidden]){display:block}
+ .gt-sidebar-close{display:grid}
+ .topbar{height:58px;padding:0 13px}
+ .practice-timer{top:69px}
+}
+@media(max-width:480px){.gt-topbar-start{gap:8px}.gt-sidebar-toggle{width:36px;height:36px;flex-basis:36px}.topbar .saved{font-size:10px;max-width:95px;text-align:right}.topbar .breadcrumb{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.sidebar,main{transition:none!important}}
+.gt42-plan{display:flex;flex-direction:column;gap:13px}
+.gt42-plan h2,.gt42-plan h3,.gt42-plan p{margin:0}
+.gt42-plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px}
+.gt42-plan-item{display:flex;flex-direction:column;gap:8px;border:1px solid #fff;border-radius:14px;padding:12px;background:#ffffffa3;min-width:0}
+.gt42-plan-item button{align-self:flex-start;margin-top:auto}
+.gt42-plan .row,.gt42-pager{flex-wrap:wrap;gap:10px}
+.gt42-pager{justify-content:center;margin-top:15px}
