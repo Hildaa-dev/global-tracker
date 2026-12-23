@@ -1,0 +1,118 @@
+/* Global Track: an original glossy glass interface, inspired by the feel of modern mobile UI. */
+:root{
+  --bg:#edf3f7;--paper:rgba(255,255,255,.78);--ink:#192e3b;--muted:#536a77;
+  --border:rgba(119,151,164,.22);--teal:#176c66;--teal-dark:#0f504e;--mint:#e0f4ee;
+  --blue:#405f9f;--blue-bg:#e9effe;--amber:#8c561b;--amber-bg:#fff0d9;--radius:22px;
+  --glass-edge:rgba(255,255,255,.90);
+  --glass-shadow:0 10px 30px rgba(45,70,90,.065),0 2px 6px rgba(45,70,90,.04),inset 0 1px 0 rgba(255,255,255,.95);
+}
+body{
+ background:#eef3f7;
+ background-image:radial-gradient(ellipse at 94% 1%,rgba(185,211,250,.65),transparent 36%),radial-gradient(ellipse at 30% 35%,rgba(183,234,220,.57),transparent 45%),radial-gradient(ellipse at 84% 80%,rgba(220,209,248,.5),transparent 35%),linear-gradient(150deg,#f6f8fb 4%,#e8f2f4 60%,#f2f4f9);
+ background-attachment:fixed;
+ -webkit-font-smoothing:antialiased;
+}
+main{min-height:100dvh}
+.sidebar{
+ background:linear-gradient(155deg,rgba(255,255,255,.80),rgba(232,245,247,.68) 57%,rgba(228,232,249,.65));
+ color:#243f4a;border-right:1px solid rgba(255,255,255,.9);
+ box-shadow:8px 0 35px rgba(55,76,95,.055),inset -1px 0 0 rgba(128,157,171,.13);
+ -webkit-backdrop-filter:blur(24px) saturate(145%);backdrop-filter:blur(24px) saturate(145%);
+}
+.brand strong{color:#1c4545}
+.brand small{color:#607780}
+.logo{background:linear-gradient(160deg,#fff 0%,#ccece4 54%,#b4d8d7 100%);color:#21605a;border:1px solid white;box-shadow:0 6px 13px rgba(31,106,104,.15),inset 0 1px 0 #fff}
+.logo span{color:#ab7545}
+.nav-label{color:#526e77}
+.sidebar nav button{color:#49616c;border:1px solid transparent;border-radius:13px;transition:background .14s,box-shadow .14s;}
+.sidebar nav button:hover,.sidebar nav button.active{
+ background:linear-gradient(155deg,rgba(255,255,255,.98),rgba(215,238,234,.82));
+ border-color:rgba(255,255,255,.95);color:#145b56;box-shadow:0 3px 9px rgba(36,89,92,.1),inset 0 1px 0 #fff;
+}
+.nav-more{border-top-color:rgba(108,146,153,.23)}
+.nav-more summary,.nav-more[open] summary{color:#49616c}
+.nav-more button.active{background:linear-gradient(155deg,#fff,#d5eeea);color:#145b56}
+.goal-side{background:linear-gradient(150deg,rgba(255,255,255,.7),rgba(220,239,235,.7));border:1px solid white;box-shadow:var(--glass-shadow);border-radius:19px}
+.goal-side strong{color:#1d5753}.goal-side small,.goal-side span{color:#4d6973}
+.tiny-line{background:linear-gradient(90deg,#2d9889,#8ab5d7)}
+.plain,.plain:hover{color:#25615f}
+.topbar{background:rgba(255,255,255,.56);border-bottom:1px solid rgba(255,255,255,.82);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 1px 0 rgba(137,160,171,.12)}
+.card,.guide-step,.guide-focus,.practice-card,.week-picker,.road-phase,.role-option{
+ background:linear-gradient(150deg,rgba(255,255,255,.90),rgba(255,255,255,.66));
+ border:1px solid var(--glass-edge);box-shadow:var(--glass-shadow);
+ border-radius:var(--radius);
+}
+.card{background-clip:padding-box}
+.week-picker{border-radius:18px;box-shadow:0 4px 13px #365c6910,inset 0 1px 0 white}
+.primary{
+ background:linear-gradient(165deg,#3f9d93 0%,#237d75 39%,#176762 100%);
+ color:white;border:1px solid rgba(255,255,255,.27);border-radius:14px;
+ box-shadow:0 5px 11px #17676227,inset 0 1px 0 #ffffff58;font-weight:650;
+}
+.primary:hover{background:linear-gradient(165deg,#338d84,#12645e)}
+.secondary,.road-nav button{
+ background:linear-gradient(155deg,rgba(255,255,255,.97),rgba(240,246,248,.78));
+ border:1px solid rgba(255,255,255,.95);box-shadow:0 2px 7px #41627310,inset 0 1px 0 #fff;color:#294b56;border-radius:13px;
+}
+.secondary:hover,.road-nav button:hover{background:#fff;border-color:#c2dfdc}
+.road-nav button.active{background:linear-gradient(160deg,#39a196,#176762);color:white;border-color:#ffffff50}
+.link-button{color:#176c66}
+.icon{border-radius:11px}.icon:hover{background:rgba(213,236,231,.9)}
+.badge,.guide-tag{border-radius:10px}
+.progress{background:rgba(86,133,145,.13);box-shadow:inset 0 1px 2px #34586214}
+.progress>span{background:linear-gradient(90deg,#2a8e7b,#73c7b3);box-shadow:inset 0 1px 0 #ffffff50}
+.progress.blue>span{background:linear-gradient(90deg,#567dca,#92b6f2)}
+.guide-hero{
+ position:relative;isolation:isolate;overflow:hidden;
+ background:radial-gradient(ellipse at 92% -30%,#ffffffef,transparent 62%),linear-gradient(133deg,#f8fffc 0%,#d2ede7 43%,#cbdcf2 100%);
+ border:1px solid #fff;border-radius:30px;box-shadow:0 13px 34px #4e829224,inset 0 1px 0 white;
+}
+.guide-hero:after{content:"";position:absolute;z-index:-1;right:-106px;top:-210px;width:390px;height:390px;border-radius:50%;border:1px solid #ffffffb0;background:radial-gradient(circle at 32% 44%,#ffffffa0,#ffffff13 70%);box-shadow:0 15px 70px #fff5;pointer-events:none}
+.guide-hero h2{color:#144747}.guide-hero p{color:#365963}
+.guide-circle{background:conic-gradient(#248f84 var(--completion),#ffffff75 var(--completion));box-shadow:inset 0 1px 3px #28665b20,0 5px 20px #4b82922a;border:1px solid #ffffffb9}
+.guide-circle>div{background:linear-gradient(160deg,#fff,#edf8f7);box-shadow:0 2px 5px #326f6a20,inset 0 1px 0 #fff}
+.guide-circle strong{color:#195a56}
+.guide-mode,.guide-step{border-radius:21px}
+.guide-mode{box-shadow:var(--glass-shadow)}
+.guide-toggle{border:1px solid #ffffff9c;background:#54738616;box-shadow:inset 0 1px 3px #334b5b14;border-radius:16px}
+.guide-toggle button{border-radius:12px}.guide-toggle button.selected{background:linear-gradient(155deg,#fff,#f6ffff);box-shadow:0 3px 9px #59778325,inset 0 1px 0 #fff;color:#165d56}
+.guide-focus{border-left:3px solid #71b9ab}.guide-focus.career{border-left:3px solid #9aafe3}
+.guide-step.is-done{background:linear-gradient(145deg,#f3fbf7e8,#e1f3ecb0)}
+.guide-checkmark{border-radius:9px;background:linear-gradient(145deg,#fff,#edf5f4);box-shadow:inset 0 1px 0 white,0 2px 5px #365d6810}
+.guide-check input:checked+.guide-checkmark{background:linear-gradient(155deg,#54ad9e,#1c7a6b);border-color:#218878;box-shadow:0 3px 6px #1a786332}
+.road-hero,.focus-card.ielts,.cl-hero{background:linear-gradient(130deg,#f7fffbdb,#d9f0e9c9 50%,#deedf8cf);border:1px solid white;box-shadow:var(--glass-shadow);border-radius:25px}
+.focus-card.career{background:linear-gradient(145deg,#f9fbffeb,#dce7fbdb);border:1px solid white;box-shadow:var(--glass-shadow)}
+.note{background:linear-gradient(140deg,rgba(223,241,238,.75),rgba(242,249,251,.7));border:1px solid #ffffffae;border-radius:15px;color:#385864}
+input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),textarea,select{border-radius:12px;background-color:rgba(255,255,255,.83);border-color:#c7d9df;box-shadow:inset 0 1px 2px #42617509}
+input:focus,textarea:focus,select:focus{border-color:#559f9a}
+.q-options label{border:1px solid #cbdde0;background:#ffffff91;border-radius:13px}
+.q-options label:has(input:checked){border-color:#519c90;background:#d7f0e9}
+.studio-shell{background:linear-gradient(135deg,#f9feffed,#e9f5fbcb);border:1px solid white}
+dialog{border:1px solid #fff;border-radius:25px;background:rgba(249,253,255,.97);box-shadow:0 24px 90px #27465540}
+dialog::backdrop{background:rgba(32,57,73,.32);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
+.practice-timer{
+ background:rgba(248,253,255,.93);border:1px solid white;border-radius:22px;
+ box-shadow:0 8px 28px #355b6e1c,inset 0 1px 0 #fff;
+ -webkit-backdrop-filter:blur(22px) saturate(140%);backdrop-filter:blur(22px) saturate(140%);
+}
+.practice-timer>div:first-child{display:grid;gap:0;min-width:100px}
+#practice-clock{font-size:30px;letter-spacing:-.045em;line-height:1.15}
+#practice-timer-status{font-size:12px;line-height:1.4;color:#547279}
+.timer-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.timer-actions #practice-timer-toggle{min-width:76px}
+@media(max-width:800px){
+ .sidebar{background:rgba(240,249,249,.89);border-right:none;border-bottom:1px solid white;box-shadow:0 4px 15px #365c6915}
+ .nav-more[open]{background:rgba(221,239,237,.85)}.nav-more-items{background:rgba(247,253,254,.98);border:1px solid #d7e5e8;box-shadow:0 14px 38px #344d6530;border-radius:16px}
+ .nav-more[open] button{color:#49616c;background:transparent}.nav-more[open] button.active{background:#d6ece7;color:#145b56}
+ .practice-timer{top:100px;padding:12px;gap:9px}
+}
+@media(max-width:500px){
+ .guide-hero{border-radius:24px}.guide-hero:after{width:310px;height:310px;top:-160px;right:-150px}
+ .card,.guide-step,.guide-mode,.guide-focus,.practice-card{border-radius:19px}
+ .practice-timer{display:grid;grid-template-columns:1fr 1fr;align-items:start;top:100px}
+ .practice-timer .timer-actions{grid-column:1/-1;justify-content:space-between}
+ .timer-actions .primary{margin-left:auto}.timer-actions button{min-height:36px;font-size:13px;padding:8px 10px}
+ #practice-clock{font-size:26px}.practice-timer>div label{font-size:13px}
+}
+@supports not (backdrop-filter:blur(1px)){.sidebar,.topbar,.practice-timer{background:#f1f8f9}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
