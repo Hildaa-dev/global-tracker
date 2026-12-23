@@ -956,12 +956,12 @@ accruePracticeTimer=function(){
  const session=practiceTimerSession,id=session?.id,s=id&&getSet(id),d=id&&P().drafts[id],before=Number(d?.activeMs)||0;
  gt5PrevAccrue();
  const delta=(Number(d?.activeMs)||0)-before;
- if(s&&delta>0&&delta<=3000){
+ if(s&&delta>0&&delta<=3000&&!gtManual){
  gtDailyAccrue({id:"practice-"+id,source:"practice",category:"IELTS",skill:s.skill,title:s.title},delta);save(false);gtDailyUpdateLive();
  }
 };
 const gt5PrevResume=resumePracticeTimer;
-resumePracticeTimer=function(){if(gtManual&&tab==="practice"&&practiceView==="test"&&activeSet&&!document.hidden)gtManualStop(true,false);return gt5PrevResume()};
+resumePracticeTimer=function(){return gt5PrevResume()};
 function gtDailySessionModal(date,id){
  const s=id?gtDailyFind(date,id):null;
  if(id&&!s)return;
@@ -1005,7 +1005,7 @@ function gtDailyView(){
  const bySkill={};for(const k of allDays)for(const session of gtDailyDay(k).sessions){bySkill[session.skill]=(bySkill[session.skill]||0)+gtDailySafeMs(session)}
  const max=Math.max(st.target*60000,...recent.map(gtDailyMs)),logs=d.sessions.slice().sort((a,b)=>b.createdAt-a.createdAt);
  return '<div class="page-head"><div><div class="overline">GLOBAL TRACK · DAILY LOG</div><h1>Catat langkah kecil hari ini.</h1><p class="subtitle">Belajar di aplikasi tercatat otomatis selama timer latihan berjalan. Stopwatch manual untuk buku, proyek, kursus, atau persiapan karier.</p></div>'+action("Atur target & reminder","daily-settings","secondary")+'</div>'+gtDailyTodayCard()+
- '<div class="card section gt-daily-timer"><div class="between"><div><h2>Stopwatch belajar</h2><p class="subtitle">'+(gtManual?esc(gtManual.meta.title)+" · "+esc(gtManual.meta.skill):"Belajar apa hari ini?")+'</p></div><strong id="gtd-clock" class="gt-daily-clock">'+gtDailyClockText(gtManual?.ms||0)+'</strong></div><div class="row">'+(gtManual?action("Stop & catat hasil","daily-stop","primary"):action("Mulai sesi","daily-start","primary"))+action("Catat waktu manual","daily-add","secondary",date)+'</div><small class="muted">Hanya waktu aktif yang terukur. Pindah tab/aplikasi, layar terkunci, refresh atau keluar menghentikan timer. Stopwatch manual dan timer latihan tidak berjalan bersamaan; external study bisa memakai catatan durasi manual.</small></div>'+
+ '<div class="card section gt-daily-timer"><div class="between"><div><h2>Stopwatch belajar</h2><p class="subtitle">'+(gtManual?esc(gtManual.meta.title)+" · "+esc(gtManual.meta.skill):"Belajar apa hari ini?")+'</p></div><strong id="gtd-clock" class="gt-daily-clock">'+gtDailyClockText(gtManual?.ms||0)+'</strong></div><div class="row">'+(gtManual?'<button id="gt6-toggle" class="secondary" data-action="'+(gtManual.paused?"gt6-resume":"gt6-pause")+'">'+(gtManual.paused?"Lanjutkan":"Jeda")+'</button>'+action("Stop & catat hasil","daily-stop","primary"):action("Mulai sesi","daily-start","primary"))+action("Catat waktu manual","daily-add","secondary",date)+'</div><small id="gt6-status" aria-live="polite"></small><small class="muted">Stopwatch tetap berjalan saat pindah menu atau mengerjakan soal. Countdown soal terpisah; durasi Daily Log tidak dobel. Tab tersembunyi, keluar, refresh atau layar terkunci menjeda stopwatch; lanjutkan sendiri. Ketika stopwatch dijeda, Daily Log tidak menambah durasi dari countdown. Aktivitas di luar situs bisa dicatat manual.</small></div>'+
  '<div class="card section"><div class="between"><div><h2>Ritme 7 hari terakhir</h2><p class="subtitle">Total minggu ini dibanding target gabungan IELTS + karier.</p></div><div><strong id="gtd-week-live">'+fmt(weekMs/3600000)+' jam</strong> / '+fmt(targetWeek)+' jam</div></div><div class="gt-daily-chart">'+recent.map(k=>'<button class="gt-daily-chart-day" data-action="daily-date" data-id="'+k+'" title="'+k+' · '+esc(gtDailyDuration(gtDailyMs(k)))+'"><span>'+Math.round(gtDailyMs(k)/60000)+'m</span><div class="gt-daily-chart-track"><i style="height:'+Math.max(gtDailyMs(k)?5:0,Math.round(gtDailyMs(k)/max*100))+'%"></i></div><small>'+esc(parseDate(k).toLocaleDateString("id-ID",{weekday:"short"}))+'</small><span class="gt-daily-dot '+(gtDailyActive(k)?"active":"")+'"></span></button>').join("")+'</div><div class="gt-daily-metrics"><div><label>Streak terbaik</label><strong>'+stats.best+' hari</strong></div><div><label>Hari aktif</label><strong>'+stats.total+'</strong></div><div><label>Total sejak fitur aktif</label><strong>'+fmt(allMs/3600000)+' jam</strong></div></div></div>'+
  '<div class="card section"><div class="between"><div><h2>Skill yang sudah dilatih</h2><p class="subtitle">Durasi akumulasi sejak fitur Daily Log diaktifkan. Waktu tidak otomatis berarti proficiency.</p></div>'+action("Lihat hasil & kelemahan","daily-history","secondary")+'</div>'+(Object.keys(bySkill).length?Object.entries(bySkill).sort((a,b)=>b[1]-a[1]).map(([k,v])=>'<div class="gt-coach-item"><div class="between"><strong>'+esc(k)+'</strong><span>'+fmt(v/60000)+' menit</span></div>'+bar(v,allMs)+'</div>').join(""):'<p class="muted">Belum ada waktu yang tercatat.</p>')+'</div>'+
  '<div class="card section"><div class="between"><h2>Daily log · '+esc(date)+'</h2><div class="row">'+action("‹","daily-date","secondary",shift(date,-1))+(date<today()?action("›","daily-date","secondary",shift(date,1)):"")+action("Hari ini","daily-date","link-button",today())+'</div></div><p><strong>Total: '+gtDailyDuration(ms)+'</strong> · IELTS '+fmt(area.IELTS/60000)+' menit · Karier '+fmt(area.Karier/60000)+' menit</p><div class="row">'+action("Tulis refleksi","daily-reflect","primary",date)+action("Tambah sesi manual","daily-add","secondary",date)+'</div>'+(d.reflection?'<div class="gt-coach-item"><strong>Yang gue dapat</strong><p>'+esc(d.reflection)+'</p>'+(d.next?'<strong>Langkah berikutnya</strong><p>'+esc(d.next)+'</p>':"")+'</div>':'<p class="muted">Belum ada refleksi. Tulis 1 hal yang dipahami atau diselesaikan.</p>')+(logs.length?logs.map(s=>'<div class="gt-coach-item"><div class="between"><div><strong>'+esc(s.title)+'</strong><p class="small muted">'+esc(s.category)+' · '+esc(s.skill)+' · '+esc(s.source==="practice"?"Timer latihan":s.source==="stopwatch"?"Stopwatch":"Durasi manual")+'</p></div><strong data-gtd-session="'+esc(date+"|"+s.id)+'">'+gtDailyDuration(gtDailySafeMs(s))+'</strong></div>'+(s.note?'<p>'+esc(s.note)+'</p>':"")+action(s.note?"Edit catatan":"Catat yang dipelajari","daily-session","secondary",date+"|"+s.id)+'</div>').join(""):'<p class="muted">Belum ada sesi pada hari ini.</p>')+'</div><div class="card section"><h2>Reminder · '+esc(st.time)+'</h2><p>'+esc(gtDailyNotificationStatus())+'</p><p class="small muted">Reminder bersyarat hanya berjalan saat website aktif/terbuka kembali; bukan background push saat website tertutup. Catatan dan streak disimpan di perangkat ini, ikut ekspor backup.</p><div class="row">'+action("Izinkan notifikasi browser","daily-notify","secondary")+action("Ubah reminder","daily-settings","secondary")+'</div></div>';
@@ -1017,7 +1017,7 @@ practiceAction=function(a,id){
  if(a==="gt5-expand"||a==="gt5-collapse"){document.querySelectorAll(".gt5-detail").forEach(el=>el.open=a==="gt5-expand");return true}
  if(a==="daily-open"){gtDailySelected=today();go("daily");return true}
  if(a==="daily-date"){if(/^\d{4}-\d{2}-\d{2}$/.test(id)&&id<=today()){gtDailySelected=id;render()}return true}
- if(a==="daily-start"){if(gtManual){gtDailySelected=today();go("daily");return true}modal("Mulai sesi belajar",'<div class="form-stack">'+selectField("Area","category",["IELTS","Karier"],"IELTS")+selectField("Skill / kegiatan","skill",gtDailyKinds,"Grammar")+field("Apa yang akan dipelajari?","title","","Contoh: review grammar Cambridge")+'<p class="small muted">Timer berjalan hanya saat halaman terlihat dan berhenti ketika lo meninggalkan aplikasi.</p></div>',d=>{if(!d.title.trim()){toast("Isi judul sesi.");return false}gtManualStart(d.category,d.skill,d.title.trim());});return true}
+ if(a==="daily-start"){if(gtManual){gtDailySelected=today();go("daily");return true}modal("Mulai sesi belajar",'<div class="form-stack">'+selectField("Area","category",["IELTS","Karier"],"IELTS")+selectField("Skill / kegiatan","skill",gtDailyKinds,"Grammar")+field("Apa yang akan dipelajari?","title","","Contoh: review grammar Cambridge")+'<p class="small muted">Timer tetap berjalan di semua menu dan latihan selama situs terlihat. Timer dijeda saat halaman tersembunyi atau keluar; lanjutkan jika sudah kembali.</p></div>',d=>{if(!d.title.trim()){toast("Isi judul sesi.");return false}gtManualStart(d.category,d.skill,d.title.trim());});return true}
  if(a==="daily-stop"){const ended=gtManualStop();if(ended){const date=today(),r=gtDailyFind(date,ended.meta.id);if(r)gtDailySessionModal(date,r.id)}return true}
  if(a==="daily-add"){gtDailySessionModal(id);return true}
  if(a==="daily-session"){const [date,sid]=id.split("|");gtDailySessionModal(date,sid);return true}
@@ -1027,9 +1027,211 @@ practiceAction=function(a,id){
  if(a==="daily-history"){practiceView="history";go("practice");return true}
  return gt5OldAction(a,id);
 };
-document.addEventListener("visibilitychange",()=>{if(document.hidden)gtManualStop(false,false);else gtDailyCheckReminder()});
-document.addEventListener("freeze",()=>gtManualStop(false,false));
-window.addEventListener("blur",()=>gtManualStop(true,false));
-window.addEventListener("pagehide",()=>gtManualStop(true,false));
+document.addEventListener("visibilitychange",()=>{if(document.hidden)gt6Pause(false);else{gtDailyCheckReminder();gtDailyUpdateLive()}});
+document.addEventListener("freeze",()=>gt6Pause(false));
+// Do not pause on blur: native controls, dialogs and split views can blur a still-visible site.
+window.addEventListener("pagehide",()=>gt6Pause(false));
 window.addEventListener("focus",()=>{gtDailyCheckReminder();gtDailyUpdateLive()});
 function gtDailyBoot(){gtDailyUpdateLive();gtDailyCheckReminder();setInterval(gtDailyCheckReminder,60000)}
+
+// GLOBAL_TRACK_TIMER_LESSONS_V6
+// Global stopwatch: use monotonic time; persist a paused checkpoint, never a wall-clock start.
+function gt6Context(){
+ if(tab==="practice"){
+  const a=practiceView==="result"&&activeAttempt?getAttempt(activeAttempt):null;
+  const s=practiceView==="test"?getSet(activeSet):a?getSet(a.set):null;
+  if(s)return practiceView==="test"?{id:"practice-"+s.id,source:"practice",category:"IELTS",skill:s.skill,title:s.title}:{id:gtManual.meta.id+"-review-"+s.id,source:"stopwatch",category:"IELTS",skill:s.skill,title:"Review · "+s.title};
+ }
+ return gtManual.meta;
+}
+function gt6Checkpoint(){
+ const store=gtDailyStore();
+ if(gtManual)store.resumeSession={meta:{...gtManual.meta},ms:gtManual.ms};
+ else delete store.resumeSession;
+ save(false);
+}
+function gt6Clear(){clearInterval(gtManualHandle);gtManualHandle=null;}
+function gt6MarkPaused(){
+ if(!gtManual||gtManual.paused)return;
+ gtManual.paused=true;gt6Clear();gt6Checkpoint();
+}
+function gt6Flush(){
+ if(!gtManual||gtManual.paused)return;
+ const now=practiceNow(),delta=now-gtManual.last;gtManual.last=now;
+ if(!Number.isFinite(delta)||delta<0||delta>15000){gt6MarkPaused();return}
+ if(delta>0){gtManual.ms+=delta;gtDailyAccrue(gtManual.segment||gtManual.meta,delta);gt6Checkpoint();}
+}
+gtManualTick=function(){
+ if(!gtManual||gtManual.paused)return;
+ gt6Flush();
+ if(document.hidden)gt6MarkPaused();
+ gtDailyUpdateLive();
+};
+function gt6Pause(repaint=true){
+ if(!gtManual||gtManual.paused)return;
+ gt6Flush();gt6MarkPaused();
+ if(repaint&&tab==="daily")render();else gtDailyUpdateLive();
+}
+function gt6Resume(){
+ if(!gtManual||!gtManual.paused||document.hidden)return;
+ // Flush the independent exam timer before changing ownership of study time.
+ if(practiceTimerSession)accruePracticeTimer();
+ gtManual.last=practiceNow();gtManual.segment=gt6Context();gtManual.paused=false;
+ gt6Clear();gtManualHandle=setInterval(gtManualTick,1000);gt6Checkpoint();
+ if(tab==="daily")render();else gtDailyUpdateLive();
+}
+gtManualStop=function(flush=true,repaint=true){
+ if(!gtManual)return;
+ if(flush)gt6Flush();
+ // Do not let the final exam interval count again after dropping the stopwatch.
+ if(practiceTimerSession)accruePracticeTimer();
+ const ended=gtManual;gtManual=null;gt6Clear();gt6Checkpoint();gtDailyUpdateLive();
+ if(repaint&&tab==="daily")render();return ended;
+};
+gtManualStart=function(category,skill,title){
+ if(gtManual)gtManualStop(true,false);
+ if(practiceTimerSession)accruePracticeTimer();
+ gtManual={meta:{id:"manual-"+uid(),source:"stopwatch",category,skill,title},last:practiceNow(),ms:0,paused:false};
+ gtManual.segment=gt6Context();gt6Clear();gtManualHandle=setInterval(gtManualTick,1000);
+ gt6Checkpoint();gtDailySelected=today();go("daily");gtDailyUpdateLive();
+};
+const gt6OldRender=render;
+render=function(){
+ if(gtManual&&!gtManual.paused)gt6Flush();
+ const out=gt6OldRender();
+ if(gtManual)gtManual.segment=gt6Context();
+ gtDailyUpdateLive();return out;
+};
+const gt6OldLive=gtDailyUpdateLive;
+gtDailyUpdateLive=function(){
+ gt6OldLive();
+ const chip=$("#gt-daily-active");if(chip&&gtManual){chip.textContent=(gtManual.paused?"⏸ ":"⏱ ")+gtDailyClockText(gtManual.ms);chip.title=gtManual.paused?"Timer dijeda · buka Daily Log":"Timer belajar aktif · buka Daily Log";}
+ const status=$("#gt6-status");if(status)status.textContent=gtManual?(gtManual.paused?"Dijeda · lanjutkan saat siap":"Berjalan · tetap aktif saat pindah menu"):"Belum dimulai";
+ const pause=$("#gt6-toggle");if(pause&&gtManual){pause.textContent=gtManual.paused?"Lanjutkan":"Jeda";pause.dataset.action=gtManual.paused?"gt6-resume":"gt6-pause";}
+};
+const gt6OldBoot=gtDailyBoot;
+gtDailyBoot=function(){
+ const saved=gtDailyStore().resumeSession;
+ if(saved?.meta?.id&&typeof saved.meta.title==="string"&&Number.isFinite(saved.ms)&&saved.ms>=0){
+  gtManual={meta:saved.meta,ms:saved.ms,last:practiceNow(),paused:true};gtManual.segment=gt6Context();render();
+ }
+ gt6OldBoot();
+};
+
+// Original mini-lessons. All grammar summaries are paired with a rule, example and retrieval practice.
+const gt6Exercises={
+ "Subject–verb agreement":["The list of tasks ___ (is/are) long.","is — inti subjeknya list, bukan tasks.","Coret frasa of + noun untuk menemukan subjek inti."],
+ "Articles & nouns":["She gave me ___ advice. (an/some)","some — advice adalah uncountable noun.","Tandai noun countable/uncountable sebelum memilih artikel."],
+ "Prepositions":["Sales grew ___ 20% (by/to) from 100 to 120 units.","by — besarnya kenaikan, bukan nilai akhir.","Bedakan from (awal), to (akhir), by (selisih), at (nilai)."],
+ "Tenses & agreement":["I ___ (live) here since 2020.","have lived — mulai dulu dan masih relevan kini.","Tandai penanda waktu: in 2020 → past; since 2020 → perfect."],
+ "Present perfect":["She ___ (work) here since June.","has worked — sejak Juni hingga sekarang.","has/have + V3. Since = titik awal; for = durasi."],
+ "Past simple":["Last year, enrolment ___ (fall).","fell — last year menandai periode lampau selesai.","Subjek + V2; pertanyaan/negatif memakai did + V1."],
+ "Present continuous":["They ___ (analyse) the figures right now.","are analysing — aksi berlangsung sekarang.","am/is/are + verb-ing; jangan hilangkan auxiliary."],
+ "Relative clauses":["The researcher, ___ works in London, published a report.","who — orang, informasi tambahan di antara koma.","Identifikasi noun yang dijelaskan; cek koma dan fungsi relative word."],
+ "Conditionals":["If I had revised, I ___ (pass) the exam.","would have passed — hipotesis masa lampau.","Pilih real condition, unreal present, atau unreal past sebelum memilih tense."],
+ "Sentence structure":["Perbaiki: Although the course was hard, but I finished it.","Although the course was hard, I finished it.","Setiap main clause perlu subjek dan finite verb; jangan pakai dua conjunction bertabrakan."],
+ "Verb patterns":["I avoid ___ (repeat) the same mistake.","repeating — avoid + gerund.","Hafalkan verb + pola (enjoy doing, decide to do), bukan kata lepas."],
+ "Modifiers":["Perbaiki: After reviewing the report, the errors were obvious.","After reviewing the report, the editor noticed the errors.","Pelaku pada frasa pembuka harus sama dengan subjek klausa utama."],
+ "Passive voice":["The documents must ___ (submit) tomorrow.","be submitted — modal + be + V3.","Temukan penerima aksi; pilih bentuk be sesuai tense, lalu V3."],
+ "Parallelism":["The policy aims to reduce waste, improve safety and ___ (lower/lowering) costs.","lower — sejajar dengan reduce dan improve.","Lingkari daftar yang dihubungkan and/or; samakan pola."],
+ "Subordination":["___ (Although/Despite) the delay, the class started.","Despite — diikuti noun phrase, bukan klausa.","Although/because + subject + verb; despite/because of + noun/gerund."],
+ "Collocations":["The findings are consistent ___ earlier research.","with — consistent with adalah pasangan alami.","Pelajari frasa utuh; catat 5 pasangan dari bacaan."],
+ "Modality":["The small study ___ (may/must) suggest a link, but evidence is limited.","may — klaim kemungkinan, bukan kepastian.","Sesuaikan kekuatan klaim dengan kekuatan bukti."],
+ "Inversion":["Only then ___ (did we/we did) notice the problem.","did we — auxiliary mendahului subjek.","Negative/restrictive adverbial di awal → auxiliary + subject + verb."],
+ "Subjunctive":["They recommended that she ___ (be/is) present.","be — formal mandative subjunctive.","recommend that + subject + base verb; bentuk alternatif should + base verb juga ada."],
+ "Word forms":["The data changed ___ (significant/significantly).","significantly — adverb menerangkan verb changed.","Tentukan apa yang diterangkan blank sebelum memilih suffix."],
+ "Pronouns":["The instructor gave ___ (they/them) feedback.","them — object pronoun setelah gave.","I/me/my; they/them/their: pilih dari fungsi dalam kalimat."],
+ "Noun clauses":["What matters ___ (is/are) accuracy.","is — klausa what matters sebagai satu ide.","Klausa nominal dapat berfungsi sebagai subjek atau objek."],
+ "Comparisons":["The revised method is ___ (more better/better) than the old one.","better — sudah comparative, tidak memakai more.","Gunakan -er atau more, bukan keduanya; cek irregular seperti better."],
+ "Gradable & non-gradable adjectives":["It was absolutely ___ (cold/freezing) outside.","freezing — extreme adjective lazim dengan absolutely.","Gradable punya skala (very cold); extreme adjective menyatakan intensitas tinggi (absolutely freezing)."]
+};
+const gt6NonGrammar={
+ "True/False/Not Given":["Tentukan hubungan klaim dengan fakta bacaan, bukan pengetahuan umum.","Teks: The class meets on Mondays. Klaim: It meets twice a week.","Not Given — teks tidak menyatakan frekuensi lengkap.","Cari bukti → periksa kata pembatas seperti all/only/most → pilih True bila didukung, False bila dibantah, Not Given bila tidak cukup."],
+ "Matching headings":["Judul merangkum seluruh ide utama paragraf, bukan satu detail menarik.","Paragraf: Several tools were tested, but only one reduced costs. Pilih ide: (A) daftar tools (B) hasil uji biaya.","B — hasil biaya adalah pesan utama.","Baca awal dan akhir, tulis ringkasan 3–6 kata, cocokkan makna judul."],
+ "Matching information":["Cari lokasi informasi tertentu, bukan judul keseluruhan.","A membahas biaya; B menjelaskan jadwal. Di mana informasi waktu?","B — jadwal memberi informasi waktu.","Underline kata kunci; scan sinonim; baca kalimat sebelum dan sesudahnya."],
+ "Evidence & paraphrase":["IELTS sering mengganti kata dengan sinonim atau struktur berbeda. Jawaban harus tetap mempertahankan makna dan batas klaim.","Teks: Costs fell slightly. Opsi: (A) costs decreased modestly (B) costs collapsed.","A — slightly ≈ modestly, bukan collapse.","Pilih kata kunci, cari padanan makna, cek angka, scope, negasi, dan pembatas."],
+ "Completion & spelling":["Blank membutuhkan jenis kata yang tepat dan jawaban dari sumber sesuai instruksi jumlah kata.","Instruksi ONE WORD ONLY. Teks: The course requires a laptop. The course requires a ___.","laptop — noun tunggal, satu kata.","Prediksi noun/verb/number, cari bukti, lalu cek grammar, ejaan dan word limit."],
+ "Inference & main idea":["Inferensi harus didukung konteks. Gagasan utama adalah inti argumen, bukan contoh atau kesimpulan yang berlebihan.","Teks: The pilot helped, but more data is needed. Apakah metode sudah terbukti selalu berhasil?","Tidak — penulis menyatakan hasil awal dengan batasan.","Cari sikap penulis/pembicara, perhatikan however, may, only, suggests, dan batas bukti."],
+ "Distractors & corrections":["Pembicara dapat menyebut pilihan salah sebelum memperbaikinya. Ikuti informasi akhir yang berlaku.","We planned to meet at nine, but let's make it ten instead. Jam berapa?","10 — nine dibatalkan oleh koreksi.","Catat pilihan awal → penanda koreksi → pilihan final."],
+ "Numbers, time & spelling":["Prediksi apakah soal meminta jam, jumlah, tanggal, nama, atau harga. Bedakan bunyi mirip.","The fee is fifteen pounds, not fifty. Fee?","15 pounds — stress fifteen berbeda dari fifty.","Latih dikte singkat, cek unit dan ejaan, putar ulang bersama transkrip."],
+ "Listening comprehension":["Jangan menunggu kata identik: audio bisa menggunakan paraphrase. Baca pertanyaan dahulu, lalu dengar konteks penuh.","Audio: Participants must register before Friday. Kapan batas registrasi?","Before Friday — bukan on Friday.","Prediksi bentuk jawaban, dengar sinonim dan negasi, periksa transkrip setelah submit."]
+};
+function gt6Key(s,q){
+ const t=gt5Category(q);
+ if(s.skill==="Grammar"){
+  if(t==="Tenses & agreement"){
+   const r=gt5GrammarRule(q)[0];if(r.startsWith("Kata since"))return "Present perfect";if(r.startsWith("Periode lampau"))return "Past simple";if(r.startsWith("Aksi sedang"))return "Present continuous";
+  }
+  return gt5Rules[t]?t:"Sentence structure";
+ }
+ if(s.skill==="Reading"){
+  if(/true|false|not given/i.test(t))return "True/False/Not Given";
+  if(/heading/i.test(t))return "Matching headings";
+  if(/matching/i.test(t))return "Matching information";
+  if(/inference|main idea|position|attitude/i.test(t))return "Inference & main idea";
+  if(!q.options||/completion|spelling/i.test(t))return "Completion & spelling";
+  return "Evidence & paraphrase";
+ }
+ if(/distractor|correction/i.test(t))return "Distractors & corrections";
+ if(/number|time|spell|name/i.test(t))return "Numbers, time & spelling";
+ if(/inference|main idea|attitude/i.test(t))return "Inference & main idea";
+ if(!q.options||/completion/i.test(t))return "Completion & spelling";
+ return "Listening comprehension";
+}
+function gt6LessonBody(key,s,q){
+ const grammar=gt6Exercises[key], non=gt6NonGrammar[key];
+ let rule,example,why,exercise,answer,steps;
+ if(grammar){
+  const special={
+   "Present perfect":["Present perfect menghubungkan masa lampau dan sekarang. Untuk aktivitas yang masih berlangsung, gunakan have/has + V3.","I have taught English since 2024.","Since menunjukkan titik awal."],
+   "Past simple":["Past simple menyatakan aksi/keadaan yang sudah selesai pada waktu lampau.","The number fell last year.","Last year adalah periode lampau selesai."],
+   "Present continuous":["Gunakan am/is/are + V-ing untuk aktivitas yang sedang berlangsung.","She is studying right now.","Is sesuai dengan she; studying adalah verb-ing."],
+   "Gradable & non-gradable adjectives":["Gradable bisa memiliki tingkat intensitas: a little cold, quite cold, very cold. Non-gradable seperti impossible atau extreme adjective seperti freezing lazim memakai absolutely/completely. Penggunaan nyata tetap bergantung konteks.","I'm very tired. / I'm absolutely exhausted.","Exhausted sudah mengandung makna sangat lelah."]
+  };
+  [rule,example,why]=special[key]||gt5Rules[key];
+  [exercise,answer,steps]=grammar;
+ }else if(non){[rule,exercise,answer,steps]=non;example=exercise;why=answer;}
+ else return "";
+ let [label,url,drill]=gtTopic(s?.skill||(grammar?"Grammar":"Reading"),key,s?.level||"Medium");
+ if(key==="Present perfect"){label="British Council · Present perfect";url=gtGrammar+"/present-perfect";}
+ if(key==="Gradable & non-gradable adjectives"){label="British Council · Adjectives";url=gtGrammar+"/adjectives-gradable-non-gradable";}
+ const specific=q?'<div class="note"><strong>Hubungan dengan soal lo</strong><p>'+esc(q.prompt)+'</p><p><strong>Jawaban benar:</strong> '+esc(q.answer.join(" / "))+'</p>'+(s.skill==="Grammar"?'<p>'+esc(gt5GrammarRule(q)[0])+'</p>':'')+'<p>'+esc(q.explain||"Bandingkan jawaban dengan bukti dari materi.")+'</p></div>':"";
+ return '<div class="gt6-lesson"><p class="subtitle">'+esc(s?.skill||(grammar?"Grammar":"IELTS"))+' · Materi ringkas</p><h3>Konsep dasar</h3><p>'+esc(rule)+'</p><h3>Cara pakai</h3><p>'+esc(steps)+'</p><div class="gt6-example"><strong>Contoh & penjelasan</strong><p>'+esc(example)+'</p><p>'+esc(why)+'</p></div>'+specific+'<h3>Cek pemahaman</h3><p>'+esc(grammar?exercise:"Coba jawab ulang contoh dengan alasan sendiri sebelum membuka kunci.")+'</p><details class="gt5-detail"><summary>Lihat jawaban</summary><p>'+esc(answer)+'</p></details><h3>Kalau mau belajar lebih lanjut</h3><p>'+esc(drill)+'</p><div class="row">'+gtLink(label,url)+gtLink("IELTS · Sample test resmi",gtOfficial)+'</div><p class="small muted">Rangkuman dan contoh latihan original; referensi eksternal bersifat opsional.</p></div>';
+}
+function gt6LessonModal(key,s,q){
+ const body=gt6LessonBody(key,s,q);if(!body)return;
+ modal(key,body,()=>{}, {submit:"Selesai"});$("#submitModal").hidden=true;$("#cancelModal").textContent="Tutup";
+}
+const gt6OldReview=gt5ReviewDetail;
+gt5ReviewDetail=function(a,s,q,i,d){
+ return gt6OldReview(a,s,q,i,d)+(d.correct===false?'<div class="gt6-study-link"><span>Materi: <strong>'+esc(gt6Key(s,q))+'</strong></span>'+action("Pelajari materi","gt6-lesson","secondary",s.id+"|"+i)+'</div>':"");
+};
+function gt6Priority(a,s){
+ const groups=new Map();
+ (a.details||[]).forEach((d,i)=>{const q=s.questions?.[i];if(!q||d.correct!==false)return;const k=gt6Key(s,q),v=groups.get(k)||{key:k,i,count:0};v.count++;groups.set(k,v);});
+ if(s.skill==="Writing")for(const f of gtWritingFlags(a.text)){const v=groups.get(f.topic)||{key:f.topic,count:0,writing:true};v.count++;groups.set(f.topic,v);}
+ const ranked=[...groups.values()].sort((a,b)=>b.count-a.count);
+ const card=v=>'<div class="gt6-study-link"><div><strong>'+esc(v.key)+'</strong><p class="small muted">'+v.count+(v.writing?' pola terdeteksi (cek manual)':' jawaban salah')+' · review materi & cek pemahaman</p></div>'+action("Pelajari",v.writing?"gt6-topic":"gt6-lesson","secondary",v.writing?v.key:s.id+"|"+v.i)+'</div>';
+ return (ranked.length?'<div class="card section"><h2>Materi yang perlu lo pelajari</h2><p class="subtitle">Mulai dari topik dengan kesalahan terbanyak. Pilih satu atau dua dulu, lalu coba soal lain.</p>'+ranked.slice(0,3).map(card).join("")+(ranked.length>3?'<details class="gt5-detail"><summary>Topik lainnya ('+(ranked.length-3)+')</summary>'+ranked.slice(3).map(card).join("")+'</details>':"")+'</div>':"");
+};
+const gt6OldResult=practiceResult;
+practiceResult=function(a){
+ const html=gt6OldResult(a),s=a&&getSet(a.set);if(!s)return html;
+ const panel=gt6Priority(a,s);if(!panel)return html;
+ const marker='<div class="card section">'+sectionHead("Subskill yang perlu ditingkatkan","Urutan dari akurasi terendah. Jumlah soal kecil, gunakan sebagai indikasi awal.");
+ return html.includes(marker)?html.replace(marker,panel+marker):html+panel;
+};
+const gt6OldResources=resources;
+resources=function(){
+ const group=(title,keys)=>'<details class="gt5-detail"><summary>'+esc(title)+' · '+keys.length+' materi</summary><div class="gt6-library">'+keys.map(k=>action(k,"gt6-topic","secondary",k)).join("")+'</div></details>';
+ return '<div class="card section"><h2>Pustaka materi ringkas</h2><p class="subtitle">Pelajari satu konsep, coba contoh, lalu cek pemahaman. Bisa dibuka ulang tanpa mengerjakan soal.</p>'+group("Grammar",Object.keys(gt6Exercises))+group("Reading",["True/False/Not Given","Matching headings","Matching information","Evidence & paraphrase","Completion & spelling","Inference & main idea"])+group("Listening",["Distractors & corrections","Numbers, time & spelling","Listening comprehension","Completion & spelling","Inference & main idea"])+'</div>'+gt6OldResources();
+};
+const gt6OldAction=practiceAction;
+practiceAction=function(a,id){
+ if(a==="gt6-pause"){gt6Pause();return true}
+ if(a==="gt6-resume"){gt6Resume();return true}
+ if(a==="daily-stop"){const ended=gtManualStop();if(ended)gtDailyReflection(today());return true}
+ if(a==="gt6-lesson"){const [sid,i]=id.split("|"),s=getSet(sid),q=s?.questions?.[Number(i)];if(q)gt6LessonModal(gt6Key(s,q),s,q);return true}
+ if(a==="gt6-topic"){gt6LessonModal(id);return true}
+ return gt6OldAction(a,id);
+};

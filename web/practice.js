@@ -100,7 +100,7 @@ function leavePracticeForeground(){pausePracticeTimer();stopPracticeAudio()}
 document.addEventListener("visibilitychange",()=>{if(document.hidden)leavePracticeForeground()});
 document.addEventListener("freeze",leavePracticeForeground);
 window.addEventListener("pagehide",leavePracticeForeground);
-window.addEventListener("blur",leavePracticeForeground);
+// A visible site should not pause because a native control or split view takes focus.
 function passageHtml(s){return s.passage?'<div class="card passage"><h2>Bacaan</h2>'+s.passage.map(([label,p])=>'<p><strong>'+label+'</strong> '+esc(p)+'</p>').join("")+'</div>':""}
 function audioHtml(s,d){return '<div class="card section"><h2>Audio Listening</h2><p class="subtitle">Audio sintetis dari teks original melalui text-to-speech perangkat. Baca soal sebelum memutar. Untuk simulasi, putar sekali.</p><div class="row" style="margin-top:12px">'+action(d.plays?"Putar ulang audio":"Putar audio","paudio","primary")+action("Hentikan","pstop")+'<span id="audio-status" class="small muted">'+d.plays+' kali diputar</span></div><p class="small muted" style="margin-top:10px">Jika suara perangkat tidak tersedia, gunakan audio resmi dari Referensi. Transkrip latihan muncul sesudah pengumpulan jawaban.</p></div>'}
 function tableHtml(s){return s.table?'<div class="table-wrap"><table><thead><tr>'+s.table.headers.map(h=>'<th>'+esc(h)+'</th>').join("")+'</tr></thead><tbody>'+s.table.rows.map(row=>'<tr>'+row.map(c=>'<td>'+esc(c)+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>':""}

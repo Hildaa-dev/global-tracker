@@ -34,3 +34,12 @@
 .gt-daily-dot{width:6px;height:6px;border-radius:50%;background:#c5d5d8}.gt-daily-dot.active{background:#388c75}
 #gt-daily-active[hidden]{display:none!important}#gt-daily-active{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12px;padding:7px 9px;border-radius:12px;background:#dfefe8;color:#205d59;border:1px solid white}
 @media(max-width:600px){.gt-daily-metrics{gap:6px}.gt-daily-metrics>div{padding:8px}.gt-daily-metrics strong{font-size:16px}.gt-daily-metrics label{font-size:11px}.gt5-detail-body{padding:0 10px 10px}.gt-daily-clock{font-size:30px}}
+
+/* GLOBAL_TRACK_TIMER_LESSONS_V6 */
+.gt6-study-link{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px;border:1px solid rgba(89,137,128,.22);border-radius:14px;margin:10px 0;background:rgba(228,244,238,.47)}
+.gt6-study-link p{margin:4px 0 0}
+.gt6-lesson h3{font-size:1rem;margin:19px 0 6px}
+.gt6-lesson p{margin:6px 0 12px;line-height:1.6;overflow-wrap:anywhere}
+.gt6-example{padding:14px 16px;border-radius:14px;border:1px solid rgba(89,137,128,.25);background:rgba(228,244,238,.55)}
+.gt6-library{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0}
+#gt6-status{display:block;margin:8px 0;color:var(--muted,#526567)}
