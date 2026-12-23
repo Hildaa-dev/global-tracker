@@ -174,7 +174,7 @@ function gtTopic(skill,t,level){
  if(/task achievement|task response|coherence|lexical|pronunciation|fluency/i.test(t))return ["IELTS · rubrik resmi",gtRubric,/coherence/i.test(t)?"Susun outline 4 paragraf dan cek apakah tiap ide berkembang secara logis.":/lexical/i.test(t)?"Ganti 5 kata berulang dengan collocation yang tepat; jangan memaksakan kosakata sulit.":/pronunciation|fluency/i.test(t)?"Rekam jawaban dan minta feedback audio; tandai pengulangan atau bagian yang tidak jelas.":"Bandingkan respons dengan instruksi dan descriptor; revisi bagian yang belum menjawab pertanyaan."];
  return base;
 }
-const gtLink=(label,url)=>'<a class="secondary resource-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>';
+const gtLink=(label,url)=>'<a class="secondary resource-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
 function gtWeak(a){
  const m=new Map();
  for(const d of (Array.isArray(a?.details)?a.details:[])){
@@ -1199,7 +1199,17 @@ function gt6LessonBody(key,s,q){
  let [label,url,drill]=gtTopic(s?.skill||(grammar?"Grammar":"Reading"),key,s?.level||"Medium");
  if(key==="Present perfect"){label="British Council · Present perfect";url=gtGrammar+"/present-perfect";}
  if(key==="Gradable & non-gradable adjectives"){label="British Council · Adjectives";url=gtGrammar+"/adjectives-gradable-non-gradable";}
- const specific=q?'<div class="note"><strong>Hubungan dengan soal lo</strong><p>'+esc(q.prompt)+'</p><p><strong>Jawaban benar:</strong> '+esc(q.answer.join(" / "))+'</p>'+(s.skill==="Grammar"?'<p>'+esc(gt5GrammarRule(q)[0])+'</p>':'')+'<p>'+esc(q.explain||"Bandingkan jawaban dengan bukti dari materi.")+'</p></div>':"";
+ const atSkill=key==="Prepositions"&&/good\s+_{2,}/i.test(q?.prompt||"")&&q.answer.includes("at");
+ if(atSkill){
+ rule="Untuk menyebut kemampuan seseorang, pakai be good at. Setelah at, tulis nama bidang atau aktivitas.";
+ steps="Pilih am, is, atau are sesuai subjek. Tambahkan good at, lalu kata benda atau kata kerja berakhiran -ing.";
+ example="She is good at explaining difficult ideas.";
+ why="Explaining menyebut aktivitas yang dia kuasai. Kalau menyebut bidang, lo juga bisa bilang She is good at maths.";
+ exercise="My students are good at ___ bugs. (find / finding)";
+ answer="Finding. Setelah preposisi at, gunakan bentuk -ing untuk menyebut aktivitas.";
+ drill="Tulis dua kalimat tentang kelas lo. Sebutkan satu bidang yang lo kuasai dan satu aktivitas yang murid lo kuasai.";
+ }
+ const specific=q?'<div class="note"><strong>Hubungan dengan soal lo</strong><p>'+esc(q.prompt)+'</p><p><strong>Jawaban benar:</strong> '+esc(q.answer.join(" / "))+'</p>'+(s.skill==="Grammar"?'<p>'+esc(atSkill?'She is good at explaining ideas. Kata at menghubungkan good dengan aktivitas explaining ideas.':gt5GrammarRule(q)[0])+'</p>':'')+(atSkill?'':'<p>'+esc(q.explain||"Bandingkan jawaban dengan bukti dari materi.")+'</p>')+'</div>':"";
  return '<div class="gt6-lesson"><p class="subtitle">'+esc(s?.skill||(grammar?"Grammar":"IELTS"))+' · Materi ringkas</p><h3>Konsep dasar</h3><p>'+esc(rule)+'</p><h3>Cara pakai</h3><p>'+esc(steps)+'</p><div class="gt6-example"><strong>Contoh & penjelasan</strong><p>'+esc(example)+'</p><p>'+esc(why)+'</p></div>'+specific+'<h3>Cek pemahaman</h3><p>'+esc(grammar?exercise:"Coba jawab ulang contoh dengan alasan sendiri sebelum membuka kunci.")+'</p><details class="gt5-detail"><summary>Lihat jawaban</summary><p>'+esc(answer)+'</p></details><h3>Kalau mau belajar lebih lanjut</h3><p>'+esc(drill)+'</p><div class="row">'+gtLink(label,url)+gtLink("IELTS · Sample test resmi",gtOfficial)+'</div><p class="small muted">Rangkuman dan contoh latihan original; referensi eksternal bersifat opsional.</p></div>';
 }
 function gt6LessonModal(key,s,q){
@@ -1246,7 +1256,7 @@ const g7Live=gtDailyUpdateLive;
 gtDailyUpdateLive=function(){
  g7Live();
  const b=$("#gt-daily-active");
- if(b){b.dataset.action=gtManual?.paused?"g7continue":"daily-open";if(gtManual?.paused){b.textContent="▶ Lanjutkan "+gtDailyClockText(gtManual.ms);b.title="Lanjutkan sesi belajar"}}
+ if(b){b.dataset.action=gtManual?.paused?"g7continue":"daily-open";if(gtManual?.paused){b.textContent="Lanjutkan · "+gtDailyClockText(gtManual.ms);b.title="Lanjutkan sesi belajar"}}
  const t=$("#gt6-toggle");if(t){t.type="button";t.dataset.action="g7toggle";t.disabled=false}
 };
 function g7Back(){
@@ -1330,7 +1340,7 @@ function g7Topic(r){return g7Store().topics[r.k]??={runs:[]}}
 const g7Btn=(label,a,r,style="secondary")=>action(label,"g7"+a,style,encodeURIComponent(r.k));
 function g7Compare(r){
  const b=r.base,l=r.last,delta=r.score-g7Pct(b);
- return '<strong>'+esc(r.title)+'</strong><div class="small muted">'+esc(r.s.skill+" · "+r.s.level+" · "+r.status)+'</div><p>Awal '+b.hits+'/'+b.n+' ('+g7Pct(b)+'%)'+(b===l?' · belum ada pembanding':' → '+l.hits+'/'+l.n+' ('+r.score+'%) · '+(delta>0?"+":"")+delta+' poin persentase')+'</p>'+bar(r.score,100)+
+ return '<strong>'+esc(r.title)+'</strong><div class="small muted">'+esc(r.s.skill+" · "+r.s.level+" · "+r.status)+'</div><p>Awal '+b.hits+'/'+b.n+' ('+g7Pct(b)+'%)'+(b===l?' · belum ada pembanding':' · Terbaru '+l.hits+'/'+l.n+' ('+r.score+'%) · '+(delta>0?"+":"")+delta+' poin persentase')+'</p>'+bar(r.score,100)+
  '<p class="small muted">'+(r.next?(r.due?'Jatuh tempo · ':'Review · ')+r.next:r.t.start?'Siklus selesai':'Pelajari materi untuk memulai jadwal')+' · '+r.miss+' salah di tes reguler</p><div class="row">'+g7Btn("Materi","learn",r)+g7Btn(r.t.start?"Tes ulang":"Coba tes","test",r,"primary")+'</div>'
 }
 function g7Quiz(r){
@@ -1369,7 +1379,7 @@ function g7Stats(rows){
  const logs=Object.entries(P().weeklyMocks||{}).filter(([,m])=>m.status==="Selesai").sort().reverse();
  const scores=Object.keys(state.weeks).sort().reverse().map(k=>[k,state.weeks[k]]).filter(([,w])=>bandOverall(w)!=null);
  const count=Object.values(gtDailyStore().days).reduce((a,d)=>a+(d.sessions?.length||0),0);
- return '<details class="g7stats"><summary>Progres skill & target IELTS 8.0</summary><p>'+count+' catatan sesi · '+gtDailyStreak().current+' hari beruntun · '+rows.filter(r=>r.master).length+'/'+rows.length+' topik per level dikuasai</p><p class="small muted">Dikuasai setelah ≥90% pada tiga tes di hari berbeda dengan minimal tiga soal baru per tes, termasuk tes retensi setelah tujuh hari. Sampel kecil masih bisa berubah.</p>'+rows.map(r=>'<div class="gt-coach-item">'+g7Compare(r)+'<details><summary>Riwayat · '+r.t.runs.length+' tes ulang</summary>'+r.t.runs.map(z=>'<p>'+z.date+' · '+z.total+'/'+z.count+' benar · '+z.n+' baru '+(z.retention?' · retensi':'')+'</p>').join("")+'</details></div>').join("")+'<h3>Mock mingguan</h3>'+logs.slice(0,8).map(([k,m])=>'<p>'+esc(m.date||k)+' · '+esc(["l","r","w","s"].map(x=>x.toUpperCase()+" "+(m[x]||"—")).join(" · "))+'</p>').join("")+'<h3>Band latihan mingguan</h3>'+(scores.slice(0,6).map(([k,w])=>'<p>'+k+' · '+skills.map(s=>s[0]+" "+esc(w.scores[s])).join(" · ")+' · Overall '+bandOverall(w).toFixed(1)+' · Sisa '+Math.max(0,8-bandOverall(w)).toFixed(1)+'</p>').join("")||'<p>Isi keempat band mingguan untuk melihat jarak ke target. Akurasi latihan tidak dikonversi ke band.</p>')+action("Catat mock test","gt-mock-open")+'</details>'
+ return '<details class="g7stats"><summary>Progres skill & target IELTS 8.0</summary><p>'+count+' catatan sesi · '+gtDailyStreak().current+' hari beruntun · '+rows.filter(r=>r.master).length+'/'+rows.length+' topik per level dikuasai</p><p class="small muted">Dikuasai setelah ≥90% pada tiga tes di hari berbeda dengan minimal tiga soal baru per tes, termasuk tes retensi setelah tujuh hari. Sampel kecil masih bisa berubah.</p><div class="gt72-grid">'+rows.map(r=>'<div class="gt-coach-item">'+g7Compare(r)+(!r.t.runs.length?'<span class="gt72-empty">Belum ada tes ulang</span>':'<details><summary>Riwayat · '+r.t.runs.length+' tes ulang</summary>'+r.t.runs.map(z=>'<p>'+z.date+' · '+z.total+'/'+z.count+' benar · '+z.n+' baru '+(z.retention?' · retensi':'')+'</p>').join("")+'</details>')+'</div>').join("")+'</div><h3>Mock mingguan</h3>'+logs.slice(0,8).map(([k,m])=>'<p>'+esc(m.date||k)+' · '+esc(["l","r","w","s"].map(x=>x.toUpperCase()+" "+(m[x]||"—")).join(" · "))+'</p>').join("")+'<h3>Band latihan mingguan</h3>'+(scores.slice(0,6).map(([k,w])=>'<p>'+k+' · '+skills.map(s=>s[0]+" "+esc(w.scores[s])).join(" · ")+' · Overall '+bandOverall(w).toFixed(1)+' · Sisa '+Math.max(0,8-bandOverall(w)).toFixed(1)+'</p>').join("")||'<p>Isi keempat band mingguan untuk melihat jarak ke target. Akurasi latihan tidak dikonversi ke band.</p>')+action("Catat mock test","gt-mock-open")+'</details>'
 }
 function g7Home(){
  const rows=g7Rows(),st=g7Store(),day=st.days[today()]??={done:{}},m=day.mode??st.mode;
@@ -1379,7 +1389,7 @@ function g7Home(){
  const launch=skill=>action("Buka","g7skill","secondary",skill);
  const times=[[5,10,5,0],[10,15,20,15],[20,30,30,40]][m];
  const key=focus?encodeURIComponent(focus.k):"awal";
- return '<section class="card section g7home"><div class="between"><h2>Fokus hari ini <small style="font-size:12px;font-weight:500">V7.1</small></h2><strong>'+times.reduce((a,b)=>a+b,0)+' menit</strong></div><div class="row">'+["Ringan","Normal","Intensif"].map((x,i)=>action(x,"g7mode",i===m?"primary":"secondary",String(i))).join("")+'</div>'+
+ return '<section class="card section g7home"><div class="between"><h2>Fokus hari ini <small style="font-size:12px;font-weight:500">V7.2</small></h2><strong>'+times.reduce((a,b)=>a+b,0)+' menit</strong></div><div class="row">'+["Ringan","Normal","Intensif"].map((x,i)=>action(x,"g7mode",i===m?"primary":"secondary",String(i))).join("")+'</div>'+
  (focus?'<p>'+esc(focus.title)+' · '+esc(focus.s.level)+(focus.due?' · waktunya review':'')+'</p>':'<p>Mulai tes pertama untuk menentukan fokus pribadi.</p>')+
  task("learn"+key,focus?"Pelajari kesalahan":"Review grammar",times[0],focus?g7Btn("Materi","learn",focus):action("Materi","goresources"))+
  task("test"+key,focus?"Tes ulang terarah":"Tes diagnostik Grammar",times[1],focus?g7Btn("Mulai","test",focus):launch("Grammar"))+
@@ -1426,3 +1436,5 @@ window.addEventListener("blur",()=>{
  if(g7Link){g7Hide();return}
  setTimeout(()=>{if(!document.hidden&&!document.hasFocus()&&!g7Away){gt6Pause(false);leavePracticeForeground()}},600)
 });
+
+// GT_UI_72
