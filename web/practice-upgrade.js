@@ -1005,7 +1005,7 @@ function gtDailyView(){
  const bySkill={};for(const k of allDays)for(const session of gtDailyDay(k).sessions){bySkill[session.skill]=(bySkill[session.skill]||0)+gtDailySafeMs(session)}
  const max=Math.max(st.target*60000,...recent.map(gtDailyMs)),logs=d.sessions.slice().sort((a,b)=>b.createdAt-a.createdAt);
  return '<div class="page-head"><div><div class="overline">GLOBAL TRACK · DAILY LOG</div><h1>Catat langkah kecil hari ini.</h1><p class="subtitle">Belajar di aplikasi tercatat otomatis selama timer latihan berjalan. Stopwatch manual untuk buku, proyek, kursus, atau persiapan karier.</p></div>'+action("Atur target & reminder","daily-settings","secondary")+'</div>'+gtDailyTodayCard()+
- '<div class="card section gt-daily-timer"><div class="between"><div><h2>Stopwatch belajar</h2><p class="subtitle">'+(gtManual?esc(gtManual.meta.title)+" · "+esc(gtManual.meta.skill):"Belajar apa hari ini?")+'</p></div><strong id="gtd-clock" class="gt-daily-clock">'+gtDailyClockText(gtManual?.ms||0)+'</strong></div><div class="row">'+(gtManual?'<button id="gt6-toggle" class="secondary" data-action="'+(gtManual.paused?"gt6-resume":"gt6-pause")+'">'+(gtManual.paused?"Lanjutkan":"Jeda")+'</button>'+action("Stop & catat hasil","daily-stop","primary"):action("Mulai sesi","daily-start","primary"))+action("Catat waktu manual","daily-add","secondary",date)+'</div><small id="gt6-status" aria-live="polite"></small><small class="muted">Stopwatch tetap berjalan saat pindah menu atau mengerjakan soal. Countdown soal terpisah; durasi Daily Log tidak dobel. Tab tersembunyi, keluar, refresh atau layar terkunci menjeda stopwatch; lanjutkan sendiri. Ketika stopwatch dijeda, Daily Log tidak menambah durasi dari countdown. Aktivitas di luar situs bisa dicatat manual.</small></div>'+
+ '<div class="card section gt-daily-timer"><div class="between"><div><h2>Stopwatch belajar</h2><p class="subtitle">'+(gtManual?esc(gtManual.meta.title)+" · "+esc(gtManual.meta.skill):"Belajar apa hari ini?")+'</p></div><strong id="gtd-clock" class="gt-daily-clock">'+gtDailyClockText(gtManual?.ms||0)+'</strong></div><div class="row">'+(gtManual?'<button id="gt6-toggle" class="secondary" data-action="'+(gtManual.paused?"gt6-resume":"gt6-pause")+'">'+(gtManual.paused?"Lanjutkan":"Jeda")+'</button>'+action("Stop & catat hasil","daily-stop","primary"):action("Mulai sesi","daily-start","primary"))+action("Catat waktu manual","daily-add","secondary",date)+'</div><small id="gt6-status" aria-live="polite"></small><small class="muted">Stopwatch tetap berjalan saat pindah menu atau mengerjakan soal. Countdown soal terpisah; durasi Daily Log tidak dobel. Klik link eksternal saat stopwatch aktif untuk mencatat waktu referensi saat kembali. Pindah tab biasa, keluar atau refresh menjeda sesi. Klik Lanjutkan di atas. Ketika stopwatch dijeda, Daily Log tidak menambah durasi dari countdown. Aktivitas di luar situs bisa dicatat manual.</small></div>'+
  '<div class="card section"><div class="between"><div><h2>Ritme 7 hari terakhir</h2><p class="subtitle">Total minggu ini dibanding target gabungan IELTS + karier.</p></div><div><strong id="gtd-week-live">'+fmt(weekMs/3600000)+' jam</strong> / '+fmt(targetWeek)+' jam</div></div><div class="gt-daily-chart">'+recent.map(k=>'<button class="gt-daily-chart-day" data-action="daily-date" data-id="'+k+'" title="'+k+' · '+esc(gtDailyDuration(gtDailyMs(k)))+'"><span>'+Math.round(gtDailyMs(k)/60000)+'m</span><div class="gt-daily-chart-track"><i style="height:'+Math.max(gtDailyMs(k)?5:0,Math.round(gtDailyMs(k)/max*100))+'%"></i></div><small>'+esc(parseDate(k).toLocaleDateString("id-ID",{weekday:"short"}))+'</small><span class="gt-daily-dot '+(gtDailyActive(k)?"active":"")+'"></span></button>').join("")+'</div><div class="gt-daily-metrics"><div><label>Streak terbaik</label><strong>'+stats.best+' hari</strong></div><div><label>Hari aktif</label><strong>'+stats.total+'</strong></div><div><label>Total sejak fitur aktif</label><strong>'+fmt(allMs/3600000)+' jam</strong></div></div></div>'+
  '<div class="card section"><div class="between"><div><h2>Skill yang sudah dilatih</h2><p class="subtitle">Durasi akumulasi sejak fitur Daily Log diaktifkan. Waktu tidak otomatis berarti proficiency.</p></div>'+action("Lihat hasil & kelemahan","daily-history","secondary")+'</div>'+(Object.keys(bySkill).length?Object.entries(bySkill).sort((a,b)=>b[1]-a[1]).map(([k,v])=>'<div class="gt-coach-item"><div class="between"><strong>'+esc(k)+'</strong><span>'+fmt(v/60000)+' menit</span></div>'+bar(v,allMs)+'</div>').join(""):'<p class="muted">Belum ada waktu yang tercatat.</p>')+'</div>'+
  '<div class="card section"><div class="between"><h2>Daily log · '+esc(date)+'</h2><div class="row">'+action("‹","daily-date","secondary",shift(date,-1))+(date<today()?action("›","daily-date","secondary",shift(date,1)):"")+action("Hari ini","daily-date","link-button",today())+'</div></div><p><strong>Total: '+gtDailyDuration(ms)+'</strong> · IELTS '+fmt(area.IELTS/60000)+' menit · Karier '+fmt(area.Karier/60000)+' menit</p><div class="row">'+action("Tulis refleksi","daily-reflect","primary",date)+action("Tambah sesi manual","daily-add","secondary",date)+'</div>'+(d.reflection?'<div class="gt-coach-item"><strong>Yang gue dapat</strong><p>'+esc(d.reflection)+'</p>'+(d.next?'<strong>Langkah berikutnya</strong><p>'+esc(d.next)+'</p>':"")+'</div>':'<p class="muted">Belum ada refleksi. Tulis 1 hal yang dipahami atau diselesaikan.</p>')+(logs.length?logs.map(s=>'<div class="gt-coach-item"><div class="between"><div><strong>'+esc(s.title)+'</strong><p class="small muted">'+esc(s.category)+' · '+esc(s.skill)+' · '+esc(s.source==="practice"?"Timer latihan":s.source==="stopwatch"?"Stopwatch":"Durasi manual")+'</p></div><strong data-gtd-session="'+esc(date+"|"+s.id)+'">'+gtDailyDuration(gtDailySafeMs(s))+'</strong></div>'+(s.note?'<p>'+esc(s.note)+'</p>':"")+action(s.note?"Edit catatan":"Catat yang dipelajari","daily-session","secondary",date+"|"+s.id)+'</div>').join(""):'<p class="muted">Belum ada sesi pada hari ini.</p>')+'</div><div class="card section"><h2>Reminder · '+esc(st.time)+'</h2><p>'+esc(gtDailyNotificationStatus())+'</p><p class="small muted">Reminder bersyarat hanya berjalan saat website aktif/terbuka kembali; bukan background push saat website tertutup. Catatan dan streak disimpan di perangkat ini, ikut ekspor backup.</p><div class="row">'+action("Izinkan notifikasi browser","daily-notify","secondary")+action("Ubah reminder","daily-settings","secondary")+'</div></div>';
@@ -1017,7 +1017,7 @@ practiceAction=function(a,id){
  if(a==="gt5-expand"||a==="gt5-collapse"){document.querySelectorAll(".gt5-detail").forEach(el=>el.open=a==="gt5-expand");return true}
  if(a==="daily-open"){gtDailySelected=today();go("daily");return true}
  if(a==="daily-date"){if(/^\d{4}-\d{2}-\d{2}$/.test(id)&&id<=today()){gtDailySelected=id;render()}return true}
- if(a==="daily-start"){if(gtManual){gtDailySelected=today();go("daily");return true}modal("Mulai sesi belajar",'<div class="form-stack">'+selectField("Area","category",["IELTS","Karier"],"IELTS")+selectField("Skill / kegiatan","skill",gtDailyKinds,"Grammar")+field("Apa yang akan dipelajari?","title","","Contoh: review grammar Cambridge")+'<p class="small muted">Timer tetap berjalan di semua menu dan latihan selama situs terlihat. Timer dijeda saat halaman tersembunyi atau keluar; lanjutkan jika sudah kembali.</p></div>',d=>{if(!d.title.trim()){toast("Isi judul sesi.");return false}gtManualStart(d.category,d.skill,d.title.trim());});return true}
+ if(a==="daily-start"){if(gtManual){gtDailySelected=today();go("daily");return true}modal("Mulai sesi belajar",'<div class="form-stack">'+selectField("Area","category",["IELTS","Karier"],"IELTS")+selectField("Skill / kegiatan","skill",gtDailyKinds,"Grammar")+field("Apa yang akan dipelajari?","title","","Contoh: review grammar Cambridge")+'<p class="small muted">Timer tetap berjalan di semua menu dan latihan selama situs terlihat. Buka link belajar dari sini dan konfirmasi durasinya saat kembali. Pindah tab biasa menjeda sesi.</p></div>',d=>{if(!d.title.trim()){toast("Isi judul sesi.");return false}gtManualStart(d.category,d.skill,d.title.trim());});return true}
  if(a==="daily-stop"){const ended=gtManualStop();if(ended){const date=today(),r=gtDailyFind(date,ended.meta.id);if(r)gtDailySessionModal(date,r.id)}return true}
  if(a==="daily-add"){gtDailySessionModal(id);return true}
  if(a==="daily-session"){const [date,sid]=id.split("|");gtDailySessionModal(date,sid);return true}
@@ -1027,7 +1027,7 @@ practiceAction=function(a,id){
  if(a==="daily-history"){practiceView="history";go("practice");return true}
  return gt5OldAction(a,id);
 };
-document.addEventListener("visibilitychange",()=>{if(document.hidden)gt6Pause(false);else{gtDailyCheckReminder();gtDailyUpdateLive()}});
+document.addEventListener("visibilitychange",()=>{if(document.hidden)g7Hide();else{g7Back();gtDailyCheckReminder()}});
 document.addEventListener("freeze",()=>gt6Pause(false));
 // Do not pause on blur: native controls, dialogs and split views can blur a still-visible site.
 window.addEventListener("pagehide",()=>gt6Pause(false));
@@ -1058,7 +1058,7 @@ function gt6MarkPaused(){
 function gt6Flush(){
  if(!gtManual||gtManual.paused)return;
  const now=practiceNow(),delta=now-gtManual.last;gtManual.last=now;
- if(!Number.isFinite(delta)||delta<0||delta>15000){gt6MarkPaused();return}
+ if(!Number.isFinite(delta)||delta<0||delta>15000){if(document.hidden)gt6MarkPaused();return}
  if(delta>0){gtManual.ms+=delta;gtDailyAccrue(gtManual.segment||gtManual.meta,delta);gt6Checkpoint();}
 }
 gtManualTick=function(){
@@ -1073,7 +1073,7 @@ function gt6Pause(repaint=true){
  if(repaint&&tab==="daily")render();else gtDailyUpdateLive();
 }
 function gt6Resume(){
- if(!gtManual||!gtManual.paused||document.hidden)return;
+ if(!gtManual||!gtManual.paused)return;
  // Flush the independent exam timer before changing ownership of study time.
  if(practiceTimerSession)accruePracticeTimer();
  gtManual.last=practiceNow();gtManual.segment=gt6Context();gtManual.paused=false;
@@ -1235,3 +1235,190 @@ practiceAction=function(a,id){
  if(a==="gt6-topic"){gt6LessonModal(id);return true}
  return gt6OldAction(a,id);
 };
+
+// GLOBAL_TRACK_V7
+let g7Link=null,g7Away=null;
+const g7Live=gtDailyUpdateLive;
+gtDailyUpdateLive=function(){
+ g7Live();
+ const b=$("#gt-daily-active");
+ if(b){b.dataset.action=gtManual?.paused?"g7continue":"daily-open";if(gtManual?.paused){b.textContent="▶ Lanjutkan "+gtDailyClockText(gtManual.ms);b.title="Lanjutkan sesi belajar"}}
+ const t=$("#gt6-toggle");if(t){t.type="button";t.dataset.action="g7toggle";t.disabled=false}
+};
+function g7Back(){
+ if(document.hidden)return;
+ gtDailyUpdateLive();timerDisplay();
+ if(!g7Away)return;
+ const a=g7Away;g7Away=null;
+ if(!gtManual||a.id!==gtManual.meta.id)return;
+ const secs=Math.max(0,Math.floor((Date.now()-a.start)/1000));
+ const prior=dialog.open?{html:$("#modalBody").innerHTML,title:$("#modalTitle").textContent}:null;
+ if(prior)dialog.close();
+ modal("Belajar di "+a.host,'<p>Lo membuka referensi selama '+gtDailyDuration(secs*1000)+'. Sesuaikan dengan waktu belajar aktif. Isi 0 untuk melewati.</p><div class="form-stack">'+field("Menit","mins",Math.floor(secs/60),"","number")+field("Detik","secs",secs%60,"","number")+'</div>',d=>{
+ const n=Number(d.mins)*60+Number(d.secs);
+ if(!Number.isInteger(n)||n<0||n>secs||+d.mins<0||+d.secs<0||+d.secs>=60){toast("Periksa menit dan detik sesuai durasi yang tersedia.");return false}
+ if(!gtManual||gtManual.meta.id!==a.id)return;
+ const meta={...a.meta,id:a.id+"-ref-"+uid(),source:"stopwatch",title:"Referensi · "+a.host};
+ for(let start=a.start,end=start+n*1000;start<end;){
+ const date=new Date(start),next=new Date(date.getFullYear(),date.getMonth(),date.getDate()+1).getTime(),to=Math.min(end,next);
+ gtDailyRecord(dateKey(date),meta,to-start);start=to}
+ gtManual.ms+=n*1000;gt6Checkpoint();gt6Resume();
+ },{submit:"Simpan & lanjutkan"});
+ $("#cancelModal").textContent="Lewati & tetap jeda";
+ if(prior&&prior.html.includes("g7studied"))setTimeout(()=>dialog.addEventListener("close",()=>{if(dialog.open)return;modal(prior.title,prior.html,()=>{});$("#submitModal").hidden=true;$("#cancelModal").textContent="Tutup"},{once:true}),0);
+}
+document.addEventListener("click",e=>{
+ const link=e.target.closest("a[href]");g7Link=null;
+ if(!link||!gtManual||gtManual.paused||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ const u=new URL(link.href,location.href);
+ if(!/^https?:$/.test(u.protocol)||u.origin===location.origin)return;
+ link.target="_blank";link.rel="noopener noreferrer";
+ g7Link={host:u.hostname,start:Date.now(),id:gtManual.meta.id,meta:gtManual.segment||gtManual.meta};
+},true);
+function g7Hide(){
+ if(g7Link&&gtManual&&!gtManual.paused&&Date.now()-g7Link.start<3000)g7Away={...g7Link,start:Date.now()};
+ g7Link=null;gt6Pause(false)
+}
+window.addEventListener("pageshow",g7Back);
+window.addEventListener("focus",g7Back);
+window.addEventListener("pagehide",()=>{g7Away=g7Link=null});
+const g7Store=()=>P().learning7??={topics:{},days:{},mode:1};
+const g7Id=(s,q)=>JSON.stringify([s.skill,s.level,gt6Key(s,q)]);
+function g7Signature(s,q){
+ const ctx=gt5Source(s,q);
+ return JSON.stringify([s.skill,gt5Prompt(q).trim().toLowerCase(),ctx.audio||ctx.ps?.map(p=>p[1])||""]);
+}
+const g7Pool=new Map();
+for(const s of BANK.filter(s=>s.questions&&!s.legacySource))s.questions.forEach((q,i)=>{
+ const k=g7Id(s,q);if(!g7Pool.has(k))g7Pool.set(k,[]);
+ g7Pool.get(k).push({s,q,i,sig:g7Signature(s,q)});
+});
+const g7Steps=[0,1,3,7,14,30];
+const g7Pct=r=>Math.round(100*r.hits/r.n);
+function g7Rows(){
+ const rows=new Map(),st=g7Store(),prior=new Map();
+ for(const t of Object.values(st.topics))for(const z of t.runs)for(const sig of z.used)if(!prior.has(sig))prior.set(sig,z.time);
+ for(const a of [...P().attempts].sort((a,b)=>a.time-b.time)){
+ const s=getSet(a.set);if(!s?.questions)continue;
+ const buckets=new Map();
+ (a.details||[]).forEach((d,i)=>{
+ const q=s.questions[i];if(!q||typeof d?.correct!=="boolean")return;
+ const k=g7Id(s,q);if(!rows.has(k))rows.set(k,{k,s,q,i,title:gt6Key(s,q),seen:new Set(),tests:[],miss:0});
+ const r=rows.get(k),sig=g7Signature(s,q);
+ if(!d.correct){r.miss++;r.s=s;r.q=q;r.i=i}
+ if(r.seen.has(sig)||(r.tests.length&&prior.get(sig)<a.time))return;r.seen.add(sig);
+ const z=buckets.get(k)||{date:a.date,time:a.time||0,n:0,hits:0};z.n++;z.hits+=+d.correct;buckets.set(k,z)
+ });
+ for(const [k,v] of buckets)rows.get(k).tests.push(v);
+ }
+ for(const r of rows.values()){
+ const t=st.topics[r.k]||{runs:[]};r.t=t;
+ for(const run of t.runs)for(const sig of run.used)r.seen.add(sig);
+ if(!r.tests.length){rows.delete(r.k);continue}r.base=r.tests[0];r.all=[...r.tests,...t.runs.filter(z=>z.n)].sort((a,b)=>a.time-b.time);r.last=r.all.at(-1);
+ r.next=t.due||null;r.due=r.next&&r.next<=today();r.score=g7Pct(r.last);
+ const three=r.all.filter(z=>z.n>=3).slice(-3);
+ r.master=three.length===3&&new Set(three.map(z=>z.date)).size===3&&three.every(z=>z.hits/z.n>=.9)&&three.some(z=>z.retention)&&r.score>=90;
+ r.status=r.master?"Dikuasai":r.last.n<3?"Data terbatas":r.score<50?"Fondasi":r.score<70?"Berkembang":r.score<80?"Membaik":r.score<90?"Mahir":"Kandidat penguasaan";
+ }
+ return [...rows.values()].sort((a,b)=>Number(!!b.due)-Number(!!a.due)||Number(a.master)-Number(b.master)||a.score-b.score||b.miss-a.miss)
+}
+function g7Topic(r){return g7Store().topics[r.k]??={runs:[]}}
+const g7Btn=(label,a,r,style="secondary")=>action(label,"g7"+a,style,encodeURIComponent(r.k));
+function g7Compare(r){
+ const b=r.base,l=r.last,delta=r.score-g7Pct(b);
+ return '<strong>'+esc(r.title)+'</strong><div class="small muted">'+esc(r.s.skill+" · "+r.s.level+" · "+r.status)+'</div><p>Awal '+b.hits+'/'+b.n+' ('+g7Pct(b)+'%)'+(b===l?' · belum ada pembanding':' → '+l.hits+'/'+l.n+' ('+r.score+'%) · '+(delta>0?"+":"")+delta+' poin persentase')+'</p>'+bar(r.score,100)+
+ '<p class="small muted">'+(r.next?(r.due?'Jatuh tempo · ':'Review · ')+r.next:r.t.start?'Siklus selesai':'Pelajari materi untuk memulai jadwal')+' · '+r.miss+' salah di tes reguler</p><div class="row">'+g7Btn("Materi","learn",r)+g7Btn(r.t.start?"Tes ulang":"Coba tes","test",r,"primary")+'</div>'
+}
+function g7Quiz(r){
+ const pool=g7Pool.get(r.k)||[],seen=new Set(r.seen);
+ for(const [id,d] of Object.entries(P().drafts)){const set=getSet(id);if(set?.questions)for(const q of set.questions)seen.add(g7Signature(set,q))}
+ for(const t of Object.values(g7Store().topics))for(const z of t.runs)for(const sig of z.used)seen.add(sig);
+ const fresh=[],repeat=[],unique=new Set();
+ for(const x of pool){if(unique.has(x.sig))continue;unique.add(x.sig);(seen.has(x.sig)?repeat:fresh).push(x)}
+ const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+ const mix=r.t.step===4&&r.due,limit=mix?4:5;
+ const qs=shuffle(fresh).slice(0,limit);const n=qs.length;
+ qs.push(...shuffle(repeat).slice(0,limit-n));
+ if(!qs.length)return toast("Belum ada soal untuk level ini.");
+ const count=qs.length;
+ if(mix){const other=[...g7Pool].find(([k,v])=>k!==r.k&&v[0].s.skill===r.s.skill&&v[0].s.level===r.s.level);if(other)qs.push(other[1][0])}
+ const body=qs.map(({s,q},i)=>'<fieldset class="question"><legend>'+(i+1)+'. '+esc(q.prompt)+'</legend>'+(s.passage?passageHtml(s):s.audio?action("Putar audio","g7audio","secondary",s.id):"")+(q.options?q.options.map(o=>'<label class="g7choice"><input type="radio" name="v'+i+'" value="'+esc(o)+'"> '+esc(o)+'</label>').join(""):'<input name="v'+i+'" aria-label="Jawaban '+(i+1)+'">')+'</fieldset>').join("");
+ modal(r.title+' · '+r.s.level,'<p>'+n+' soal baru · '+(count-n)+' pengulangan'+(qs.length>count?' · 1 selingan':'')+'. Hanya soal baru topik utama masuk perbandingan.</p>'+body,d=>{
+ if(qs.some((_,i)=>!String(d["v"+i]||"").trim())){toast("Lengkapi semua jawaban dulu.");return false}
+ const ok=qs.map(({q},i)=>isCorrect(q,d["v"+i])),hits=ok.slice(0,n).filter(Boolean).length,total=ok.slice(0,count).filter(Boolean).length,t=g7Topic(r);
+ const date=today(),eligible=!t.start||t.due<=date,step=t.step||0;
+ const run={date,time:Date.now(),hits,n,total,count,used:qs.map(x=>x.sig),retention:!!(t.start&&eligible&&step>=3&&date>=shift(t.start,7)),answers:qs.map((x,i)=>[x.s.id,x.i,d["v"+i],ok[i]])};
+ t.runs.push(run);
+ if(!t.start){t.start=date;t.step=0}
+ if(eligible||total/count<.8){
+ if(total/count<.8){t.step=1;t.start=date;t.due=shift(date,1)}
+ else{t.step=step+1;t.due=t.step<g7Steps.length?[shift(date,1),shift(t.start,g7Steps[t.step])].sort().pop():null}
+ }
+ const day=g7Store().days[date]??={done:{}};day.done["test"+encodeURIComponent(r.k)]=true;
+ stopPracticeAudio();
+ const result=g7Rows().find(x=>x.k===r.k);
+ const review=qs.map(({s,q,i},j)=>'<div class="gt-coach-item"><strong>'+(ok[j]?"✓ ":"✗ ")+esc(q.prompt)+'</strong><p>Lo memilih '+esc(d["v"+j])+' · Kunci '+esc(q.answer.join(" / "))+'</p>'+gt6OldReview({},s,q,i,{answer:d["v"+j],correct:ok[j]})+'</div>').join("");
+ setTimeout(()=>{modal("Hasil tes ulang",'<p>'+total+'/'+count+' benar · '+(n?hits+'/'+n+' soal baru':'Semua soal pengulangan. Skor pembanding tetap.')+'</p>'+g7Compare(result)+'<p>'+(total/count<.8?"Ulangi konsep yang salah dan buat tiga contoh sendiri.":"Coba terapkan pola ini tanpa melihat catatan.")+'</p>'+review,()=>{});$("#submitModal").hidden=true;$("#cancelModal").textContent="Tutup"},0)
+ },{submit:"Cek jawaban"});
+}
+function g7Stats(rows){
+ const logs=Object.entries(P().weeklyMocks||{}).filter(([,m])=>m.status==="Selesai").sort().reverse();
+ const scores=Object.keys(state.weeks).sort().reverse().map(k=>[k,state.weeks[k]]).filter(([,w])=>bandOverall(w)!=null);
+ const count=Object.values(gtDailyStore().days).reduce((a,d)=>a+(d.sessions?.length||0),0);
+ return '<details class="g7stats"><summary>Progres skill & target IELTS 8.0</summary><p>'+count+' catatan sesi · '+gtDailyStreak().current+' hari beruntun · '+rows.filter(r=>r.master).length+'/'+rows.length+' topik per level dikuasai</p><p class="small muted">Dikuasai setelah ≥90% pada tiga tes di hari berbeda dengan minimal tiga soal baru per tes, termasuk tes retensi setelah tujuh hari. Sampel kecil masih bisa berubah.</p>'+rows.map(r=>'<div class="gt-coach-item">'+g7Compare(r)+'<details><summary>Riwayat · '+r.t.runs.length+' tes ulang</summary>'+r.t.runs.map(z=>'<p>'+z.date+' · '+z.total+'/'+z.count+' benar · '+z.n+' baru '+(z.retention?' · retensi':'')+'</p>').join("")+'</details></div>').join("")+'<h3>Mock mingguan</h3>'+logs.slice(0,8).map(([k,m])=>'<p>'+esc(m.date||k)+' · '+esc(["l","r","w","s"].map(x=>x.toUpperCase()+" "+(m[x]||"—")).join(" · "))+'</p>').join("")+'<h3>Band latihan mingguan</h3>'+(scores.slice(0,6).map(([k,w])=>'<p>'+k+' · '+skills.map(s=>s[0]+" "+esc(w.scores[s])).join(" · ")+' · Overall '+bandOverall(w).toFixed(1)+' · Sisa '+Math.max(0,8-bandOverall(w)).toFixed(1)+'</p>').join("")||'<p>Isi keempat band mingguan untuk melihat jarak ke target. Akurasi latihan tidak dikonversi ke band.</p>')+action("Catat mock test","gt-mock-open")+'</details>'
+}
+function g7Home(){
+ const rows=g7Rows(),st=g7Store(),day=st.days[today()]??={done:{}},m=day.mode??st.mode;
+ const focus=rows.find(r=>r.k===day.focus)||rows.find(r=>r.due)||rows.find(r=>r.miss&&!r.t.start&&!r.master)||rows.find(r=>r.miss&&!r.master&&!r.next);
+ if(focus)day.focus=focus.k;
+ const task=(k,title,mins,button)=>'<div class="g7task">'+action(day.done[k]?"✓ Selesai":"Tandai","g7done",day.done[k]?"primary":"secondary",k)+'<div>'+esc(title)+'<small>'+mins+' menit</small></div>'+button+'</div>';
+ const launch=skill=>action("Buka","g7skill","secondary",skill);
+ const times=[[5,10,5,0],[10,15,20,15],[20,30,30,40]][m];
+ const key=focus?encodeURIComponent(focus.k):"awal";
+ return '<section class="card section g7home"><div class="between"><h2>Fokus hari ini</h2><strong>'+times.reduce((a,b)=>a+b,0)+' menit</strong></div><div class="row">'+["Ringan","Normal","Intensif"].map((x,i)=>action(x,"g7mode",i===m?"primary":"secondary",String(i))).join("")+'</div>'+
+ (focus?'<p>'+esc(focus.title)+' · '+esc(focus.s.level)+(focus.due?' · waktunya review':'')+'</p>':'<p>Mulai tes pertama untuk menentukan fokus pribadi.</p>')+
+ task("learn"+key,focus?"Pelajari kesalahan":"Review grammar",times[0],focus?g7Btn("Materi","learn",focus):action("Materi","goresources"))+
+ task("test"+key,focus?"Tes ulang terarah":"Tes diagnostik Grammar",times[1],focus?g7Btn("Mulai","test",focus):launch("Grammar"))+
+ task("listen","Listening · catat tiga detail",times[2],launch("Listening"))+
+ (m?task("write","Writing · revisi satu paragraf",times[3],launch("Writing")):"")+
+ '<p class="small muted">Minggu ini '+fmt(gtDailyWeekMs()/3600000)+' / '+(state.weeks[monday()]?.target||11)+' jam · '+rows.filter(r=>r.due).length+' review jatuh tempo</p>'+g7Stats(rows)+'</section>';
+}
+const g7HomeOld=weeklyGuide;
+weeklyGuide=function(){return g7Home()+g7HomeOld()};
+const g7OldPriority=gt6Priority;
+gt6Priority=function(a,s){
+ const keys=new Set((a.details||[]).flatMap((d,i)=>d.correct===false&&s.questions?.[i]?[g7Id(s,s.questions[i])]:[]));
+ const r=g7Rows().find(r=>keys.has(r.k));
+ return (r?'<div class="card section"><h2>Ukur lagi setelah belajar</h2>'+g7Compare(r)+'</div>':"")+g7OldPriority(a,s)
+};
+const g7Lesson=gt6LessonModal;
+gt6LessonModal=function(k,s,q){
+ g7Lesson(k,s,q);
+ if(s&&q)$("#modalBody").insertAdjacentHTML("beforeend",'<div class="row">'+action("Sudah belajar · jadwalkan review","g7studied","primary",encodeURIComponent(g7Id(s,q)))+'</div>')
+};
+const g7Act=practiceAction;
+practiceAction=function(a,id){
+ if(a==="ptoggle"&&!practiceTimerSession&&gtManual?.paused)gt6Resume();
+ if(!a.startsWith("g7"))return g7Act(a,id);
+ if(a==="g7continue"||a==="g7toggle"){
+ if(gtManual?.paused){gt6Resume();if(tab==="practice"&&practiceView==="test"&&!practiceTimerSession)resumePracticeTimer()}
+ else if(a==="g7toggle")gt6Pause();return true}
+ if(a==="g7audio"){const s=getSet(id);if(!s?.audio||!window.speechSynthesis){toast("Audio tidak tersedia di perangkat ini.");return true}stopPracticeAudio();const u=new SpeechSynthesisUtterance(s.audio);u.lang="en-GB";window.speechSynthesis.speak(u);return true}
+ const st=g7Store(),day=st.days[today()]??={done:{}};
+ if(a==="g7mode"){day.mode=st.mode=Number(id);save(false);render();return true}
+ if(a==="g7done"){day.done[id]=!day.done[id];save(false);render();return true}
+ if(a==="g7skill"){practiceSkill=id;practiceView="bank";gt42BankPage=0;go("practice");return true}
+ const r=g7Rows().find(x=>x.k===decodeURIComponent(id));
+ if(!r){toast("Kerjakan tes diagnostik dulu.");return true}
+ if(dialog.open)dialog.close();
+ if(a==="g7learn")gt6LessonModal(r.title,r.s,r.q);
+ if(a==="g7test")g7Quiz(r);
+ if(a==="g7studied"){const t=g7Topic(r);if(!t.start||!t.due){t.start=t.due=today();t.step=0}day.done["learn"+id]=true;save(false);render();g7Quiz(r)}
+ return true
+};
+// Background windows may stay visible when switching browsers on desktop.
+window.addEventListener("blur",()=>{
+ if(document.hidden)return;
+ if(g7Link){g7Hide();return}
+ setTimeout(()=>{if(!document.hidden&&!document.hasFocus()&&!g7Away){gt6Pause(false);leavePracticeForeground()}},600)
+});

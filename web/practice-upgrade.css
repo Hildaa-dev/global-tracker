@@ -43,3 +43,6 @@
 .gt6-example{padding:14px 16px;border-radius:14px;border:1px solid rgba(89,137,128,.25);background:rgba(228,244,238,.55)}
 .gt6-library{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0}
 #gt6-status{display:block;margin:8px 0;color:var(--muted,#526567)}
+
+/* GLOBAL_TRACK_V7 */
+.g7home h2{margin:0}.g7home>.row{margin:14px 0}.g7task{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid #81999536;flex-wrap:wrap}.g7task div{flex:1;min-width:112px;font-weight:600}.g7task small{display:block;color:#54726c;font-weight:400}.g7stats summary{cursor:pointer;font-weight:650;padding:12px 0;color:#125e55}.g7stats{overflow-wrap:anywhere}.g7choice{display:block;padding:10px 2px}#gt-daily-active[data-action=g7continue]{display:inline-flex!important;align-items:center;min-height:40px;cursor:pointer;pointer-events:auto}#gt-daily-active[hidden]{display:none!important}
