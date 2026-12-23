@@ -1,0 +1,9 @@
+/* Global Track IELTS add-on, inherits the existing glass theme. */
+.gt-coach{display:flex;flex-direction:column;gap:12px}
+.gt-coach h2,.gt-coach h3,.gt-coach p{margin:0}
+.gt-coach-item{border:1px solid var(--border,#dce6e6);background:rgba(255,255,255,.45);border-radius:13px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.gt-coach-item .row,.gt-coach .row{flex-wrap:wrap;gap:8px}
+.gt-coach a.resource-link{white-space:normal;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.gt-coach .between{gap:12px;flex-wrap:wrap}
+.gt-coach .subtitle{font-size:14px}
+@media(max-width:600px){.gt-coach-item{padding:12px}.gt-coach .row button,.gt-coach a.resource-link{max-width:100%;white-space:normal}}
