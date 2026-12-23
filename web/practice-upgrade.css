@@ -79,3 +79,29 @@
 #modalBody>.gt-coach-item+.gt-coach-item,.g7home+.gt-daily-today{margin-top:20px}
 @media(max-width:640px){.gt72-grid{gap:16px}.gt6-lesson>.row,.gt6-lesson+.row{display:grid;grid-template-columns:1fr}.gt6-lesson+.row button{white-space:normal;line-height:1.5}#modalBody .gt6-lesson :is(.gt6-example,.note){padding:16px}.gt6-lesson>.gt5-detail>p{padding:14px 16px 16px}}
 @media(forced-colors:active){:is(.g7stats,.gt5-detail,.g7stats details)>summary::after{content:"+";text-align:center}:is(.g7stats,.gt5-detail,.g7stats details)[open]>summary::after{content:"−"}}
+
+/* GLOBAL_TRACK_HUB_V8 */
+.sh8{display:grid;gap:20px;min-width:0;margin-bottom:24px;overflow-wrap:anywhere}
+.sh8 h1,.sh8 h2,.sh8 h3,.sh8 p{margin:0;line-height:1.45}
+.sh8 .between,.sh8 .row,.shsound{gap:12px;flex-wrap:wrap}
+.sh8 .shnav{padding:8px;border:1px solid #ffffffcf;border-radius:20px;background:#ffffff85;gap:6px}
+.sh8 .shnav button{padding:10px 13px}
+.sh8 .shnav .secondary{box-shadow:none;background:transparent;border-color:transparent}
+.sh8 .shnav .secondary:hover{background:#fff}
+.shgrid,.shmetrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px;align-items:start}
+.shgrid>*{min-width:0}.shgrid p{white-space:pre-wrap;overflow-wrap:anywhere}
+.sh8 .gt-coach-item{background:linear-gradient(140deg,#fffffff5,#f8fdfdda);padding:21px;gap:14px;border-radius:20px;box-shadow:0 5px 20px #2a61470a}
+.sh8 .gt-coach-item>strong,.sh8 small{color:#436462}
+.sh8 .gt-coach-item .row{margin-top:auto}
+.shmetrics{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:12px}
+.shmetrics>div{border-radius:16px;padding:16px;background:#f5fbfbdf;color:#46615e;font-size:13px;border:1px solid #dcebe9}
+.shmetrics strong{display:block;font-size:19px;margin:6px 0 10px;color:#154e48}
+.shhero{padding:clamp(18px,3vw,36px);border:1px solid white;border-radius:22px;background:linear-gradient(120deg,#f5fffa,#d6f1e9 60%,#deeaf9);display:grid;justify-items:start;gap:14px}
+.shhero h2{max-width:40ch;font-size:clamp(20px,2vw,28px)}
+.shpad{padding:16px}.sh8 select,.shsound select,#modalBody .form-stack label select{display:block;margin-top:6px;max-width:100%;padding:11px;border:1px solid #cededc;border-radius:12px;background:white;color:#204244}
+.sh8 label,.shsound label{min-width:0}.shsound{margin:16px 0;align-items:end}.shsound select{width:min(100%,380px)}
+#modalBody textarea[name=draft]{min-height:280px;line-height:1.65}
+#modalBody .form-stack input[type=checkbox]{width:18px;height:18px;vertical-align:middle;accent-color:#15665f}
+@media(max-width:600px){.sh8{gap:15px}.sh8 .gt-coach-item{padding:16px}.sh8 .shnav button{font-size:13px;padding:9px}.shmetrics{grid-template-columns:repeat(2,minmax(0,1fr))}.shmetrics>div{padding:11px}.shmetrics strong{font-size:16px}}
+.sh8 .shcompare :is(th,td){min-width:170px;max-width:320px;white-space:normal;vertical-align:top;line-height:1.55}
+.sh8 .table-wrap{overflow-x:auto}.sh8 details{min-width:0}
