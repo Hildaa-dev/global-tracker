@@ -7,3 +7,30 @@
 .gt-coach .between{gap:12px;flex-wrap:wrap}
 .gt-coach .subtitle{font-size:14px}
 @media(max-width:600px){.gt-coach-item{padding:12px}.gt-coach .row button,.gt-coach a.resource-link{max-width:100%;white-space:normal}}
+
+
+/* GLOBAL_TRACK_REVIEW_DAILY_V5 */
+.gt5-detail{margin-top:12px;border-radius:14px;border:1px solid #d8e4e5;background:rgba(250,253,254,.7);overflow:hidden}
+.gt5-detail summary{padding:12px 14px;font-weight:700;color:#205d59;cursor:pointer}
+.gt5-detail-body{display:grid;gap:10px;padding:0 14px 14px}
+.gt5-detail-body p,.gt5-evidence p,.gt5-example p{margin:0;line-height:1.55}
+.gt5-wrong{color:#94353b}.gt5-right{color:#236a58}
+.gt5-evidence,.gt5-example{padding:12px;border-radius:12px;background:#eef5f5;display:grid;gap:6px;overflow-wrap:anywhere}
+.gt5-evidence strong{font-size:12px;color:#426865}
+.gt-daily-today,.gt-daily-timer{display:flex;flex-direction:column;gap:14px}
+.gt-daily-today h2,.gt-daily-timer h2,.gt-daily-today p,.gt-daily-timer p{margin:0}
+.gt-daily-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:10px 0}
+.gt-daily-metrics>div{border:1px solid #e0eded;background:rgba(255,255,255,.66);border-radius:14px;padding:13px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.gt-daily-metrics strong{font-size:clamp(17px,2vw,25px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;color:#205d59}
+.gt-daily-metrics label{font-size:12px;color:#60767b}
+.gt-daily-track{height:7px;border-radius:7px;background:#dce9eb;overflow:hidden}
+.gt-daily-track span{display:block;height:100%;background:linear-gradient(90deg,#60aa98,#24766c);border-radius:7px}
+.gt-daily-clock{font-size:clamp(27px,5vw,43px);font-variant-numeric:tabular-nums;letter-spacing:-1.5px;color:#205d59}
+.gt-daily-chart{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:15px 0}
+.gt-daily-chart-day{display:grid;grid-template-rows:22px 95px 18px 8px;justify-items:center;align-items:center;min-width:0;padding:5px 2px;background:transparent;color:#526d76;border-radius:10px;font-size:11px}
+.gt-daily-chart-day:hover{background:#edf5f5}
+.gt-daily-chart-track{height:95px;width:clamp(13px,3vw,30px);display:flex;align-items:flex-end;border-radius:8px;background:#e2ecee;overflow:hidden}
+.gt-daily-chart-track i{width:100%;display:block;border-radius:8px;background:linear-gradient(0deg,#438b80,#9cd5c6)}
+.gt-daily-dot{width:6px;height:6px;border-radius:50%;background:#c5d5d8}.gt-daily-dot.active{background:#388c75}
+#gt-daily-active[hidden]{display:none!important}#gt-daily-active{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12px;padding:7px 9px;border-radius:12px;background:#dfefe8;color:#205d59;border:1px solid white}
+@media(max-width:600px){.gt-daily-metrics{gap:6px}.gt-daily-metrics>div{padding:8px}.gt-daily-metrics strong{font-size:16px}.gt-daily-metrics label{font-size:11px}.gt5-detail-body{padding:0 10px 10px}.gt-daily-clock{font-size:30px}}

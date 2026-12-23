@@ -102,7 +102,7 @@ function history(){const w=getWeek();return head("RIWAYAT & REFLEKSI","Lihat per
 '<div class="card section">'+sectionHead("Riwayat mingguan","Minggu baru dalam roadmap mendapat rencana sesuai fase; jam aktual, skor dan latihan dimulai kosong.",action("Minggu ini","current"))+
 Object.keys(state.weeks).sort().reverse().map(k=>{const x=state.weeks[k];const done=x.tasks.filter(t=>t.done).length;return '<div class="history-item"><div><strong>'+esc(range(k))+'</strong><small>'+esc(x.focusIELTS)+'</small></div><div><strong>'+fmt(total(x,null,"actual"))+' / '+fmt(x.target)+' jam</strong><small>Waktu belajar aktual</small></div><div><strong>'+done+' / '+x.tasks.length+' kegiatan</strong><small>'+x.logs.length+' log latihan</small></div>'+action("Buka","openweek","secondary",k)+'</div>'}).join("")+'</div>'+
 review()+'<div class="card section">'+sectionHead("Cadangan data","Ekspor semua catatan atau pulihkan di browser/perangkat lain.")+'<div class="row">'+action("Ekspor JSON","export","primary")+action("Impor JSON","import")+'</div></div>'}
-function render(){getWeek();syncNavigation();$("#crumb").textContent=({home:"Minggu ini",overview:"Jadwal & progres",roadmap:"Roadmap IELTS 2027",practice:"Latihan & evaluasi",resources:"Referensi belajar",ielts:"IELTS & English",career:"Karier internasional",history:"Riwayat & refleksi",careerlab:"Career Lab & radar"})[tab];app.innerHTML=({home:weeklyGuide,overview:dashboard,roadmap,ielts,career,history,practice,resources,careerlab:careerLab})[tab]();tickPractice();studioAfterRender();}
+function render(){getWeek();syncNavigation();$("#crumb").textContent=({home:"Minggu ini",daily:"Daily Log",overview:"Jadwal & progres",roadmap:"Roadmap IELTS 2027",practice:"Latihan & evaluasi",resources:"Referensi belajar",ielts:"IELTS & English",career:"Karier internasional",history:"Riwayat & refleksi",careerlab:"Career Lab & radar"})[tab];app.innerHTML=({home:weeklyGuide,daily:gtDailyView,overview:dashboard,roadmap,ielts,career,history,practice,resources,careerlab:careerLab})[tab]();tickPractice();studioAfterRender();gtDailyUpdateLive();}
 function go(t){pausePracticeTimer();stopPracticeAudio();tab=t;render();window.scrollTo({top:0,behavior:"instant"})}
 function switchWeek(k){week=k;getWeek();render()}
 let modalSubmit=null;
@@ -168,3 +168,5 @@ render();
  if(narrow.addEventListener)narrow.addEventListener("change",changed);else narrow.addListener(changed);
  sync();
 })();
+
+;gtDailyBoot();
