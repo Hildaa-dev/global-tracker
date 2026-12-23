@@ -1095,6 +1095,8 @@ gtManualStart=function(category,skill,title){
  gtManual.segment=gt6Context();gt6Clear();gtManualHandle=setInterval(gtManualTick,1000);
  gt6Checkpoint();gtDailySelected=today();go("daily");gtDailyUpdateLive();
 };
+// GLOBAL_TRACK_V7_1_BOOT
+function gt71InstallRender(){
 const gt6OldRender=render;
 render=function(){
  if(gtManual&&!gtManual.paused)gt6Flush();
@@ -1102,6 +1104,7 @@ render=function(){
  if(gtManual)gtManual.segment=gt6Context();
  gtDailyUpdateLive();return out;
 };
+}
 const gt6OldLive=gtDailyUpdateLive;
 gtDailyUpdateLive=function(){
  gt6OldLive();
@@ -1111,6 +1114,7 @@ gtDailyUpdateLive=function(){
 };
 const gt6OldBoot=gtDailyBoot;
 gtDailyBoot=function(){
+ gt71InstallRender();
  const saved=gtDailyStore().resumeSession;
  if(saved?.meta?.id&&typeof saved.meta.title==="string"&&Number.isFinite(saved.ms)&&saved.ms>=0){
   gtManual={meta:saved.meta,ms:saved.ms,last:practiceNow(),paused:true};gtManual.segment=gt6Context();render();
@@ -1375,7 +1379,7 @@ function g7Home(){
  const launch=skill=>action("Buka","g7skill","secondary",skill);
  const times=[[5,10,5,0],[10,15,20,15],[20,30,30,40]][m];
  const key=focus?encodeURIComponent(focus.k):"awal";
- return '<section class="card section g7home"><div class="between"><h2>Fokus hari ini</h2><strong>'+times.reduce((a,b)=>a+b,0)+' menit</strong></div><div class="row">'+["Ringan","Normal","Intensif"].map((x,i)=>action(x,"g7mode",i===m?"primary":"secondary",String(i))).join("")+'</div>'+
+ return '<section class="card section g7home"><div class="between"><h2>Fokus hari ini <small style="font-size:12px;font-weight:500">V7.1</small></h2><strong>'+times.reduce((a,b)=>a+b,0)+' menit</strong></div><div class="row">'+["Ringan","Normal","Intensif"].map((x,i)=>action(x,"g7mode",i===m?"primary":"secondary",String(i))).join("")+'</div>'+
  (focus?'<p>'+esc(focus.title)+' · '+esc(focus.s.level)+(focus.due?' · waktunya review':'')+'</p>':'<p>Mulai tes pertama untuk menentukan fokus pribadi.</p>')+
  task("learn"+key,focus?"Pelajari kesalahan":"Review grammar",times[0],focus?g7Btn("Materi","learn",focus):action("Materi","goresources"))+
  task("test"+key,focus?"Tes ulang terarah":"Tes diagnostik Grammar",times[1],focus?g7Btn("Mulai","test",focus):launch("Grammar"))+
