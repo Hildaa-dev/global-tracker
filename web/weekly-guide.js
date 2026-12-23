@@ -14,12 +14,12 @@ function guideSkill(i){
 }
 function guideSet(skill,i){
   if(skill==="Mock")return null;
-  let sets=BANK.filter(s=>s.skill===skill);
+  let sets=BANK.filter(s=>s.skill===skill&&gt20Visible(s));
   if(skill==="Writing"){
     const t1=[10,11,26].includes(i);sets=sets.filter(s=>t1?/Task 1/i.test(s.title):/Task 2/i.test(s.title));
   }
   if(!sets.length)return null;
-  if(i<8){const m=sets.filter(s=>s.level==="Medium");if(m.length)sets=m}
+  if(i<8){const m=sets.filter(s=>s.level==="Easy");if(m.length)sets=m}
   const fresh=sets.filter(s=>!P().attempts.some(a=>a.set===s.id));
   const pool=fresh.length?fresh:sets;return pool[Math.max(0,i)%pool.length];
 }

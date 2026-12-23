@@ -495,7 +495,7 @@ const gt42Idp="https://ielts.idp.com/indonesia/prepare/ielts-sample-test/en-gb";
 const gt42Phase=i=>i<8?"Fondasi · grammar + listening":i<22?"Building accuracy · Academic practice":"Exam technique · timed practice";
 function gt42Current(){const i=roadIndex(week);return i>=0?i:week<ROAD_START?0:41}
 function gt42Page(list){const key=practiceSkill+"|"+practiceLevel;if(key!==gt42FilterKey){gt42FilterKey=key;gt42BankPage=0;}gt42BankPage=Math.max(0,Math.min(gt42BankPage,Math.max(0,Math.ceil(list.length/12)-1)));return list.slice(gt42BankPage*12,gt42BankPage*12+12)}
-function gt42Pager(){const n=BANK.filter(s=>(practiceSkill==="Semua"||s.skill===practiceSkill)&&(practiceLevel==="Semua"||s.level===practiceLevel)).length;
+function gt42Pager(){const n=gt20Filtered().length;
 return n>12?'<div class="card gt42-pager row">'+(gt42BankPage>0?action("‹ Sebelumnya","gt42-page","secondary",String(gt42BankPage-1)):"")+'<span>Halaman '+(gt42BankPage+1)+' dari '+Math.ceil(n/12)+' · '+n+' paket</span>'+(gt42BankPage+1<Math.ceil(n/12)?action("Berikutnya ›","gt42-page","secondary",String(gt42BankPage+1)):"")+'</div>':""}
 function gt42Plan(i){
  const pair=Math.floor(i/2)+1,g=Math.floor(i/3)+1,first=i%2===0;
@@ -528,3 +528,225 @@ practiceAction=function(a,id){
 };
 const gt42OldGuide=weeklyGuide;
 weeklyGuide=function(){return gt42OldGuide()+'<div class="card section gt-coach"><div class="between"><div><h2>Latihan sesuai minggu roadmap</h2><p class="subtitle">Minggu '+(gt42Current()+1)+' · '+esc(gt42Phase(gt42Current()))+'</p></div>'+action("Buka latihan minggu ini","gt42-open","primary")+'</div></div>'};
+
+// Global Track v4: additional original items. Stable IDs, no old items modified.
+(function(){
+const grammar=[
+["Easy","Foundation check",[
+["My sister ___ in a hospital.","work|works|working","works","Subject–verb agreement","Third-person singular needs -s."],
+["The children ___ lunch now.","eat|are eating|ate","are eating","Tenses & agreement","Now signals present continuous."],
+["I ___ a new book yesterday.","buy|bought|have buy","bought","Tenses & agreement","Bought is simple past."],
+["She has lived here ___ five years.","since|for|at","for","Prepositions","For introduces a duration."],
+["The office closes ___ six.","on|at|in","at","Prepositions","At introduces a clock time."],
+["We need ___ additional chair.","a|an|many","an","Articles & nouns","Additional starts with a vowel sound."],
+["There is too much ___ on the desk.","papers|equipment|chairs","equipment","Articles & nouns","Equipment is uncountable."],
+["I have two ___.","sister|sisters|sisteres","sisters","Articles & nouns","Two requires a plural countable noun."],
+["The building ___ beside the station.","are|is|be","is","Subject–verb agreement","Building is singular."],
+["Choose the complete clause.","Because the room was full.|The room was full.|Before the meeting.","The room was full.","Sentence structure","The independent clause contains a subject and verb."],
+["He bought a map ___ he was lost.","but|because|although","because","Sentence structure","Because expresses a reason."],
+["The bus is ___ than the train.","slow|slower|slowest","slower","Comparisons","Than signals comparative."],
+["That was the ___ lesson this week.","easy|easier|easiest","easiest","Comparisons","The superlative is easiest."],
+["I gave ___ a copy of the form.","she|her|hers","her","Pronouns","Use object pronoun after gave."],
+["The students forgot ___ books.","them|they|their","their","Pronouns","Their is the possessive determiner."],
+["They can ___ the problem.","solve|to solve|solving","solve","Verb patterns","Modal can takes the base form."],
+["We enjoy ___ new places.","visit|visiting|visited","visiting","Verb patterns","Enjoy takes a gerund."],
+["The teacher is responsible ___ the class.","to|for|in","for","Prepositions","Responsible for is the standard phrase."],
+["If it rains, the match ___ indoors.","will take place|took place|taking place","will take place","Conditionals","First conditional uses will for a likely future."],
+["The person ___ called left a message.","which|who|where","who","Relative clauses","Who refers to a person."]]],
+["Medium","Writing accuracy check",[
+["The proportion of households ___ risen.","have|has|are","has","Subject–verb agreement","Proportion is singular."],
+["The majority of responses ___ positive.","was always|were|is being","were","Subject–verb agreement","Responses is plural here."],
+["Every participant ___ a unique code.","receive|receives|have received","receives","Subject–verb agreement","Every participant is singular."],
+["The survey ___ in 2016.","was conducted|conducted itself|is conduct","was conducted","Passive voice","Past passive."],
+["The form must ___ online.","be completed|complete|completing","be completed","Passive voice","Modal + be + participle."],
+["Since 2021, the rate ___ steadily.","has declined|decline|had decline","has declined","Tenses & agreement","Since links past and present."],
+["By the time the meeting started, we ___ the figures.","had checked|check|have checking","had checked","Tenses & agreement","Past perfect marks earlier completion."],
+["The figure increased ___ eight percentage points.","to|by|at from","by","Prepositions","By marks the amount of change."],
+["The decline occurred ___ 2010 and 2014.","between|among|since to","between","Between pairs with and."],
+["The proposal is based ___ recent evidence.","of|on|for","on","Prepositions","Based on."],
+["The report provides ___ useful evidence.","a|some|many","some","Articles & nouns","Evidence is uncountable."],
+["The university offers a range of ___.","course|courses|coursing","courses","Articles & nouns","A range of + plural countable noun."],
+["Although the sample was small, the result ___ useful.","was|but was|was because","was","Subordination","Although already signals contrast."],
+["The organisation wants ___ its costs.","reduce|to reduce|reducing to","to reduce","Verb patterns","Want + to-infinitive."],
+["They discussed ___ a new system.","introduce|introducing|to introduction","introducing","Verb patterns","Discuss takes a noun or gerund."],
+["The building, ___ was renovated last year, reopened.","that|which|what","which","Relative clauses","Non-defining thing clause uses which."],
+["The people ___ applications were accepted received emails.","whose|who|which","whose","Relative clauses","Whose marks possession."],
+["If the plan were funded, the team ___ expand.","will|could|had","could","Conditionals","Hypothetical present condition."],
+["The policy aims to reduce costs and ___ access.","improve|improving|improvement","improve","Parallelism","Parallel base verbs."],
+["Participants completed the survey ___, without assistance.","independent|independently|independence","independently","Word forms","An adverb modifies completed."]]],
+["Hard","Band-target academic editing",[
+["Only when the data were published ___ the discrepancy become apparent.","did|had been|was","did","Inversion","Fronted only when triggers auxiliary inversion."],
+["Had the policy been implemented earlier, the delay ___ avoided.","could have been|could be being|will have","could have been","Conditionals","Third conditional inversion."],
+["Were the estimates to change, we ___ revisit the decision.","would|had|have","would","Conditionals","Inverted hypothetical."],
+["Not until the second phase ___ the team identify the cause.","was|did|had been","did","Inversion","Fronted not until requires auxiliary did."],
+["The panel recommended that the document ___ revised.","be|has|is always","be","Subjunctive","Mandative subjunctive."],
+["The report proposes that each department ___ its procedures.","review|reviews always|reviewing","review","Subjunctive","Mandative base verb in formal English."],
+["The extent to ___ the findings apply elsewhere is unclear.","that|which|what","which","Relative clauses","Preposition + which."],
+["The study, the limitations of ___ are discussed below, is preliminary.","that|which|what","which","Relative clauses","Formal prepositional relative."],
+["Much of the evidence ___ collected before 2020.","were|was|have been","was","Subject–verb agreement","Evidence is uncountable singular."],
+["A series of observations ___ revealed a pattern.","have|has|are","has","Subject–verb agreement","A series is singular."],
+["What the authors propose ___ a more flexible framework.","are|is|be","is","Noun clauses","The what-clause refers to one proposal."],
+["The researchers remain cautious, ___ the incomplete records.","given|although of|because that","given","Subordination","Given introduces a circumstance."],
+["Despite ___ extensive data, the authors could not determine causality.","collecting|they collected|collect to","collecting","Subordination","Despite takes a gerund."],
+["Choose the clear modifier.","After completing the audit, the team revised its plan.|After completing the audit, the plan was revised.|After completing the audit, the deadline changed.","After completing the audit, the team revised its plan.","Modifiers","Team performs the audit."],
+["Choose the clear modifier.","Using multiple sources, the researcher checked the estimate.|Using multiple sources, the estimate was checked.|Using multiple sources, the results varied.","Using multiple sources, the researcher checked the estimate.","Modifiers","The researcher used the sources."],
+["The framework seeks to identify risks, estimate costs and ___ benefits.","compare|comparison|comparing","compare","Parallelism","Parallel infinitive series."],
+["The changes may ___ reflect seasonal effects.","partly|partial|part","partly","Word forms","Partly modifies reflect."],
+["The authors caution that the findings ___ not establish causality.","do|does|are","do","Subject–verb agreement","Findings is plural."],
+["The evidence lends support ___ the revised interpretation.","to|for with|on","to","Collocations","Lend support to."],
+["The results are subject ___ considerable uncertainty.","with|to|on","to","Collocations","Subject to uncertainty."]]]
+];
+grammar.forEach(([level,title,rows],i)=>BANK.push({id:"v4-fresh-g-"+(i+1),skill:"Grammar",level,title:"Grammar · "+title,minutes:25,description:"20 original targeted grammar questions",questions:rows.map(([p,o,a,t,e])=>Q(p,o.split("|"),a,t,e))}));
+const passages=[
+["Easy","A community language exchange",[
+["A","A community centre started a language exchange in January. Meetings take place on Saturday mornings. Participants spend the first half of each meeting speaking English and the second half using another language. The event is free, but participants must register online because the room holds only twenty people."],
+["B","Volunteers organise conversation activities. A typical meeting includes a discussion about daily routines, a short vocabulary activity and a group game. No formal test is required. Participants can ask a volunteer to suggest resources for independent study."],
+["C","The centre collects brief feedback at the end of each month. Most participants said they felt more comfortable asking questions in English. The centre has not yet tested whether their accuracy improved, so it plans to offer an optional assessment later in the year."]
+],[
+["The exchange began in January.","TF","True","A says it started in January."],["Participants pay an entrance fee.","TF","False","A says the event is free."],["There are twenty seats available.","TF","True","A describes a room capacity of twenty."],["All volunteers are qualified teachers.","TF","Not Given","No qualifications are specified."],["An assessment is planned for later in the year.","TF","True","C says it plans an optional assessment."],["When are meetings held?","Saturday mornings|Sunday evenings|Monday afternoons","Saturday mornings","A gives the meeting time."],["Which paragraph describes activities?","A|B|C","B","B lists discussion, vocabulary and game."],["Which paragraph discusses evaluation?","A|B|C","C","C discusses feedback and assessment."],["Which skill has not been tested? ONE WORD.",null,"accuracy","C says accuracy has not yet been tested."],["Registration is required because","Seats are limited|The event is paid|An exam is required","Seats are limited","A connects registration to twenty-person capacity."]]],
+["Medium","Reducing food waste in cafeterias",[
+["A","A university evaluated whether changing the way meals were served could reduce food waste. Its cafeterias had previously offered standard portions with limited flexibility. During a pilot, students were invited to choose smaller initial portions and request more food at no extra charge."],
+["B","Researchers weighed plate waste before and during the pilot, and counted additional servings. Waste per meal fell, although the total amount of food purchased changed relatively little because chefs continued preparing similar quantities. Staff also reported that queues occasionally became longer when many students returned for more food."],
+["C","The researchers cautioned that plate waste alone was an incomplete measure. A policy that reduced discarded food on plates might increase waste in the kitchen if meal preparation was not adjusted. They recommended monitoring both types of waste, as well as customer satisfaction and waiting times."],
+["D","The university decided to trial a revised system in one cafeteria before expanding it. Students could choose between two labelled portion sizes. Staff would adjust preparation using historical demand patterns. The results would be reviewed before deciding whether the approach should be used in all cafeterias."]
+],[
+["Students could request additional food without another payment.","TF","True","A says no extra charge."],["Total food purchases declined as much as plate waste.","TF","False","B notes relatively little change in purchases."],["The pilot took place over six months.","TF","Not Given","No duration is specified."],["Longer queues were sometimes reported.","TF","True","B describes occasional longer queues."],["The university immediately adopted the revised system at every cafeteria.","TF","False","D says one cafeteria first."],["Which paragraph describes an unintended effect?","A|B|C|D","B","B notes queues occasionally grew longer."],["Which paragraph warns about incomplete measurement?","A|B|C|D","C","C explains the limitations of plate waste."],["What would staff use to adjust preparation?","Historical demand patterns|Student ages|Ticket prices","Historical demand patterns","D specifies historical demand patterns."],["What is an alternative waste location? ONE WORD.",null,"kitchen","C compares kitchen and plate waste."],["What is the author’s main point?","Evaluate multiple outcomes before scaling|A single metric is enough|Smaller meals always reduce purchases","Evaluate multiple outcomes before scaling","C and D stress broader evaluation and gradual rollout."]]],
+["Hard","The limits of algorithmic matching",[
+["A","A research team studied a platform designed to match jobseekers with training opportunities. The original ranking system prioritised programmes with a high completion rate among past participants. The designers assumed this measure provided useful evidence of programme quality, but acknowledged that completion rates could also reflect differences in participants’ resources and prior education."],
+["B","The team introduced an alternative ranking that considered multiple outcomes, including accessibility, cost and alignment with a participant’s stated goals. In a small trial, some users chose programmes with lower historic completion rates because the schedules were more compatible with their responsibilities. However, the researchers did not have long-term employment data, and therefore could not determine whether these choices improved career outcomes."],
+["C","The evaluation also revealed a feedback problem. Programmes placed near the top of a recommendation list attracted more applicants, which generated more data and potentially reinforced their historical advantage. Programmes displayed less often produced fewer observations, making comparisons difficult. The authors suggested that limited experimentation with alternative rankings might help reveal overlooked options, provided users understood that recommendations were not guarantees."],
+["D","The team argued for an evaluation process that examined not only predictive accuracy but also the range of opportunities considered and the consequences of the ranking. They rejected the idea that a single ranking could be optimal for every user. Equally, they did not claim that all rankings were equally useful; the aim was to identify which trade-offs mattered in particular contexts."]
+],[
+["The initial system prioritised programmes using historical completion rates.","TF","True","A states the ranking criterion."],["The researchers established that users’ choices improved employment outcomes.","TF","False","B explicitly says career outcomes could not be determined."],["Most users were university graduates.","TF","Not Given","No educational distribution is given."],["The authors rejected the idea that one ranking suits all users.","TF","True","D explicitly rejects a universally optimal ranking."],["The team concluded all rankings were equally useful.","TF","False","D explicitly denies this."],["Which paragraph explains how exposure can reinforce an existing advantage?","A|B|C|D","C","C explains more applicants generate additional data."],["Which paragraph discusses lack of long-term employment evidence?","A|B|C|D","B","B identifies the missing evidence."],["Why might a lower-completion programme be chosen?","A compatible schedule|Guaranteed employment|Lower historic costs in every case","A compatible schedule","B says schedules fitted responsibilities."],["What does the author propose evaluating?","Predictive accuracy and wider effects|Only completion rate|Only applicant volume","Predictive accuracy and wider effects","D specifies wider opportunities and consequences."],["What limitation applies to programmes displayed less often?","Fewer observations make comparisons difficult|They automatically have poorer quality|They cannot attract any applicants","Fewer observations make comparisons difficult","C explains the feedback problem."]]]
+];
+passages.forEach(([level,title,passage,rows],i)=>BANK.push({id:"v4-fresh-r-"+(i+1),skill:"Reading",level,title:"Reading · "+title,minutes:30,description:"Original Academic-style passage",passage,questions:rows.map(([p,o,a,e],j)=>Q(p,o==="TF"?TF:o?o.split("|"):null,a,o==="TF"?"True/False/Not Given":/^Which paragraph/.test(p)?"Matching information":j>=8?"Inference":"Evidence & paraphrase",e))}));
+const listen=[
+["Easy","A community learning centre","Receptionist: Hello, Riverside Learning Centre. The beginner English course begins on Monday the sixth of April. Classes are on Mondays and Thursdays at half past six in the evening. You will use room sixteen, on the first floor. Each class lasts ninety minutes. The course fee is forty pounds. Students should bring a notebook and a pen, but the course book is included. Please register at reception by Friday. You can contact the centre by email if you have a question.",[
+["Starting date","6 April","16 April","6 May"],["Class days","Monday and Thursday","Monday and Tuesday","Tuesday and Thursday"],["Time","6:30 pm","6:00 pm","7:30 pm"],["Room number","16","60","6"],["Floor","first","second","ground"],["Class duration in minutes","90","19","60"],["Fee in pounds","40","14","30"],["Included item","course book","notebook","pen"],["Registration deadline","Friday","Monday","Thursday"],["Contact method for a question","email","post","text message"]]],
+["Medium","Arranging a research workshop","Coordinator: The workshop was originally booked for Tuesday morning, but we have moved it to Wednesday afternoon at two fifteen. Because the usual training room is being refurbished, please meet in Seminar Room B, opposite the reception desk. We originally advertised a three-hour session; allow two and a half hours instead. Bring your own laptop, but you do not need printed materials because participants will receive a digital workbook. A guest researcher will introduce the topic, and then students will work in pairs. The second activity, a presentation, has been replaced by a short peer-review exercise. Please send your project outline by Monday evening, and if you cannot attend, contact the coordinator by email. We will distribute the recordings the following week.",[
+["New day","Wednesday","Tuesday","Thursday"],["Start time","2:15 pm","2:50 pm","10:15 am"],["Venue","Seminar Room B","training room","Seminar Room A"],["Revised duration","2.5 hours","3 hours","2 hours"],["Bring your own","laptop","printed workbook","projector"],["Workbook format","digital","printed","audio only"],["Students work","in pairs","individually","in groups of five"],["Replacement for presentation","peer review","written exam","long lecture"],["Outline deadline","Monday evening","Tuesday morning","Wednesday afternoon"],["Recordings available","following week","same day","following month"]]],
+["Hard","Assessing a workplace mentoring programme","Research supervisor: At the start, the organisation evaluated mentoring through the number of meetings attended. That gave us useful administrative information, but it did not establish whether participants learned skills they could use independently. We added a practical task, initially identical to one covered in the programme. Scores were high, yet a few participants explained that they had memorised the procedure rather than understood the reasoning. The next assessment will therefore use an unfamiliar task and ask participants to explain their choices. We initially planned interviews with volunteers, but the new sample will include participants who did not complete the programme. That is important because restricting interviews to those who finished could exaggerate positive outcomes. We will measure results after six weeks, rather than immediately after the final session. A separate evaluator, who did not deliver the mentoring, will review responses. Findings will be presented alongside limitations, and the report will not rank mentors individually. Its aim is to improve programme design.",[
+["Original metric","meeting attendance","independent skill scores","employment outcomes"],["Issue with original metric","did not establish independent learning","could not count meetings","required interviews with mentors"],["First practical task was","identical to a training example","unfamiliar","a group interview"],["Possible reason for high scores","memorised procedure","independent transfer proven","higher pay"],["New task requires","explanation of choices","repeating the same model","fewer questions"],["New interview sample includes","non-completers","only high achievers","mentors only"],["Why include non-completers?","avoid exaggerating positive outcomes","reduce meeting attendance","remove all survey bias"],["Follow-up timing","six weeks later","immediately","six months later"],["Response evaluator","someone who did not deliver mentoring","programme mentor","participants themselves"],["Report purpose","improve programme design","rank individual mentors","prove increased employment"]]]
+];
+listen.forEach(([level,title,audio,rows],i)=>BANK.push({id:"v4-fresh-l-"+(i+1),skill:"Listening",level,title:"Listening · "+title,minutes:25,description:"Original audio script for device TTS",audio,questions:rows.map(([p,a,b,c],j)=>Q(p,(j%2?[c,b,a]:[b,a,c]),a,/day|date|time|duration|number|fee|timing/i.test(p)?"Times & numbers":i?"Distractors & corrections":"Evidence & paraphrase","The recording states: "+a+"."))}));
+})();
+(function(){
+const easyEssays=[
+["Public gardens","Some people believe city centres should have more public gardens. To what extent do you agree or disagree?"],
+["School trips","Some schools arrange educational trips outside the classroom. Do the advantages outweigh the disadvantages?"],
+["Flexible hours","Some workers prefer fixed working hours, whereas others prefer a flexible schedule. Discuss both views and give your opinion."],
+["Learning languages","Some people believe students should begin learning a foreign language in primary school. To what extent do you agree or disagree?"],
+["Local shops","More people buy everyday products online. What are the advantages and disadvantages of this change?"]
+];
+easyEssays.forEach(([t,p],i)=>BANK.push({id:"v4-w2-e-"+(i+1),skill:"Writing",level:"Easy",title:"Task 2 · "+t,minutes:40,kind:"task2",minWords:250,prompt:p+" Give reasons and relevant examples. Write at least 250 words.",description:"Original Academic Task 2 · foundation",checklist:["Address every part","State position clearly","Explain each main idea","Check articles and agreement","Review vocabulary and examples"],review:"Use clear topic sentences and accurate grammar. Revise one paragraph."}));
+const tables=[
+["Library use",["Books",120,140],["Digital resources",50,100],["Workshops",30,55],"number of uses in hundreds"],
+["Electricity consumption",["Homes",50,46],["Business",35,40],["Public services",15,14],"percentage of total electricity"],
+["Language courses",["English",120,175],["French",65,80],["Mandarin",40,95],"number of enrolments"],
+["Public travel",["Bus",70,80],["Rail",35,55],["Ferry",15,12],"thousands of passenger journeys"]
+];
+tables.forEach(([t,...rows],i)=>{const unit=rows.pop();BANK.push({id:"v4-w1-e-"+(i+1),skill:"Writing",level:"Easy",title:"Task 1 · "+t,minutes:20,kind:"task1",minWords:150,prompt:"The table compares "+t.toLowerCase()+" in a fictional area in 2015 and 2025, measured in "+unit+". Summarise the main features and make relevant comparisons. Write at least 150 words.",description:"Original Academic Task 1 · fictional values",table:{headers:["Category","2015","2025"],rows},checklist:["Paraphrase the introduction","Give overview","Compare main figures","Do not add opinions","Use accurate grammar"],review:"Choose two key changes and make accurate comparisons."})});
+const speak={
+Easy:[
+["Morning routine","What time do you usually get up? Do you follow a routine?","Describe a morning you enjoyed.","Why do routines matter? Do people have less free time nowadays?"],
+["Favourite meal","What food do you enjoy? Do you cook?","Describe a meal you enjoyed with other people.","What influences food choices? How do eating habits change over time?"],
+["Books","Do you enjoy reading? What do you read?","Describe a book or article you found interesting.","Why do people read? Is digital reading different from printed reading?"],
+["A journey","How do you usually travel? Do you like public transport?","Describe a journey you remember.","Why do people travel? How can transport improve cities?"],
+["A helpful person","Do you often ask for help? Who do you ask?","Describe someone who helped you learn something.","Why do people help others? How can schools encourage collaboration?"],
+["Free time","What do you do in your free time? Do you spend it alone?","Describe an activity you enjoy on weekends.","How important is leisure? Should people plan their free time?"],
+["A new place","Do you enjoy exploring new places? Where do you go?","Describe a place you visited for the first time.","Why do people travel to unfamiliar places? How does tourism affect communities?"],
+["Shopping","Do you like shopping? What do you buy online?","Describe something useful you bought.","Why do people choose different shops? Does advertising influence decisions?"],
+["Weather","What weather do you prefer? Does weather affect your day?","Describe a day when the weather influenced your plans.","How can weather affect work? Why is weather information useful?"],
+["Music","Do you listen to music? When do you listen to it?","Describe a song or performance you enjoyed.","What role does music play in society? Should schools teach music?"],
+["A useful website","How often do you use the internet? Which websites help you?","Describe a website you use for learning or work.","Why are digital skills important? What problems can arise online?"],
+["An achievement","What goals do you set? Do you celebrate progress?","Describe something you achieved recently.","What motivates people? Is competition always helpful?"],
+["A gift","Do you enjoy giving gifts? What makes a good gift?","Describe a gift you received or gave.","Why are gifts important in some cultures? Has gift-giving changed?"],
+["A sport or activity","Do you enjoy exercise? What did you do as a child?","Describe a physical activity you enjoy.","Why is exercise important? How can cities support active lifestyles?"],
+["Studying at home","Where do you usually study? What helps you concentrate?","Describe your ideal study space.","How do study environments affect learning? Should schools offer quiet spaces?"]],
+Medium:[
+["A lesson from a mistake","Do you learn from mistakes? Do you ask for feedback?","Describe a mistake that taught you something important.","Why do people avoid admitting mistakes? How can organisations learn from failures?"],
+["A time-saving tool","What tools help you work? Do new tools always save time?","Describe a tool that changed the way you manage tasks.","How does automation affect work? When should people avoid new tools?"],
+["Local businesses","Do you prefer small shops or large stores? Do you know local business owners?","Describe a local business you admire.","How can local businesses compete? What role does technology play?"],
+["A group decision","Do you like making decisions with others? How do you handle disagreement?","Describe a decision made by a group you participated in.","What makes group decisions effective? Should groups always seek consensus?"],
+["An educational challenge","What subjects are challenging for you? Do you study alone?","Describe a challenging topic you learned successfully.","Why do learners struggle with some topics? How can teachers support different needs?"],
+["Working across cultures","Have you communicated with people from other countries? What did you learn?","Describe an experience communicating across cultures.","How can misunderstandings arise? What skills help international teams?"],
+["Managing deadlines","How do you keep track of tasks? Are deadlines motivating?","Describe a deadline you managed successfully.","When do deadlines improve productivity? Can they reduce quality?"],
+["A public service","Which public services do you use? How have they changed?","Describe a public service that helped you.","What makes services accessible? Should more services move online?"],
+["A sustainable choice","Do you consider environmental impacts when buying things?","Describe a choice you made to reduce waste.","Can individuals make a difference? What policies might encourage sustainable choices?"],
+["An online community","Do you participate in online groups? What makes them useful?","Describe an online community you found helpful.","How do online communities support learning? What risks can they create?"],
+["Giving a presentation","Do you speak in front of people? How do you prepare?","Describe a presentation that you gave or watched.","What makes a presentation effective? Should public speaking be taught in schools?"]],
+Hard:[
+["Fairness and metrics","Do you track your own progress? Are numbers always meaningful?","Describe a situation where a numerical result did not tell the whole story.","How should institutions evaluate success? Can quantitative indicators create unintended incentives?"],
+["Access to technology","How do you access digital services? Do you know people who struggle with them?","Describe a digital service that could be more accessible.","What causes digital exclusion? What responsibilities should governments and companies have?"],
+["The value of uncertainty","How do you react to uncertain information? Do you prefer clear answers?","Describe a situation where you made a decision with incomplete information.","How should experts communicate uncertainty? Why might the public prefer simple answers?"],
+["A changing profession","How has your work changed? What skills are becoming more important?","Describe a professional role that you think will change considerably.","How can workers prepare for technological change? Who should fund retraining?"],
+["Ethical trade-offs","Do you consider consequences when choosing products? Do companies explain their choices?","Describe a choice involving competing ethical concerns.","How should organisations resolve conflicts between efficiency and fairness? Can regulation address every problem?"],
+["Urban resilience","Do you think your area is prepared for disruptions? What services are essential?","Describe a change that could make a community more resilient.","How should cities prioritise uncertain future risks? How might adaptation measures create unintended consequences?"],
+["Interpreting evidence","Do you compare sources before forming an opinion? What makes a source convincing?","Describe a claim that you evaluated critically.","Why can reliable studies reach different conclusions? How should policymakers weigh incomplete evidence?"],
+["Global talent","Are international jobs appealing to you? What skills are important for them?","Describe a career opportunity that involves working internationally.","How might international remote employment affect skills and wages? How can employers make cross-border opportunities equitable?"]]
+};
+for(const [level,list] of Object.entries(speak))list.forEach(([t,p1,p2,p3],i)=>BANK.push({id:"v4-s-"+level.toLowerCase()+"-"+(i+1),skill:"Speaking",level,title:"Speaking · "+t,minutes:14,description:"Original three-part speaking practice",parts:[["Part 1",p1],["Part 2 · 1 minute preparation, 1–2 minutes speaking",p2+" Say what happened or what the situation was, give specific details, and explain why it mattered."],["Part 3",p3]],checklist:["Develop answers with examples","Speak for 1–2 minutes in Part 2","Explain and justify Part 3 ideas","Review grammar and vocabulary","Check pronunciation using recording"],review:"Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."}));
+})();
+
+// GLOBAL_TRACK_20Q_V4 · preserve legacy ids, attempts, and draft formats.
+const gt20VersionMap=new Map();
+(function(){
+ const pool=BANK.filter(s=>Array.isArray(s.questions)&&s.questions.length>0).slice();
+ for(const seed of pool){
+  const same=pool.filter(s=>s.skill===seed.skill&&s.level===seed.level),at=same.indexOf(seed);
+  const rotated=[];for(let j=1;j<same.length;j++)rotated.push(same[(at+j)%same.length]);
+  const chosen=[],seen=new Set();let count=0;
+  for(const src of [seed,...rotated]){
+   const available=src.questions.filter(q=>{const k=src.skill==="Grammar"?q.prompt.toLowerCase().trim():src.id+"|"+q.prompt;if(seen.has(k))return false;seen.add(k);return true;});
+   const qs=available.slice(0,20-count);
+   if(qs.length){chosen.push({src,qs});count+=qs.length;}
+   if(count===20)break;
+  }
+  if(count!==20)throw Error("Not enough same-level items for "+seed.id);
+  const pack={id:"v4-20-"+seed.id,skill:seed.skill,level:seed.level,title:seed.title+" · 20 soal",minutes:seed.skill==="Reading"?30:seed.skill==="Listening"?25:25,description:"20 soal · "+seed.level+" · latihan original "+(seed.skill==="Grammar"?"campuran topik satu tingkat":seed.skill==="Reading"?"beberapa bacaan":"beberapa rekaman TTS"),questions:[],legacySource:seed.id};
+  if(seed.skill==="Reading"){
+   pack.passage=[];
+   chosen.forEach(({src,qs},i)=>{const prefix="Bacaan "+(i+1);pack.passage.push([prefix,src.title]);for(const [label,p] of src.passage||[])pack.passage.push([prefix+" · "+label,p]);for(const q of qs)pack.questions.push({...q,prompt:prefix+" — "+q.prompt});});
+  }else if(seed.skill==="Listening"){
+   pack.recordings=[];let start=1;
+   chosen.forEach(({src,qs},i)=>{const prefix="Recording "+(i+1);pack.recordings.push({title:src.title,start,end:start+qs.length-1,audio:src.audio});start+=qs.length;for(const q of qs)pack.questions.push({...q,prompt:prefix+" — "+q.prompt});});
+   pack.audio=pack.recordings.map((x,i)=>"Recording "+(i+1)+". "+x.audio).join("\n\n");
+  }else for(const {qs} of chosen)for(const q of qs)pack.questions.push({...q});
+  gt20VersionMap.set(seed.id,pack.id);BANK.push(pack);
+ }
+})();
+const gt20IsLegacy=s=>gt20VersionMap.has(s.id);
+const gt20Visible=s=>!gt20IsLegacy(s);
+const gt20Id=id=>gt20VersionMap.get(id)||id;
+function gt20Filtered(){return BANK.filter(s=>gt20Visible(s)&&(practiceSkill==="Semua"||s.skill===practiceSkill)&&(practiceLevel==="Semua"||s.level===practiceLevel)).sort((a,b)=>Number(!a.questions)-Number(!b.questions))}
+const gt20OldPlan=gt42Plan;
+gt42Plan=function(i){return gt20OldPlan(i).map(([label,id])=>[label,gt20Id(id)])};
+const gt20OldGuidePlan=guidePlan;
+guidePlan=function(w){return gt20OldGuidePlan(w).map(s=>s.set&&gt20VersionMap.has(s.set)?{...s,set:gt20Id(s.set),time:(getSet(gt20Id(s.set))?.minutes||25)+" menit untuk mulai"}:s)};
+const gt20OldNext=gtNextSet;
+gtNextSet=function(skill,topic,current,level){
+ const levels=["Easy","Medium","Hard"],distance=s=>Math.abs(levels.indexOf(s.level)-Math.max(0,levels.indexOf(level)));
+ return BANK.filter(s=>gt20Visible(s)&&s.id!==gt20Id(current)&&s.skill===skill&&(!topic||s.questions?.some(q=>q.topic===topic))).sort((a,b)=>Number(!!latestSet(a.id))-Number(!!latestSet(b.id))||distance(a)-distance(b))[0];
+};
+function gt20LegacyDrafts(){
+ const ds=Object.keys(P().drafts||{}).map(getSet).filter(s=>s&&gt20IsLegacy(s));
+ if(!ds.length)return "";
+ return '<div class="card section"><h2>Draft versi lama</h2><p class="subtitle">Jumlah soal awal dipertahankan agar jawaban dan anotasi lama tidak berubah.</p><div class="row">'+ds.map(s=>action(esc(s.title)+" ("+s.questions.length+" soal)","pstart","secondary",s.id)).join("")+'</div></div>';
+}
+const gt20OldBank=practiceBank;
+practiceBank=function(){return gt20LegacyDrafts()+gt20OldBank()};
+const gt20OldAudio=audioHtml;
+audioHtml=function(s,d){
+ if(!s.recordings)return gt20OldAudio(s,d);
+ return '<div class="card section"><h2>Audio Listening · 20 soal</h2><p class="subtitle">Baca kelompok soal, lalu putar recording yang sesuai. Audio original sintetis dari perangkat; gunakan audio resmi saat full mock.</p><div class="gt42-plan-grid">'+s.recordings.map((r,i)=>'<div class="gt42-plan-item"><strong>Recording '+(i+1)+'</strong><small>Soal '+r.start+'–'+r.end+' · '+esc(r.title)+'</small>'+action("Putar recording "+(i+1),"gt20-audio","primary",String(i))+'</div>').join("")+'</div><div class="row" style="margin-top:12px">'+action("Hentikan audio","pstop")+'<span id="audio-status" class="small muted">'+Number(d.plays||0)+' kali diputar</span></div></div>';
+};
+function gt20Play(index){
+ const s=getSet(activeSet),r=s?.recordings?.[index];if(!r)return;
+ if(!("speechSynthesis" in window)||typeof SpeechSynthesisUtterance==="undefined"){toast("Audio perangkat tidak tersedia. Gunakan sumber Listening resmi.");return}
+ const d=draftFor(activeSet),id=activeSet;stopPracticeAudio();const u=new SpeechSynthesisUtterance(r.audio);u.lang="en-GB";u.rate=s.level==="Hard"?1:.9;const v=window.speechSynthesis.getVoices().find(v=>v.lang==="en-GB");if(v)u.voice=v;
+ u.onstart=()=>{if(id!==activeSet)return;d.plays=Number(d.plays||0)+1;save(false);const e=$("#audio-status");if(e)e.textContent="Recording "+(index+1)+" · diputar"};
+ u.onend=()=>{if(id!==activeSet)return;const e=$("#audio-status");if(e)e.textContent="Recording "+(index+1)+" · selesai"};
+ u.onerror=()=>{if(id===activeSet)toast("Audio gagal diputar. Coba lagi atau gunakan sumber resmi.")};window.speechSynthesis.speak(u);
+}
+const gt20OldAction=practiceAction;
+practiceAction=function(a,id){if(a==="gt20-audio"){gt20Play(Number(id));return true}return gt20OldAction(a,id)};
