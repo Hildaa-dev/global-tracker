@@ -1,3 +1,4 @@
+import { initStudio } from './controllers/studio/events.js';
 import { initCoreBackup } from './controllers/core/backup.js';
 import { connect } from './controllers/core/controller.js';
 import { initCoreEvents } from './controllers/core/events.js';
@@ -78,6 +79,7 @@ function startApp() {
   initListeningDictation();
   initLearningShell();
   initLearningEvents();
+  initStudio();
   startDailyTracking();
   save(false);
   drawWorkspace();

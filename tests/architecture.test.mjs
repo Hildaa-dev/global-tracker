@@ -9,7 +9,7 @@ const { metafile } = await build({
   write: false,
   bundle: true,
   format: 'esm',
-  loader: { '.mp3': 'dataurl' },
+  loader: { '.mp3': 'dataurl', '.webm': 'dataurl', '.mp4': 'dataurl' },
   metafile: true,
 });
 const graph = metafile.inputs;

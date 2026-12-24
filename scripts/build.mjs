@@ -1,3 +1,4 @@
+import { composeWorker } from './compose.mjs';
 import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { readFile, writeFile, mkdir, readdir, unlink } from 'node:fs/promises';
@@ -7,7 +8,7 @@ process.chdir(fileURLToPath(new URL('../', import.meta.url)));
 const result = await build({
   entryPoints: ['src/main.js'],
   bundle: true,
-  loader: { '.mp3': 'dataurl' },
+  loader: { '.mp3': 'dataurl', '.mp4': 'dataurl', '.webm': 'dataurl' },
   write: false,
   format: 'esm',
   target: 'es2022',
@@ -31,10 +32,7 @@ for (const name of await readdir('src/styles')) {
       body: await readFile('src/styles/' + name, 'utf8'),
     };
 }
-const marker = /\/\*\s*BUILD_ASSETS\s*\*\/\s*\{\s*\}/g;
-const worker = await readFile('worker/index.mjs', 'utf8');
-if (worker.match(marker)?.length !== 1) throw Error('Worker asset marker missing or ambiguous');
-const source = worker.replace(marker, () => JSON.stringify(assets));
+const source = await composeWorker(assets);
 await mkdir('dist/server', { recursive: true });
 await writeFile('dist/server/index.js', source);
 console.log('Built', script, Object.keys(assets).length, 'assets');

@@ -1,3 +1,5 @@
+import { attachMedia, clearMedia, discard } from '../studio/media.js';
+import { refreshStatus } from '../../views/studio/usage.js';
 import { renderBase } from '../core/router.js';
 import { practiceUI, studyUI, workspace } from '../../models/core/runtime.js';
 import { dueWords, learningState } from '../../models/learning/store.js';
@@ -12,8 +14,10 @@ import {
 import { $, app } from '../../views/shared/dom.js';
 
 function renderWorkspace() {
+  clearMedia();
   $('#nCapture').hidden = true;
   if (workspace.tab !== 'lab9') {
+    discard();
     studyUI.revealedWordId = false;
     const out = renderBase();
     if (
@@ -31,6 +35,8 @@ function renderWorkspace() {
   const rows = skillProgress(),
     total = dueWords().length + rows.filter((r) => r.due).length;
   app.innerHTML = renderLearningWorkspace(total, rows);
+  attachMedia();
+  refreshStatus();
   if (studyUI.activePane === 0) filterSavedWords();
 }
 

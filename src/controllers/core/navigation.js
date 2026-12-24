@@ -1,3 +1,4 @@
+import { studyUI } from '../../models/core/runtime.js';
 import { $ } from '../../views/shared/dom.js';
 import { readPreference, storePreference } from '../../models/core/store.js';
 import { closeTools, navNames, toolsMenu, toolsOpen } from '../../views/core/navigation.js';
@@ -24,6 +25,7 @@ function initCoreNavigation() {
     const b = e.target.closest('button[data-tab]');
     if (b && navNames[b.dataset.tab]) {
       closeTools();
+      if (b.dataset.tab === 'lab9') studyUI.activePane = 5;
       go(b.dataset.tab);
     }
   });
@@ -35,6 +37,7 @@ function initCoreNavigation() {
     const b = e.target.closest('button[data-tab]');
     if (b) {
       closeTools();
+      if (b.dataset.tab === 'lab9') studyUI.activePane = 5;
       go(b.dataset.tab);
     }
   });

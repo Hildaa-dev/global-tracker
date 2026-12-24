@@ -1,7 +1,7 @@
 import { chromium } from 'playwright-core';
 import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import catalog from '../src/data/vocabulary.json' with { type: 'json' };
+import { library as catalog } from '../src/models/vocabulary/catalog.js';
 const browser = await chromium.launch(
   process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: 'chrome' },
 );
@@ -25,6 +25,8 @@ try {
   await page.route('**/*', async (route) => {
     const url = new URL(route.request().url());
     if (url.hostname !== 'local.test') return route.abort();
+    if (url.pathname === '/api/studio/usage')
+      return route.fulfill({ json: { state: { enabled: false, used: 0 } } });
     const name = url.pathname === '/' ? 'index.html' : url.pathname.slice(1);
     if (!/^[\w.-]+$/.test(name)) return route.fulfill({ status: 403 });
     return route.fulfill({
@@ -72,6 +74,7 @@ try {
     'lab9',
   ])
     await nav(name);
+  await click('[data-studio=pane][data-val="0"]');
   await command('reset92');
   assert.ok((await page.locator('#app').innerText()).includes('Katalog · ' + catalog.length));
   await command('turn');
@@ -122,6 +125,7 @@ try {
   await page.reload();
   await click('#gt-sidebar-toggle');
   await nav('lab9');
+  await click('[data-studio=pane][data-val="0"]');
   assert.ok(await page.locator('.fc9').first().isVisible());
   const after = await readState();
   assert.equal(after.practice.attempts.length, 1);

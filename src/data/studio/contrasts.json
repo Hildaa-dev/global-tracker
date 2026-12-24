@@ -1,0 +1,362 @@
+{
+  "agreement": [
+    [
+      "The # @ ___ a new laptop.",
+      "needs",
+      "need"
+    ],
+    [
+      "The # @ ___ two workshops every month.",
+      "runs",
+      "run"
+    ],
+    [
+      "The # @ ___ to work by bus.",
+      "goes",
+      "go"
+    ],
+    [
+      "The # @ ___ access to the database.",
+      "has",
+      "have"
+    ]
+  ],
+  "past": [
+    [
+      "The # @ ~ ___ a report last Friday.",
+      "wrote",
+      "write",
+      "|did not"
+    ],
+    [
+      "The # @ ~ ___ the library key yesterday.",
+      "found",
+      "find",
+      "|did not"
+    ],
+    [
+      "The # @ ~ ___ us a new app last week.",
+      "showed",
+      "show",
+      "|did not"
+    ],
+    [
+      "The # @ ~ ___ a new laptop in May.",
+      "bought",
+      "buy",
+      "|did not"
+    ]
+  ],
+  "gerund": [
+    [
+      "The # @ ~ ___ new teaching methods.",
+      "testing",
+      "test",
+      "is interested in|plans to"
+    ],
+    [
+      "The # @ ~ ___ a short survey.",
+      "designing",
+      "design",
+      "is responsible for|has agreed to"
+    ],
+    [
+      "The # @ ~ ___ an online course.",
+      "creating",
+      "create",
+      "is thinking about|hopes to"
+    ],
+    [
+      "The # @ ~ ___ the proposal.",
+      "discussing",
+      "discuss",
+      "looks forward to|would like to"
+    ]
+  ],
+  "perfect": [
+    [
+      "The # @ ___ three reports ~.",
+      "has written",
+      "wrote",
+      "so far this month|last month"
+    ],
+    [
+      "The # @ ___ two courses ~.",
+      "has completed",
+      "completed",
+      "since January|in January 2022"
+    ],
+    [
+      "The # @ ___ the team ~.",
+      "has led",
+      "led",
+      "since 2021|until 2021"
+    ],
+    [
+      "The # @ ___ presentations ~.",
+      "has given",
+      "gave",
+      "every month since May|last week"
+    ]
+  ],
+  "count": [
+    [
+      "How ___ ~ did the # @ request?",
+      "many",
+      "much",
+      "chairs|furniture"
+    ],
+    [
+      "How ___ ~ did the # @ receive?",
+      "many",
+      "much",
+      "suggestions|advice"
+    ],
+    [
+      "How ___ ~ did the # @ prepare?",
+      "many",
+      "much",
+      "tasks|homework"
+    ],
+    [
+      "How ___ ~ did the # @ need?",
+      "many",
+      "much",
+      "minutes|time"
+    ]
+  ],
+  "trends": [
+    [
+      "The # @ noted that sales fell ___ ~.",
+      "by",
+      "to",
+      "10 units, from 40 to 30|30 units, down from 40"
+    ],
+    [
+      "The # @ said that fees rose ___ ~.",
+      "by",
+      "to",
+      "£5, from £10 to £15|£15, up from £10"
+    ],
+    [
+      "The # @ confirmed that costs decreased ___ ~.",
+      "by",
+      "to",
+      "£30, from £90 to £60|£60, down from £90"
+    ],
+    [
+      "The # @ observed that membership grew ___ ~.",
+      "by",
+      "to",
+      "25 people, from 75 to 100|100 people, up from 75"
+    ]
+  ],
+  "clause": [
+    [
+      "The # @ postponed the event ___ ~.",
+      "because",
+      "because of",
+      "it was raining|the rain"
+    ],
+    [
+      "The # @ left early ___ ~.",
+      "because",
+      "because of",
+      "the bus schedule changed|a change in the bus schedule"
+    ],
+    [
+      "The # @ joined online ___ ~.",
+      "because",
+      "because of",
+      "the trains were delayed|a rail strike"
+    ],
+    [
+      "The # @ rewrote the report ___ ~.",
+      "because",
+      "because of",
+      "the figures were wrong|an error in the figures"
+    ]
+  ],
+  "relative": [
+    [
+      "The ~ @, ___ arrived this morning, is near the door.",
+      "who",
+      "which",
+      "#|new computer"
+    ],
+    [
+      "I saw the ~ @, ___ was near the exit.",
+      "who",
+      "which",
+      "#|new computer"
+    ],
+    [
+      "The ~ @, ___ was in the main hall, attracted my attention.",
+      "who",
+      "which",
+      "#|new computer"
+    ],
+    [
+      "The ~ @, ___ appeared in the video, is easy to recognise.",
+      "who",
+      "which",
+      "#|new computer"
+    ]
+  ],
+  "passive": [
+    [
+      "The # @ ___ ~.",
+      "was invited",
+      "invited",
+      "by the principal|the principal"
+    ],
+    [
+      "The # @ ___ ~.",
+      "was thanked",
+      "thanked",
+      "by the speaker|the speaker"
+    ],
+    [
+      "The # @ ___ ~.",
+      "was contacted",
+      "contacted",
+      "by the organisers|the organisers"
+    ],
+    [
+      "The # @ ___ ~.",
+      "was welcomed",
+      "welcomed",
+      "by a colleague|a colleague"
+    ]
+  ],
+  "contrast": [
+    [
+      "The # @ kept working ___ ~.",
+      "although",
+      "despite",
+      "it was late|the late hour"
+    ],
+    [
+      "The # @ stayed calm ___ ~.",
+      "although",
+      "despite",
+      "the deadline was close|the tight deadline"
+    ],
+    [
+      "The # @ went outside ___ ~.",
+      "although",
+      "despite",
+      "it was cold|the cold weather"
+    ],
+    [
+      "The # @ finished the report ___ ~.",
+      "although",
+      "despite",
+      "the power went out|a power cut"
+    ]
+  ],
+  "condition": [
+    [
+      "The # @ ~ if the deadline ___ extended.",
+      "is",
+      "were",
+      "will apply|would apply"
+    ],
+    [
+      "The # @ ~ if the grant ___ approved.",
+      "is",
+      "were",
+      "will travel|would travel"
+    ],
+    [
+      "The # @ ~ if a room ___ available.",
+      "is",
+      "were",
+      "will join us|would join us"
+    ],
+    [
+      "The # @ ~ if the fee ___ lower.",
+      "is",
+      "were",
+      "will sign up|would sign up"
+    ]
+  ],
+  "report": [
+    [
+      "The # @ believes the change ~ ___ costs.",
+      "reduce",
+      "reduces",
+      "could|clearly"
+    ],
+    [
+      "The # @ says the evidence ~ ___ this claim.",
+      "support",
+      "supports",
+      "may|strongly"
+    ],
+    [
+      "The # @ notes that the policy ~ ___ attendance.",
+      "affect",
+      "affects",
+      "might|directly"
+    ],
+    [
+      "The # @ thinks the new system ~ ___ time.",
+      "save",
+      "saves",
+      "could|already"
+    ]
+  ],
+  "inversion": [
+    [
+      "~ ___ on weekends.",
+      "work",
+      "works",
+      "Seldom does the # @|The # @ seldom"
+    ],
+    [
+      "~ ___ late.",
+      "arrive",
+      "arrives",
+      "Never does the # @|The # @ never"
+    ],
+    [
+      "~ ___ a meeting.",
+      "miss",
+      "misses",
+      "Rarely does the # @|The # @ rarely"
+    ],
+    [
+      "~ ___ a car.",
+      "drive",
+      "drives",
+      "Seldom does the # @|The # @ seldom"
+    ]
+  ],
+  "mixed": [
+    [
+      "If the # @ had moved away, she would ___ ~.",
+      "live",
+      "have lived",
+      "abroad now|abroad last year"
+    ],
+    [
+      "If the # @ had applied, he would ___ ~.",
+      "be working",
+      "have worked",
+      "in London now|in London last summer"
+    ],
+    [
+      "If the # @ had saved more, she would ___ ~.",
+      "be able to travel",
+      "have been able to travel",
+      "now|last December"
+    ],
+    [
+      "If the # @ had accepted, he would ___ ~.",
+      "be",
+      "have been",
+      "in charge now|in charge last year"
+    ]
+  ]
+}

@@ -1,7 +1,20 @@
 import { workspace } from '../core/runtime.js';
 import { today } from '../shared/date.js';
 
-const sectionNames = ['Vocabulary Bank', 'Review', 'Peta kemampuan', 'Dikte', 'Kalimat harian'];
+const sectionNames = [
+  'Vocabulary Bank',
+  'Review',
+  'Peta kemampuan',
+  'Dikte',
+  'Kalimat harian',
+  'Ruang IELTS',
+  'Reading',
+  'Listening video',
+  'Speaking',
+  'Writing',
+  'Grammar',
+  'Kuota AI',
+];
 
 const ensureLearningState = () =>
   (workspace.state.learning9 ??= {

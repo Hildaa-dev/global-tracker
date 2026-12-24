@@ -3,9 +3,12 @@ main = "dist/server/index.js"
 compatibility_date = "2026-01-01"
 
 [vars]
-APP_USERNAME = "owner"
+APP_USERNAME = "pokemon"
 
 [[d1_databases]]
 binding = "global_track_ink"
 database_name = "global-track-ink"
 database_id = "953ad55b-c50e-4499-8a42-0c6b56d48c71"
+
+[ai]
+binding = "AI"

@@ -30,7 +30,7 @@ function searchFilters() {
     <div class="pick92">
       ${filterSelect('lv', 'Level', ['', 'B1', 'B2', 'C1', 'C2'])}
       ${filterSelect('cat', 'Konteks', ['', 'Percakapan', 'Slang', 'IELTS', 'Bisnis', 'Mengajar'])}
-      ${filterSelect('kind', 'Jenis', ['', 'Kata', 'Frasa'])}
+      ${filterSelect('kind', 'Jenis', ['', 'Kata', 'Frasa', 'Idiom', 'Kolokasi'])}
     </div>
     <div class="row">
       <input id="find92" aria-label="Cari di katalog" maxlength="90"

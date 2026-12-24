@@ -1,0 +1,2828 @@
+[
+  {
+    "id": "plus0",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "once in a while",
+    "level": "B1",
+    "meaning": "sesekali",
+    "example": "I visit the city once in a while."
+  },
+  {
+    "id": "plus1",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "a piece of cake",
+    "level": "B1",
+    "meaning": "sangat mudah",
+    "example": "After a few attempts, the quiz was a piece of cake."
+  },
+  {
+    "id": "plus2",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "give it a go",
+    "level": "B1",
+    "meaning": "mencoba sesuatu",
+    "example": "I had never taught online, but I decided to give it a go."
+  },
+  {
+    "id": "plus3",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "a long way to go",
+    "level": "B1",
+    "meaning": "masih jauh dari tujuan",
+    "example": "I have a long way to go before I can speak confidently."
+  },
+  {
+    "id": "plus4",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "get back on track",
+    "level": "B1",
+    "meaning": "kembali ke rencana",
+    "example": "A short checklist helped me get back on track."
+  },
+  {
+    "id": "plus5",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "pick up the pace",
+    "level": "B1",
+    "meaning": "mempercepat langkah",
+    "example": "I need to pick up the pace during the reading test."
+  },
+  {
+    "id": "plus6",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "keep an eye on",
+    "level": "B1",
+    "meaning": "mengawasi",
+    "example": "I like to keep an eye on the time when I teach."
+  },
+  {
+    "id": "plus7",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "learn the ropes",
+    "level": "B1",
+    "meaning": "belajar dasar pekerjaan",
+    "example": "A colleague helped me learn the ropes during my first week."
+  },
+  {
+    "id": "plus8",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "make up my mind",
+    "level": "B1",
+    "meaning": "mengambil keputusan",
+    "example": "I took a month to make up my mind about graduate school."
+  },
+  {
+    "id": "plus9",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "break the ice",
+    "level": "B2",
+    "meaning": "mencairkan suasana",
+    "example": "I use a short game to break the ice with new students."
+  },
+  {
+    "id": "plus10",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "hit the books",
+    "level": "B2",
+    "meaning": "belajar dengan serius",
+    "example": "I usually hit the books after dinner."
+  },
+  {
+    "id": "plus11",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "on the same page",
+    "level": "B2",
+    "meaning": "sepemahaman",
+    "example": "We compared our notes to make sure we were on the same page."
+  },
+  {
+    "id": "plus12",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "out of my comfort zone",
+    "level": "B2",
+    "meaning": "di luar zona nyaman saya",
+    "example": "Teaching in English pushed me out of my comfort zone."
+  },
+  {
+    "id": "plus13",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "a change of scenery",
+    "level": "B2",
+    "meaning": "suasana baru",
+    "example": "I sometimes work in a café for a change of scenery."
+  },
+  {
+    "id": "plus14",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "in the long run",
+    "level": "B2",
+    "meaning": "dalam jangka panjang",
+    "example": "Regular practice saves time in the long run."
+  },
+  {
+    "id": "plus15",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "a steep learning curve",
+    "level": "B2",
+    "meaning": "proses awal yang menantang",
+    "example": "For me, the new job involved a steep learning curve."
+  },
+  {
+    "id": "plus16",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "see eye to eye",
+    "level": "B2",
+    "meaning": "sependapat",
+    "example": "My sister and I rarely see eye to eye on politics."
+  },
+  {
+    "id": "plus17",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "get carried away",
+    "level": "B2",
+    "meaning": "terlalu larut atau bersemangat",
+    "example": "I sometimes get carried away when designing apps."
+  },
+  {
+    "id": "plus18",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "take it for granted",
+    "level": "B2",
+    "meaning": "menganggap sesuatu sudah sewajarnya",
+    "example": "I used to take it for granted that everyone had Wi-Fi."
+  },
+  {
+    "id": "plus19",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "a breath of fresh air",
+    "level": "B2",
+    "meaning": "hal baru yang menyegarkan",
+    "example": "The new study group was a breath of fresh air."
+  },
+  {
+    "id": "plus20",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "put off until tomorrow",
+    "level": "B2",
+    "meaning": "menunda hingga besok",
+    "example": "I try not to put off until tomorrow what I can finish today."
+  },
+  {
+    "id": "plus21",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "a double-edged sword",
+    "level": "C1",
+    "meaning": "sesuatu yang punya manfaat sekaligus risiko",
+    "example": "Flexible hours can be a double-edged sword."
+  },
+  {
+    "id": "plus22",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "strike a balance",
+    "level": "C1",
+    "meaning": "menemukan keseimbangan",
+    "example": "I try to strike a balance between work and study."
+  },
+  {
+    "id": "plus23",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "put things into perspective",
+    "level": "C1",
+    "meaning": "melihat masalah secara proporsional",
+    "example": "Talking to my mentor helped me put things into perspective."
+  },
+  {
+    "id": "plus24",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "take a toll on",
+    "level": "C1",
+    "meaning": "berdampak buruk secara bertahap",
+    "example": "Long hours can take a toll on your concentration."
+  },
+  {
+    "id": "plus25",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "get to the root of",
+    "level": "C1",
+    "meaning": "menemukan akar masalah",
+    "example": "We interviewed learners to get to the root of the problem."
+  },
+  {
+    "id": "plus26",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "a blessing in disguise",
+    "level": "C1",
+    "meaning": "hal buruk yang ternyata membawa manfaat",
+    "example": "Missing that flight turned out to be a blessing in disguise."
+  },
+  {
+    "id": "plus27",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "cut corners",
+    "level": "C1",
+    "meaning": "mengorbankan mutu demi penghematan",
+    "example": "We refused to cut corners on safety."
+  },
+  {
+    "id": "plus28",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "the tip of the iceberg",
+    "level": "C1",
+    "meaning": "bagian kecil dari masalah besar",
+    "example": "The delays were just the tip of the iceberg."
+  },
+  {
+    "id": "plus29",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "wear many hats",
+    "level": "C1",
+    "meaning": "memegang berbagai peran",
+    "example": "At a small startup you have to wear many hats."
+  },
+  {
+    "id": "plus30",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "get the ball rolling",
+    "level": "C1",
+    "meaning": "memulai kegiatan",
+    "example": "I asked an easy question to get the ball rolling."
+  },
+  {
+    "id": "plus31",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "read between the lines",
+    "level": "C1",
+    "meaning": "menangkap makna tersirat",
+    "example": "I had to read between the lines to understand the feedback."
+  },
+  {
+    "id": "plus32",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "a far cry from",
+    "level": "C2",
+    "meaning": "sangat berbeda dari",
+    "example": "My current routine is a far cry from my old schedule."
+  },
+  {
+    "id": "plus33",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "take a back seat",
+    "level": "C2",
+    "meaning": "menjadi kurang diprioritaskan",
+    "example": "My hobbies had to take a back seat during exams."
+  },
+  {
+    "id": "plus34",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "a case in point",
+    "level": "C2",
+    "meaning": "contoh yang tepat",
+    "example": "Small changes can help, and my timetable is a case in point."
+  },
+  {
+    "id": "plus35",
+    "category": "IELTS",
+    "kind": "Idiom",
+    "term": "a drop in the ocean",
+    "level": "C2",
+    "meaning": "jumlah yang amat kecil dibanding kebutuhan",
+    "example": "One laptop is a drop in the ocean for a school of a thousand students."
+  },
+  {
+    "id": "plus36",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve access to education",
+    "level": "B1",
+    "meaning": "meningkatkan akses pendidikan",
+    "example": "Schools can improve access to education by offering free courses."
+  },
+  {
+    "id": "plus37",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "expand access to education",
+    "level": "B1",
+    "meaning": "memperluas akses pendidikan",
+    "example": "Schools can expand access to education by offering free courses."
+  },
+  {
+    "id": "plus38",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "increase access to education",
+    "level": "B1",
+    "meaning": "meningkatkan akses pendidikan",
+    "example": "Schools can increase access to education by offering free courses."
+  },
+  {
+    "id": "plus39",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "broaden access to education",
+    "level": "B1",
+    "meaning": "memperluas akses pendidikan",
+    "example": "Schools can broaden access to education by offering free courses."
+  },
+  {
+    "id": "plus40",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve access to training",
+    "level": "B1",
+    "meaning": "meningkatkan akses pelatihan",
+    "example": "Schools can improve access to training by offering free courses."
+  },
+  {
+    "id": "plus41",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "expand access to training",
+    "level": "B1",
+    "meaning": "memperluas akses pelatihan",
+    "example": "Schools can expand access to training by offering free courses."
+  },
+  {
+    "id": "plus42",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "increase access to training",
+    "level": "B1",
+    "meaning": "meningkatkan akses pelatihan",
+    "example": "Schools can increase access to training by offering free courses."
+  },
+  {
+    "id": "plus43",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "broaden access to training",
+    "level": "B1",
+    "meaning": "memperluas akses pelatihan",
+    "example": "Schools can broaden access to training by offering free courses."
+  },
+  {
+    "id": "plus44",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve access to technology",
+    "level": "B1",
+    "meaning": "meningkatkan akses teknologi",
+    "example": "Schools can improve access to technology by offering free courses."
+  },
+  {
+    "id": "plus45",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "expand access to technology",
+    "level": "B1",
+    "meaning": "memperluas akses teknologi",
+    "example": "Schools can expand access to technology by offering free courses."
+  },
+  {
+    "id": "plus46",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "increase access to technology",
+    "level": "B1",
+    "meaning": "meningkatkan akses teknologi",
+    "example": "Schools can increase access to technology by offering free courses."
+  },
+  {
+    "id": "plus47",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "broaden access to technology",
+    "level": "B1",
+    "meaning": "memperluas akses teknologi",
+    "example": "Schools can broaden access to technology by offering free courses."
+  },
+  {
+    "id": "plus48",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve access to books",
+    "level": "B1",
+    "meaning": "meningkatkan akses buku",
+    "example": "Schools can improve access to books by offering free courses."
+  },
+  {
+    "id": "plus49",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "expand access to books",
+    "level": "B1",
+    "meaning": "memperluas akses buku",
+    "example": "Schools can expand access to books by offering free courses."
+  },
+  {
+    "id": "plus50",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "increase access to books",
+    "level": "B1",
+    "meaning": "meningkatkan akses buku",
+    "example": "Schools can increase access to books by offering free courses."
+  },
+  {
+    "id": "plus51",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "broaden access to books",
+    "level": "B1",
+    "meaning": "memperluas akses buku",
+    "example": "Schools can broaden access to books by offering free courses."
+  },
+  {
+    "id": "plus52",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve access to learning materials",
+    "level": "B1",
+    "meaning": "meningkatkan akses materi belajar",
+    "example": "Schools can improve access to learning materials by offering free courses."
+  },
+  {
+    "id": "plus53",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "expand access to learning materials",
+    "level": "B1",
+    "meaning": "memperluas akses materi belajar",
+    "example": "Schools can expand access to learning materials by offering free courses."
+  },
+  {
+    "id": "plus54",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "increase access to learning materials",
+    "level": "B1",
+    "meaning": "meningkatkan akses materi belajar",
+    "example": "Schools can increase access to learning materials by offering free courses."
+  },
+  {
+    "id": "plus55",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "broaden access to learning materials",
+    "level": "B1",
+    "meaning": "memperluas akses materi belajar",
+    "example": "Schools can broaden access to learning materials by offering free courses."
+  },
+  {
+    "id": "plus56",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve access to language classes",
+    "level": "B1",
+    "meaning": "meningkatkan akses kelas bahasa",
+    "example": "Schools can improve access to language classes by offering free courses."
+  },
+  {
+    "id": "plus57",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "expand access to language classes",
+    "level": "B1",
+    "meaning": "memperluas akses kelas bahasa",
+    "example": "Schools can expand access to language classes by offering free courses."
+  },
+  {
+    "id": "plus58",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "increase access to language classes",
+    "level": "B1",
+    "meaning": "meningkatkan akses kelas bahasa",
+    "example": "Schools can increase access to language classes by offering free courses."
+  },
+  {
+    "id": "plus59",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "broaden access to language classes",
+    "level": "B1",
+    "meaning": "memperluas akses kelas bahasa",
+    "example": "Schools can broaden access to language classes by offering free courses."
+  },
+  {
+    "id": "plus60",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve access to tutoring",
+    "level": "B1",
+    "meaning": "meningkatkan akses bimbingan",
+    "example": "Schools can improve access to tutoring by offering free courses."
+  },
+  {
+    "id": "plus61",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "expand access to tutoring",
+    "level": "B1",
+    "meaning": "memperluas akses bimbingan",
+    "example": "Schools can expand access to tutoring by offering free courses."
+  },
+  {
+    "id": "plus62",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "increase access to tutoring",
+    "level": "B1",
+    "meaning": "meningkatkan akses bimbingan",
+    "example": "Schools can increase access to tutoring by offering free courses."
+  },
+  {
+    "id": "plus63",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "broaden access to tutoring",
+    "level": "B1",
+    "meaning": "memperluas akses bimbingan",
+    "example": "Schools can broaden access to tutoring by offering free courses."
+  },
+  {
+    "id": "plus64",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reduce air pollution",
+    "level": "B2",
+    "meaning": "mengurangi polusi udara",
+    "example": "Local authorities could reduce air pollution over the next decade."
+  },
+  {
+    "id": "plus65",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "tackle air pollution",
+    "level": "B2",
+    "meaning": "menangani polusi udara",
+    "example": "Local authorities could tackle air pollution over the next decade."
+  },
+  {
+    "id": "plus66",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "address air pollution",
+    "level": "B2",
+    "meaning": "menangani polusi udara",
+    "example": "Local authorities could address air pollution over the next decade."
+  },
+  {
+    "id": "plus67",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "help prevent air pollution",
+    "level": "B2",
+    "meaning": "membantu mencegah polusi udara",
+    "example": "Local authorities could help prevent air pollution over the next decade."
+  },
+  {
+    "id": "plus68",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reduce water pollution",
+    "level": "B2",
+    "meaning": "mengurangi pencemaran air",
+    "example": "Local authorities could reduce water pollution over the next decade."
+  },
+  {
+    "id": "plus69",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "tackle water pollution",
+    "level": "B2",
+    "meaning": "menangani pencemaran air",
+    "example": "Local authorities could tackle water pollution over the next decade."
+  },
+  {
+    "id": "plus70",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "address water pollution",
+    "level": "B2",
+    "meaning": "menangani pencemaran air",
+    "example": "Local authorities could address water pollution over the next decade."
+  },
+  {
+    "id": "plus71",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "help prevent water pollution",
+    "level": "B2",
+    "meaning": "membantu mencegah pencemaran air",
+    "example": "Local authorities could help prevent water pollution over the next decade."
+  },
+  {
+    "id": "plus72",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reduce food waste",
+    "level": "B2",
+    "meaning": "mengurangi pemborosan makanan",
+    "example": "Local authorities could reduce food waste over the next decade."
+  },
+  {
+    "id": "plus73",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "tackle food waste",
+    "level": "B2",
+    "meaning": "menangani pemborosan makanan",
+    "example": "Local authorities could tackle food waste over the next decade."
+  },
+  {
+    "id": "plus74",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "address food waste",
+    "level": "B2",
+    "meaning": "menangani pemborosan makanan",
+    "example": "Local authorities could address food waste over the next decade."
+  },
+  {
+    "id": "plus75",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "help prevent food waste",
+    "level": "B2",
+    "meaning": "membantu mencegah pemborosan makanan",
+    "example": "Local authorities could help prevent food waste over the next decade."
+  },
+  {
+    "id": "plus76",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reduce traffic congestion",
+    "level": "B2",
+    "meaning": "mengurangi kemacetan lalu lintas",
+    "example": "Local authorities could reduce traffic congestion over the next decade."
+  },
+  {
+    "id": "plus77",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "tackle traffic congestion",
+    "level": "B2",
+    "meaning": "menangani kemacetan lalu lintas",
+    "example": "Local authorities could tackle traffic congestion over the next decade."
+  },
+  {
+    "id": "plus78",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "address traffic congestion",
+    "level": "B2",
+    "meaning": "menangani kemacetan lalu lintas",
+    "example": "Local authorities could address traffic congestion over the next decade."
+  },
+  {
+    "id": "plus79",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "help prevent traffic congestion",
+    "level": "B2",
+    "meaning": "membantu mencegah kemacetan lalu lintas",
+    "example": "Local authorities could help prevent traffic congestion over the next decade."
+  },
+  {
+    "id": "plus80",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reduce urban poverty",
+    "level": "B2",
+    "meaning": "mengurangi kemiskinan perkotaan",
+    "example": "Local authorities could reduce urban poverty over the next decade."
+  },
+  {
+    "id": "plus81",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "tackle urban poverty",
+    "level": "B2",
+    "meaning": "menangani kemiskinan perkotaan",
+    "example": "Local authorities could tackle urban poverty over the next decade."
+  },
+  {
+    "id": "plus82",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "address urban poverty",
+    "level": "B2",
+    "meaning": "menangani kemiskinan perkotaan",
+    "example": "Local authorities could address urban poverty over the next decade."
+  },
+  {
+    "id": "plus83",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "help prevent urban poverty",
+    "level": "B2",
+    "meaning": "membantu mencegah kemiskinan perkotaan",
+    "example": "Local authorities could help prevent urban poverty over the next decade."
+  },
+  {
+    "id": "plus84",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reduce social isolation",
+    "level": "B2",
+    "meaning": "mengurangi isolasi sosial",
+    "example": "Local authorities could reduce social isolation over the next decade."
+  },
+  {
+    "id": "plus85",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "tackle social isolation",
+    "level": "B2",
+    "meaning": "menangani isolasi sosial",
+    "example": "Local authorities could tackle social isolation over the next decade."
+  },
+  {
+    "id": "plus86",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "address social isolation",
+    "level": "B2",
+    "meaning": "menangani isolasi sosial",
+    "example": "Local authorities could address social isolation over the next decade."
+  },
+  {
+    "id": "plus87",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "help prevent social isolation",
+    "level": "B2",
+    "meaning": "membantu mencegah isolasi sosial",
+    "example": "Local authorities could help prevent social isolation over the next decade."
+  },
+  {
+    "id": "plus88",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reduce noise pollution",
+    "level": "B2",
+    "meaning": "mengurangi polusi suara",
+    "example": "Local authorities could reduce noise pollution over the next decade."
+  },
+  {
+    "id": "plus89",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "tackle noise pollution",
+    "level": "B2",
+    "meaning": "menangani polusi suara",
+    "example": "Local authorities could tackle noise pollution over the next decade."
+  },
+  {
+    "id": "plus90",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "address noise pollution",
+    "level": "B2",
+    "meaning": "menangani polusi suara",
+    "example": "Local authorities could address noise pollution over the next decade."
+  },
+  {
+    "id": "plus91",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "help prevent noise pollution",
+    "level": "B2",
+    "meaning": "membantu mencegah polusi suara",
+    "example": "Local authorities could help prevent noise pollution over the next decade."
+  },
+  {
+    "id": "plus92",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "develop critical thinking skills",
+    "level": "B2",
+    "meaning": "mengembangkan keterampilan berpikir kritis",
+    "example": "The new programme aims to develop critical thinking skills through regular workshops."
+  },
+  {
+    "id": "plus93",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve critical thinking skills",
+    "level": "B2",
+    "meaning": "meningkatkan keterampilan berpikir kritis",
+    "example": "The new programme aims to improve critical thinking skills through regular workshops."
+  },
+  {
+    "id": "plus94",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "strengthen critical thinking skills",
+    "level": "B2",
+    "meaning": "memperkuat keterampilan berpikir kritis",
+    "example": "The new programme aims to strengthen critical thinking skills through regular workshops."
+  },
+  {
+    "id": "plus95",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "enhance critical thinking skills",
+    "level": "B2",
+    "meaning": "meningkatkan keterampilan berpikir kritis",
+    "example": "The new programme aims to enhance critical thinking skills through regular workshops."
+  },
+  {
+    "id": "plus96",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "develop communication skills",
+    "level": "B2",
+    "meaning": "mengembangkan keterampilan komunikasi",
+    "example": "The new programme aims to develop communication skills through regular workshops."
+  },
+  {
+    "id": "plus97",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve communication skills",
+    "level": "B2",
+    "meaning": "meningkatkan keterampilan komunikasi",
+    "example": "The new programme aims to improve communication skills through regular workshops."
+  },
+  {
+    "id": "plus98",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "strengthen communication skills",
+    "level": "B2",
+    "meaning": "memperkuat keterampilan komunikasi",
+    "example": "The new programme aims to strengthen communication skills through regular workshops."
+  },
+  {
+    "id": "plus99",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "enhance communication skills",
+    "level": "B2",
+    "meaning": "meningkatkan keterampilan komunikasi",
+    "example": "The new programme aims to enhance communication skills through regular workshops."
+  },
+  {
+    "id": "plus100",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "develop digital literacy",
+    "level": "B2",
+    "meaning": "mengembangkan literasi digital",
+    "example": "The new programme aims to develop digital literacy through regular workshops."
+  },
+  {
+    "id": "plus101",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve digital literacy",
+    "level": "B2",
+    "meaning": "meningkatkan literasi digital",
+    "example": "The new programme aims to improve digital literacy through regular workshops."
+  },
+  {
+    "id": "plus102",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "strengthen digital literacy",
+    "level": "B2",
+    "meaning": "memperkuat literasi digital",
+    "example": "The new programme aims to strengthen digital literacy through regular workshops."
+  },
+  {
+    "id": "plus103",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "enhance digital literacy",
+    "level": "B2",
+    "meaning": "meningkatkan literasi digital",
+    "example": "The new programme aims to enhance digital literacy through regular workshops."
+  },
+  {
+    "id": "plus104",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "develop leadership skills",
+    "level": "B2",
+    "meaning": "mengembangkan keterampilan kepemimpinan",
+    "example": "The new programme aims to develop leadership skills through regular workshops."
+  },
+  {
+    "id": "plus105",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve leadership skills",
+    "level": "B2",
+    "meaning": "meningkatkan keterampilan kepemimpinan",
+    "example": "The new programme aims to improve leadership skills through regular workshops."
+  },
+  {
+    "id": "plus106",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "strengthen leadership skills",
+    "level": "B2",
+    "meaning": "memperkuat keterampilan kepemimpinan",
+    "example": "The new programme aims to strengthen leadership skills through regular workshops."
+  },
+  {
+    "id": "plus107",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "enhance leadership skills",
+    "level": "B2",
+    "meaning": "meningkatkan keterampilan kepemimpinan",
+    "example": "The new programme aims to enhance leadership skills through regular workshops."
+  },
+  {
+    "id": "plus108",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "develop problem-solving skills",
+    "level": "B2",
+    "meaning": "mengembangkan keterampilan pemecahan masalah",
+    "example": "The new programme aims to develop problem-solving skills through regular workshops."
+  },
+  {
+    "id": "plus109",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve problem-solving skills",
+    "level": "B2",
+    "meaning": "meningkatkan keterampilan pemecahan masalah",
+    "example": "The new programme aims to improve problem-solving skills through regular workshops."
+  },
+  {
+    "id": "plus110",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "strengthen problem-solving skills",
+    "level": "B2",
+    "meaning": "memperkuat keterampilan pemecahan masalah",
+    "example": "The new programme aims to strengthen problem-solving skills through regular workshops."
+  },
+  {
+    "id": "plus111",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "enhance problem-solving skills",
+    "level": "B2",
+    "meaning": "meningkatkan keterampilan pemecahan masalah",
+    "example": "The new programme aims to enhance problem-solving skills through regular workshops."
+  },
+  {
+    "id": "plus112",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "develop financial literacy",
+    "level": "B2",
+    "meaning": "mengembangkan literasi keuangan",
+    "example": "The new programme aims to develop financial literacy through regular workshops."
+  },
+  {
+    "id": "plus113",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve financial literacy",
+    "level": "B2",
+    "meaning": "meningkatkan literasi keuangan",
+    "example": "The new programme aims to improve financial literacy through regular workshops."
+  },
+  {
+    "id": "plus114",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "strengthen financial literacy",
+    "level": "B2",
+    "meaning": "memperkuat literasi keuangan",
+    "example": "The new programme aims to strengthen financial literacy through regular workshops."
+  },
+  {
+    "id": "plus115",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "enhance financial literacy",
+    "level": "B2",
+    "meaning": "meningkatkan literasi keuangan",
+    "example": "The new programme aims to enhance financial literacy through regular workshops."
+  },
+  {
+    "id": "plus116",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "develop research skills",
+    "level": "B2",
+    "meaning": "mengembangkan keterampilan riset",
+    "example": "The new programme aims to develop research skills through regular workshops."
+  },
+  {
+    "id": "plus117",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "improve research skills",
+    "level": "B2",
+    "meaning": "meningkatkan keterampilan riset",
+    "example": "The new programme aims to improve research skills through regular workshops."
+  },
+  {
+    "id": "plus118",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "strengthen research skills",
+    "level": "B2",
+    "meaning": "memperkuat keterampilan riset",
+    "example": "The new programme aims to strengthen research skills through regular workshops."
+  },
+  {
+    "id": "plus119",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "enhance research skills",
+    "level": "B2",
+    "meaning": "meningkatkan keterampilan riset",
+    "example": "The new programme aims to enhance research skills through regular workshops."
+  },
+  {
+    "id": "plus120",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess the impact of automation",
+    "level": "C1",
+    "meaning": "menilai dampak otomatisasi",
+    "example": "The researchers used interviews to assess the impact of automation."
+  },
+  {
+    "id": "plus121",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "examine the impact of automation",
+    "level": "C1",
+    "meaning": "mengkaji dampak otomatisasi",
+    "example": "The researchers used interviews to examine the impact of automation."
+  },
+  {
+    "id": "plus122",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate the impact of automation",
+    "level": "C1",
+    "meaning": "menyelidiki dampak otomatisasi",
+    "example": "The researchers used interviews to investigate the impact of automation."
+  },
+  {
+    "id": "plus123",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "analyse the impact of automation",
+    "level": "C1",
+    "meaning": "menganalisis dampak otomatisasi",
+    "example": "The researchers used interviews to analyse the impact of automation."
+  },
+  {
+    "id": "plus124",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess the effects of migration",
+    "level": "C1",
+    "meaning": "menilai dampak migrasi",
+    "example": "The researchers used interviews to assess the effects of migration."
+  },
+  {
+    "id": "plus125",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "examine the effects of migration",
+    "level": "C1",
+    "meaning": "mengkaji dampak migrasi",
+    "example": "The researchers used interviews to examine the effects of migration."
+  },
+  {
+    "id": "plus126",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate the effects of migration",
+    "level": "C1",
+    "meaning": "menyelidiki dampak migrasi",
+    "example": "The researchers used interviews to investigate the effects of migration."
+  },
+  {
+    "id": "plus127",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "analyse the effects of migration",
+    "level": "C1",
+    "meaning": "menganalisis dampak migrasi",
+    "example": "The researchers used interviews to analyse the effects of migration."
+  },
+  {
+    "id": "plus128",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess the causes of unemployment",
+    "level": "C1",
+    "meaning": "menilai penyebab pengangguran",
+    "example": "The researchers used interviews to assess the causes of unemployment."
+  },
+  {
+    "id": "plus129",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "examine the causes of unemployment",
+    "level": "C1",
+    "meaning": "mengkaji penyebab pengangguran",
+    "example": "The researchers used interviews to examine the causes of unemployment."
+  },
+  {
+    "id": "plus130",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate the causes of unemployment",
+    "level": "C1",
+    "meaning": "menyelidiki penyebab pengangguran",
+    "example": "The researchers used interviews to investigate the causes of unemployment."
+  },
+  {
+    "id": "plus131",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "analyse the causes of unemployment",
+    "level": "C1",
+    "meaning": "menganalisis penyebab pengangguran",
+    "example": "The researchers used interviews to analyse the causes of unemployment."
+  },
+  {
+    "id": "plus132",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess public attitudes",
+    "level": "C1",
+    "meaning": "menilai sikap masyarakat",
+    "example": "The researchers used interviews to assess public attitudes."
+  },
+  {
+    "id": "plus133",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "examine public attitudes",
+    "level": "C1",
+    "meaning": "mengkaji sikap masyarakat",
+    "example": "The researchers used interviews to examine public attitudes."
+  },
+  {
+    "id": "plus134",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate public attitudes",
+    "level": "C1",
+    "meaning": "menyelidiki sikap masyarakat",
+    "example": "The researchers used interviews to investigate public attitudes."
+  },
+  {
+    "id": "plus135",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "analyse public attitudes",
+    "level": "C1",
+    "meaning": "menganalisis sikap masyarakat",
+    "example": "The researchers used interviews to analyse public attitudes."
+  },
+  {
+    "id": "plus136",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess patterns of consumption",
+    "level": "C1",
+    "meaning": "menilai pola konsumsi",
+    "example": "The researchers used interviews to assess patterns of consumption."
+  },
+  {
+    "id": "plus137",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "examine patterns of consumption",
+    "level": "C1",
+    "meaning": "mengkaji pola konsumsi",
+    "example": "The researchers used interviews to examine patterns of consumption."
+  },
+  {
+    "id": "plus138",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate patterns of consumption",
+    "level": "C1",
+    "meaning": "menyelidiki pola konsumsi",
+    "example": "The researchers used interviews to investigate patterns of consumption."
+  },
+  {
+    "id": "plus139",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "analyse patterns of consumption",
+    "level": "C1",
+    "meaning": "menganalisis pola konsumsi",
+    "example": "The researchers used interviews to analyse patterns of consumption."
+  },
+  {
+    "id": "plus140",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess barriers to participation",
+    "level": "C1",
+    "meaning": "menilai hambatan partisipasi",
+    "example": "The researchers used interviews to assess barriers to participation."
+  },
+  {
+    "id": "plus141",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "examine barriers to participation",
+    "level": "C1",
+    "meaning": "mengkaji hambatan partisipasi",
+    "example": "The researchers used interviews to examine barriers to participation."
+  },
+  {
+    "id": "plus142",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate barriers to participation",
+    "level": "C1",
+    "meaning": "menyelidiki hambatan partisipasi",
+    "example": "The researchers used interviews to investigate barriers to participation."
+  },
+  {
+    "id": "plus143",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "analyse barriers to participation",
+    "level": "C1",
+    "meaning": "menganalisis hambatan partisipasi",
+    "example": "The researchers used interviews to analyse barriers to participation."
+  },
+  {
+    "id": "plus144",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess the role of technology",
+    "level": "C1",
+    "meaning": "menilai peran teknologi",
+    "example": "The researchers used interviews to assess the role of technology."
+  },
+  {
+    "id": "plus145",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "examine the role of technology",
+    "level": "C1",
+    "meaning": "mengkaji peran teknologi",
+    "example": "The researchers used interviews to examine the role of technology."
+  },
+  {
+    "id": "plus146",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate the role of technology",
+    "level": "C1",
+    "meaning": "menyelidiki peran teknologi",
+    "example": "The researchers used interviews to investigate the role of technology."
+  },
+  {
+    "id": "plus147",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "analyse the role of technology",
+    "level": "C1",
+    "meaning": "menganalisis peran teknologi",
+    "example": "The researchers used interviews to analyse the role of technology."
+  },
+  {
+    "id": "plus148",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "invest in renewable energy",
+    "level": "B2",
+    "meaning": "berinvestasi dalam energi terbarukan",
+    "example": "Over the next five years, the government plans to invest in renewable energy."
+  },
+  {
+    "id": "plus149",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "prioritise renewable energy",
+    "level": "B2",
+    "meaning": "memprioritaskan energi terbarukan",
+    "example": "Over the next five years, the government plans to prioritise renewable energy."
+  },
+  {
+    "id": "plus150",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "fund renewable energy",
+    "level": "B2",
+    "meaning": "mendanai energi terbarukan",
+    "example": "Over the next five years, the government plans to fund renewable energy."
+  },
+  {
+    "id": "plus151",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support renewable energy",
+    "level": "B2",
+    "meaning": "mendukung energi terbarukan",
+    "example": "Over the next five years, the government plans to support renewable energy."
+  },
+  {
+    "id": "plus152",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "invest in public transport",
+    "level": "B2",
+    "meaning": "berinvestasi dalam transportasi umum",
+    "example": "Over the next five years, the government plans to invest in public transport."
+  },
+  {
+    "id": "plus153",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "prioritise public transport",
+    "level": "B2",
+    "meaning": "memprioritaskan transportasi umum",
+    "example": "Over the next five years, the government plans to prioritise public transport."
+  },
+  {
+    "id": "plus154",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "fund public transport",
+    "level": "B2",
+    "meaning": "mendanai transportasi umum",
+    "example": "Over the next five years, the government plans to fund public transport."
+  },
+  {
+    "id": "plus155",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support public transport",
+    "level": "B2",
+    "meaning": "mendukung transportasi umum",
+    "example": "Over the next five years, the government plans to support public transport."
+  },
+  {
+    "id": "plus156",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "invest in affordable housing",
+    "level": "B2",
+    "meaning": "berinvestasi dalam perumahan terjangkau",
+    "example": "Over the next five years, the government plans to invest in affordable housing."
+  },
+  {
+    "id": "plus157",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "prioritise affordable housing",
+    "level": "B2",
+    "meaning": "memprioritaskan perumahan terjangkau",
+    "example": "Over the next five years, the government plans to prioritise affordable housing."
+  },
+  {
+    "id": "plus158",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "fund affordable housing",
+    "level": "B2",
+    "meaning": "mendanai perumahan terjangkau",
+    "example": "Over the next five years, the government plans to fund affordable housing."
+  },
+  {
+    "id": "plus159",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support affordable housing",
+    "level": "B2",
+    "meaning": "mendukung perumahan terjangkau",
+    "example": "Over the next five years, the government plans to support affordable housing."
+  },
+  {
+    "id": "plus160",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "invest in early childhood education",
+    "level": "B2",
+    "meaning": "berinvestasi dalam pendidikan anak usia dini",
+    "example": "Over the next five years, the government plans to invest in early childhood education."
+  },
+  {
+    "id": "plus161",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "prioritise early childhood education",
+    "level": "B2",
+    "meaning": "memprioritaskan pendidikan anak usia dini",
+    "example": "Over the next five years, the government plans to prioritise early childhood education."
+  },
+  {
+    "id": "plus162",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "fund early childhood education",
+    "level": "B2",
+    "meaning": "mendanai pendidikan anak usia dini",
+    "example": "Over the next five years, the government plans to fund early childhood education."
+  },
+  {
+    "id": "plus163",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support early childhood education",
+    "level": "B2",
+    "meaning": "mendukung pendidikan anak usia dini",
+    "example": "Over the next five years, the government plans to support early childhood education."
+  },
+  {
+    "id": "plus164",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "invest in medical research",
+    "level": "B2",
+    "meaning": "berinvestasi dalam penelitian medis",
+    "example": "Over the next five years, the government plans to invest in medical research."
+  },
+  {
+    "id": "plus165",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "prioritise medical research",
+    "level": "B2",
+    "meaning": "memprioritaskan penelitian medis",
+    "example": "Over the next five years, the government plans to prioritise medical research."
+  },
+  {
+    "id": "plus166",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "fund medical research",
+    "level": "B2",
+    "meaning": "mendanai penelitian medis",
+    "example": "Over the next five years, the government plans to fund medical research."
+  },
+  {
+    "id": "plus167",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support medical research",
+    "level": "B2",
+    "meaning": "mendukung penelitian medis",
+    "example": "Over the next five years, the government plans to support medical research."
+  },
+  {
+    "id": "plus168",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "invest in adult education",
+    "level": "B2",
+    "meaning": "berinvestasi dalam pendidikan orang dewasa",
+    "example": "Over the next five years, the government plans to invest in adult education."
+  },
+  {
+    "id": "plus169",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "prioritise adult education",
+    "level": "B2",
+    "meaning": "memprioritaskan pendidikan orang dewasa",
+    "example": "Over the next five years, the government plans to prioritise adult education."
+  },
+  {
+    "id": "plus170",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "fund adult education",
+    "level": "B2",
+    "meaning": "mendanai pendidikan orang dewasa",
+    "example": "Over the next five years, the government plans to fund adult education."
+  },
+  {
+    "id": "plus171",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support adult education",
+    "level": "B2",
+    "meaning": "mendukung pendidikan orang dewasa",
+    "example": "Over the next five years, the government plans to support adult education."
+  },
+  {
+    "id": "plus172",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "invest in vocational training",
+    "level": "B2",
+    "meaning": "berinvestasi dalam pelatihan kejuruan",
+    "example": "Over the next five years, the government plans to invest in vocational training."
+  },
+  {
+    "id": "plus173",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "prioritise vocational training",
+    "level": "B2",
+    "meaning": "memprioritaskan pelatihan kejuruan",
+    "example": "Over the next five years, the government plans to prioritise vocational training."
+  },
+  {
+    "id": "plus174",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "fund vocational training",
+    "level": "B2",
+    "meaning": "mendanai pelatihan kejuruan",
+    "example": "Over the next five years, the government plans to fund vocational training."
+  },
+  {
+    "id": "plus175",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support vocational training",
+    "level": "B2",
+    "meaning": "mendukung pelatihan kejuruan",
+    "example": "Over the next five years, the government plans to support vocational training."
+  },
+  {
+    "id": "plus176",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reveal regional disparities",
+    "level": "C1",
+    "meaning": "mengungkap kesenjangan antardaerah",
+    "example": "A wider survey could reveal regional disparities."
+  },
+  {
+    "id": "plus177",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "highlight regional disparities",
+    "level": "C1",
+    "meaning": "menyoroti kesenjangan antardaerah",
+    "example": "A wider survey could highlight regional disparities."
+  },
+  {
+    "id": "plus178",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "identify regional disparities",
+    "level": "C1",
+    "meaning": "mengidentifikasi kesenjangan antardaerah",
+    "example": "A wider survey could identify regional disparities."
+  },
+  {
+    "id": "plus179",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "uncover regional disparities",
+    "level": "C1",
+    "meaning": "menyingkap kesenjangan antardaerah",
+    "example": "A wider survey could uncover regional disparities."
+  },
+  {
+    "id": "plus180",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reveal underlying causes",
+    "level": "C1",
+    "meaning": "mengungkap penyebab mendasar",
+    "example": "A wider survey could reveal underlying causes."
+  },
+  {
+    "id": "plus181",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "highlight underlying causes",
+    "level": "C1",
+    "meaning": "menyoroti penyebab mendasar",
+    "example": "A wider survey could highlight underlying causes."
+  },
+  {
+    "id": "plus182",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "uncover underlying causes",
+    "level": "C1",
+    "meaning": "menyingkap penyebab mendasar",
+    "example": "A wider survey could uncover underlying causes."
+  },
+  {
+    "id": "plus183",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reveal emerging trends",
+    "level": "C1",
+    "meaning": "mengungkap tren baru",
+    "example": "A wider survey could reveal emerging trends."
+  },
+  {
+    "id": "plus184",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "highlight emerging trends",
+    "level": "C1",
+    "meaning": "menyoroti tren baru",
+    "example": "A wider survey could highlight emerging trends."
+  },
+  {
+    "id": "plus185",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "identify emerging trends",
+    "level": "C1",
+    "meaning": "mengidentifikasi tren baru",
+    "example": "A wider survey could identify emerging trends."
+  },
+  {
+    "id": "plus186",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "uncover emerging trends",
+    "level": "C1",
+    "meaning": "menyingkap tren baru",
+    "example": "A wider survey could uncover emerging trends."
+  },
+  {
+    "id": "plus187",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reveal potential risks",
+    "level": "C1",
+    "meaning": "mengungkap potensi risiko",
+    "example": "A wider survey could reveal potential risks."
+  },
+  {
+    "id": "plus188",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "highlight potential risks",
+    "level": "C1",
+    "meaning": "menyoroti potensi risiko",
+    "example": "A wider survey could highlight potential risks."
+  },
+  {
+    "id": "plus189",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "identify potential risks",
+    "level": "C1",
+    "meaning": "mengidentifikasi potensi risiko",
+    "example": "A wider survey could identify potential risks."
+  },
+  {
+    "id": "plus190",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "uncover potential risks",
+    "level": "C1",
+    "meaning": "menyingkap potensi risiko",
+    "example": "A wider survey could uncover potential risks."
+  },
+  {
+    "id": "plus191",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reveal key differences",
+    "level": "C1",
+    "meaning": "mengungkap perbedaan utama",
+    "example": "A wider survey could reveal key differences."
+  },
+  {
+    "id": "plus192",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "highlight key differences",
+    "level": "C1",
+    "meaning": "menyoroti perbedaan utama",
+    "example": "A wider survey could highlight key differences."
+  },
+  {
+    "id": "plus193",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "identify key differences",
+    "level": "C1",
+    "meaning": "mengidentifikasi perbedaan utama",
+    "example": "A wider survey could identify key differences."
+  },
+  {
+    "id": "plus194",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "uncover key differences",
+    "level": "C1",
+    "meaning": "menyingkap perbedaan utama",
+    "example": "A wider survey could uncover key differences."
+  },
+  {
+    "id": "plus195",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reveal hidden costs",
+    "level": "C1",
+    "meaning": "mengungkap biaya tersembunyi",
+    "example": "A wider survey could reveal hidden costs."
+  },
+  {
+    "id": "plus196",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "highlight hidden costs",
+    "level": "C1",
+    "meaning": "menyoroti biaya tersembunyi",
+    "example": "A wider survey could highlight hidden costs."
+  },
+  {
+    "id": "plus197",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "identify hidden costs",
+    "level": "C1",
+    "meaning": "mengidentifikasi biaya tersembunyi",
+    "example": "A wider survey could identify hidden costs."
+  },
+  {
+    "id": "plus198",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "uncover hidden costs",
+    "level": "C1",
+    "meaning": "menyingkap biaya tersembunyi",
+    "example": "A wider survey could uncover hidden costs."
+  },
+  {
+    "id": "plus199",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "reveal gaps in provision",
+    "level": "C1",
+    "meaning": "mengungkap kekurangan penyediaan layanan",
+    "example": "A wider survey could reveal gaps in provision."
+  },
+  {
+    "id": "plus200",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "highlight gaps in provision",
+    "level": "C1",
+    "meaning": "menyoroti kekurangan penyediaan layanan",
+    "example": "A wider survey could highlight gaps in provision."
+  },
+  {
+    "id": "plus201",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "identify gaps in provision",
+    "level": "C1",
+    "meaning": "mengidentifikasi kekurangan penyediaan layanan",
+    "example": "A wider survey could identify gaps in provision."
+  },
+  {
+    "id": "plus202",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "uncover gaps in provision",
+    "level": "C1",
+    "meaning": "menyingkap kekurangan penyediaan layanan",
+    "example": "A wider survey could uncover gaps in provision."
+  },
+  {
+    "id": "plus203",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "evaluate the feasibility of the project",
+    "level": "C1",
+    "meaning": "mengevaluasi kelayakan proyek",
+    "example": "A small pilot study could help the team evaluate the feasibility of the project."
+  },
+  {
+    "id": "plus204",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess the feasibility of the project",
+    "level": "C1",
+    "meaning": "menilai kelayakan proyek",
+    "example": "A small pilot study could help the team assess the feasibility of the project."
+  },
+  {
+    "id": "plus205",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "determine the feasibility of the project",
+    "level": "C1",
+    "meaning": "menentukan kelayakan proyek",
+    "example": "A small pilot study could help the team determine the feasibility of the project."
+  },
+  {
+    "id": "plus206",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate the feasibility of the project",
+    "level": "C1",
+    "meaning": "menyelidiki kelayakan proyek",
+    "example": "A small pilot study could help the team investigate the feasibility of the project."
+  },
+  {
+    "id": "plus207",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "evaluate the scale of the problem",
+    "level": "C1",
+    "meaning": "mengevaluasi skala masalah",
+    "example": "A small pilot study could help the team evaluate the scale of the problem."
+  },
+  {
+    "id": "plus208",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess the scale of the problem",
+    "level": "C1",
+    "meaning": "menilai skala masalah",
+    "example": "A small pilot study could help the team assess the scale of the problem."
+  },
+  {
+    "id": "plus209",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "determine the scale of the problem",
+    "level": "C1",
+    "meaning": "menentukan skala masalah",
+    "example": "A small pilot study could help the team determine the scale of the problem."
+  },
+  {
+    "id": "plus210",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate the scale of the problem",
+    "level": "C1",
+    "meaning": "menyelidiki skala masalah",
+    "example": "A small pilot study could help the team investigate the scale of the problem."
+  },
+  {
+    "id": "plus211",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "evaluate the extent of the damage",
+    "level": "C1",
+    "meaning": "mengevaluasi tingkat kerusakan",
+    "example": "A small pilot study could help the team evaluate the extent of the damage."
+  },
+  {
+    "id": "plus212",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess the extent of the damage",
+    "level": "C1",
+    "meaning": "menilai tingkat kerusakan",
+    "example": "A small pilot study could help the team assess the extent of the damage."
+  },
+  {
+    "id": "plus213",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "determine the extent of the damage",
+    "level": "C1",
+    "meaning": "menentukan tingkat kerusakan",
+    "example": "A small pilot study could help the team determine the extent of the damage."
+  },
+  {
+    "id": "plus214",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate the extent of the damage",
+    "level": "C1",
+    "meaning": "menyelidiki tingkat kerusakan",
+    "example": "A small pilot study could help the team investigate the extent of the damage."
+  },
+  {
+    "id": "plus215",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "evaluate the effectiveness of the policy",
+    "level": "C1",
+    "meaning": "mengevaluasi efektivitas kebijakan",
+    "example": "A small pilot study could help the team evaluate the effectiveness of the policy."
+  },
+  {
+    "id": "plus216",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess the effectiveness of the policy",
+    "level": "C1",
+    "meaning": "menilai efektivitas kebijakan",
+    "example": "A small pilot study could help the team assess the effectiveness of the policy."
+  },
+  {
+    "id": "plus217",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "determine the effectiveness of the policy",
+    "level": "C1",
+    "meaning": "menentukan efektivitas kebijakan",
+    "example": "A small pilot study could help the team determine the effectiveness of the policy."
+  },
+  {
+    "id": "plus218",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate the effectiveness of the policy",
+    "level": "C1",
+    "meaning": "menyelidiki efektivitas kebijakan",
+    "example": "A small pilot study could help the team investigate the effectiveness of the policy."
+  },
+  {
+    "id": "plus219",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "evaluate the long-term impact",
+    "level": "C1",
+    "meaning": "mengevaluasi dampak jangka panjang",
+    "example": "A small pilot study could help the team evaluate the long-term impact."
+  },
+  {
+    "id": "plus220",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess the long-term impact",
+    "level": "C1",
+    "meaning": "menilai dampak jangka panjang",
+    "example": "A small pilot study could help the team assess the long-term impact."
+  },
+  {
+    "id": "plus221",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "determine the long-term impact",
+    "level": "C1",
+    "meaning": "menentukan dampak jangka panjang",
+    "example": "A small pilot study could help the team determine the long-term impact."
+  },
+  {
+    "id": "plus222",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate the long-term impact",
+    "level": "C1",
+    "meaning": "menyelidiki dampak jangka panjang",
+    "example": "A small pilot study could help the team investigate the long-term impact."
+  },
+  {
+    "id": "plus223",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "evaluate the reliability of the data",
+    "level": "C1",
+    "meaning": "mengevaluasi keandalan data",
+    "example": "A small pilot study could help the team evaluate the reliability of the data."
+  },
+  {
+    "id": "plus224",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess the reliability of the data",
+    "level": "C1",
+    "meaning": "menilai keandalan data",
+    "example": "A small pilot study could help the team assess the reliability of the data."
+  },
+  {
+    "id": "plus225",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "determine the reliability of the data",
+    "level": "C1",
+    "meaning": "menentukan keandalan data",
+    "example": "A small pilot study could help the team determine the reliability of the data."
+  },
+  {
+    "id": "plus226",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate the reliability of the data",
+    "level": "C1",
+    "meaning": "menyelidiki keandalan data",
+    "example": "A small pilot study could help the team investigate the reliability of the data."
+  },
+  {
+    "id": "plus227",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "evaluate the accuracy of the model",
+    "level": "C1",
+    "meaning": "mengevaluasi akurasi model",
+    "example": "A small pilot study could help the team evaluate the accuracy of the model."
+  },
+  {
+    "id": "plus228",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "assess the accuracy of the model",
+    "level": "C1",
+    "meaning": "menilai akurasi model",
+    "example": "A small pilot study could help the team assess the accuracy of the model."
+  },
+  {
+    "id": "plus229",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "determine the accuracy of the model",
+    "level": "C1",
+    "meaning": "menentukan akurasi model",
+    "example": "A small pilot study could help the team determine the accuracy of the model."
+  },
+  {
+    "id": "plus230",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "investigate the accuracy of the model",
+    "level": "C1",
+    "meaning": "menyelidiki akurasi model",
+    "example": "A small pilot study could help the team investigate the accuracy of the model."
+  },
+  {
+    "id": "plus231",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a gradual rise in household income",
+    "level": "B2",
+    "meaning": "kenaikan bertahap pada pendapatan rumah tangga",
+    "example": "The chart shows a gradual rise in household income between 2015 and 2020."
+  },
+  {
+    "id": "plus232",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a sharp fall in household income",
+    "level": "B2",
+    "meaning": "penurunan tajam pada pendapatan rumah tangga",
+    "example": "The chart shows a sharp fall in household income between 2015 and 2020."
+  },
+  {
+    "id": "plus233",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a modest increase in household income",
+    "level": "B2",
+    "meaning": "kenaikan kecil pada pendapatan rumah tangga",
+    "example": "The chart shows a modest increase in household income between 2015 and 2020."
+  },
+  {
+    "id": "plus234",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a steady decline in household income",
+    "level": "B2",
+    "meaning": "penurunan stabil pada pendapatan rumah tangga",
+    "example": "The chart shows a steady decline in household income between 2015 and 2020."
+  },
+  {
+    "id": "plus235",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a gradual rise in electricity consumption",
+    "level": "B2",
+    "meaning": "kenaikan bertahap pada konsumsi listrik",
+    "example": "The chart shows a gradual rise in electricity consumption between 2015 and 2020."
+  },
+  {
+    "id": "plus236",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a sharp fall in electricity consumption",
+    "level": "B2",
+    "meaning": "penurunan tajam pada konsumsi listrik",
+    "example": "The chart shows a sharp fall in electricity consumption between 2015 and 2020."
+  },
+  {
+    "id": "plus237",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a modest increase in electricity consumption",
+    "level": "B2",
+    "meaning": "kenaikan kecil pada konsumsi listrik",
+    "example": "The chart shows a modest increase in electricity consumption between 2015 and 2020."
+  },
+  {
+    "id": "plus238",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a steady decline in electricity consumption",
+    "level": "B2",
+    "meaning": "penurunan stabil pada konsumsi listrik",
+    "example": "The chart shows a steady decline in electricity consumption between 2015 and 2020."
+  },
+  {
+    "id": "plus239",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a gradual rise in university enrolment",
+    "level": "B2",
+    "meaning": "kenaikan bertahap pada pendaftaran universitas",
+    "example": "The chart shows a gradual rise in university enrolment between 2015 and 2020."
+  },
+  {
+    "id": "plus240",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a sharp fall in university enrolment",
+    "level": "B2",
+    "meaning": "penurunan tajam pada pendaftaran universitas",
+    "example": "The chart shows a sharp fall in university enrolment between 2015 and 2020."
+  },
+  {
+    "id": "plus241",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a modest increase in university enrolment",
+    "level": "B2",
+    "meaning": "kenaikan kecil pada pendaftaran universitas",
+    "example": "The chart shows a modest increase in university enrolment between 2015 and 2020."
+  },
+  {
+    "id": "plus242",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a steady decline in university enrolment",
+    "level": "B2",
+    "meaning": "penurunan stabil pada pendaftaran universitas",
+    "example": "The chart shows a steady decline in university enrolment between 2015 and 2020."
+  },
+  {
+    "id": "plus243",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a gradual rise in car ownership",
+    "level": "B2",
+    "meaning": "kenaikan bertahap pada kepemilikan mobil",
+    "example": "The chart shows a gradual rise in car ownership between 2015 and 2020."
+  },
+  {
+    "id": "plus244",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a sharp fall in car ownership",
+    "level": "B2",
+    "meaning": "penurunan tajam pada kepemilikan mobil",
+    "example": "The chart shows a sharp fall in car ownership between 2015 and 2020."
+  },
+  {
+    "id": "plus245",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a modest increase in car ownership",
+    "level": "B2",
+    "meaning": "kenaikan kecil pada kepemilikan mobil",
+    "example": "The chart shows a modest increase in car ownership between 2015 and 2020."
+  },
+  {
+    "id": "plus246",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a steady decline in car ownership",
+    "level": "B2",
+    "meaning": "penurunan stabil pada kepemilikan mobil",
+    "example": "The chart shows a steady decline in car ownership between 2015 and 2020."
+  },
+  {
+    "id": "plus247",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a gradual rise in visitor numbers",
+    "level": "B2",
+    "meaning": "kenaikan bertahap pada jumlah pengunjung",
+    "example": "The chart shows a gradual rise in visitor numbers between 2015 and 2020."
+  },
+  {
+    "id": "plus248",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a sharp fall in visitor numbers",
+    "level": "B2",
+    "meaning": "penurunan tajam pada jumlah pengunjung",
+    "example": "The chart shows a sharp fall in visitor numbers between 2015 and 2020."
+  },
+  {
+    "id": "plus249",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a modest increase in visitor numbers",
+    "level": "B2",
+    "meaning": "kenaikan kecil pada jumlah pengunjung",
+    "example": "The chart shows a modest increase in visitor numbers between 2015 and 2020."
+  },
+  {
+    "id": "plus250",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a steady decline in visitor numbers",
+    "level": "B2",
+    "meaning": "penurunan stabil pada jumlah pengunjung",
+    "example": "The chart shows a steady decline in visitor numbers between 2015 and 2020."
+  },
+  {
+    "id": "plus251",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a gradual rise in export revenue",
+    "level": "B2",
+    "meaning": "kenaikan bertahap pada pendapatan ekspor",
+    "example": "The chart shows a gradual rise in export revenue between 2015 and 2020."
+  },
+  {
+    "id": "plus252",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a sharp fall in export revenue",
+    "level": "B2",
+    "meaning": "penurunan tajam pada pendapatan ekspor",
+    "example": "The chart shows a sharp fall in export revenue between 2015 and 2020."
+  },
+  {
+    "id": "plus253",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a modest increase in export revenue",
+    "level": "B2",
+    "meaning": "kenaikan kecil pada pendapatan ekspor",
+    "example": "The chart shows a modest increase in export revenue between 2015 and 2020."
+  },
+  {
+    "id": "plus254",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a steady decline in export revenue",
+    "level": "B2",
+    "meaning": "penurunan stabil pada pendapatan ekspor",
+    "example": "The chart shows a steady decline in export revenue between 2015 and 2020."
+  },
+  {
+    "id": "plus255",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a gradual rise in the birth rate",
+    "level": "B2",
+    "meaning": "kenaikan bertahap pada angka kelahiran",
+    "example": "The chart shows a gradual rise in the birth rate between 2015 and 2020."
+  },
+  {
+    "id": "plus256",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a sharp fall in the birth rate",
+    "level": "B2",
+    "meaning": "penurunan tajam pada angka kelahiran",
+    "example": "The chart shows a sharp fall in the birth rate between 2015 and 2020."
+  },
+  {
+    "id": "plus257",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a modest increase in the birth rate",
+    "level": "B2",
+    "meaning": "kenaikan kecil pada angka kelahiran",
+    "example": "The chart shows a modest increase in the birth rate between 2015 and 2020."
+  },
+  {
+    "id": "plus258",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "a steady decline in the birth rate",
+    "level": "B2",
+    "meaning": "penurunan stabil pada angka kelahiran",
+    "example": "The chart shows a steady decline in the birth rate between 2015 and 2020."
+  },
+  {
+    "id": "plus259",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "consider the available evidence",
+    "level": "C1",
+    "meaning": "mempertimbangkan bukti yang tersedia",
+    "example": "The committee agreed to consider the available evidence before making a decision."
+  },
+  {
+    "id": "plus260",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "review the available evidence",
+    "level": "C1",
+    "meaning": "meninjau bukti yang tersedia",
+    "example": "The committee agreed to review the available evidence before making a decision."
+  },
+  {
+    "id": "plus261",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "weigh the available evidence",
+    "level": "C1",
+    "meaning": "menimbang bukti yang tersedia",
+    "example": "The committee agreed to weigh the available evidence before making a decision."
+  },
+  {
+    "id": "plus262",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "discuss the available evidence",
+    "level": "C1",
+    "meaning": "membahas bukti yang tersedia",
+    "example": "The committee agreed to discuss the available evidence before making a decision."
+  },
+  {
+    "id": "plus263",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "consider the economic implications",
+    "level": "C1",
+    "meaning": "mempertimbangkan implikasi ekonomi",
+    "example": "The committee agreed to consider the economic implications before making a decision."
+  },
+  {
+    "id": "plus264",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "review the economic implications",
+    "level": "C1",
+    "meaning": "meninjau implikasi ekonomi",
+    "example": "The committee agreed to review the economic implications before making a decision."
+  },
+  {
+    "id": "plus265",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "weigh the economic implications",
+    "level": "C1",
+    "meaning": "menimbang implikasi ekonomi",
+    "example": "The committee agreed to weigh the economic implications before making a decision."
+  },
+  {
+    "id": "plus266",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "discuss the economic implications",
+    "level": "C1",
+    "meaning": "membahas implikasi ekonomi",
+    "example": "The committee agreed to discuss the economic implications before making a decision."
+  },
+  {
+    "id": "plus267",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "consider the potential benefits",
+    "level": "C1",
+    "meaning": "mempertimbangkan potensi manfaat",
+    "example": "The committee agreed to consider the potential benefits before making a decision."
+  },
+  {
+    "id": "plus268",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "review the potential benefits",
+    "level": "C1",
+    "meaning": "meninjau potensi manfaat",
+    "example": "The committee agreed to review the potential benefits before making a decision."
+  },
+  {
+    "id": "plus269",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "weigh the potential benefits",
+    "level": "C1",
+    "meaning": "menimbang potensi manfaat",
+    "example": "The committee agreed to weigh the potential benefits before making a decision."
+  },
+  {
+    "id": "plus270",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "discuss the potential benefits",
+    "level": "C1",
+    "meaning": "membahas potensi manfaat",
+    "example": "The committee agreed to discuss the potential benefits before making a decision."
+  },
+  {
+    "id": "plus271",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "consider the financial risks",
+    "level": "C1",
+    "meaning": "mempertimbangkan risiko finansial",
+    "example": "The committee agreed to consider the financial risks before making a decision."
+  },
+  {
+    "id": "plus272",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "review the financial risks",
+    "level": "C1",
+    "meaning": "meninjau risiko finansial",
+    "example": "The committee agreed to review the financial risks before making a decision."
+  },
+  {
+    "id": "plus273",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "weigh the financial risks",
+    "level": "C1",
+    "meaning": "menimbang risiko finansial",
+    "example": "The committee agreed to weigh the financial risks before making a decision."
+  },
+  {
+    "id": "plus274",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "discuss the financial risks",
+    "level": "C1",
+    "meaning": "membahas risiko finansial",
+    "example": "The committee agreed to discuss the financial risks before making a decision."
+  },
+  {
+    "id": "plus275",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "consider the policy options",
+    "level": "C1",
+    "meaning": "mempertimbangkan pilihan kebijakan",
+    "example": "The committee agreed to consider the policy options before making a decision."
+  },
+  {
+    "id": "plus276",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "review the policy options",
+    "level": "C1",
+    "meaning": "meninjau pilihan kebijakan",
+    "example": "The committee agreed to review the policy options before making a decision."
+  },
+  {
+    "id": "plus277",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "weigh the policy options",
+    "level": "C1",
+    "meaning": "menimbang pilihan kebijakan",
+    "example": "The committee agreed to weigh the policy options before making a decision."
+  },
+  {
+    "id": "plus278",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "discuss the policy options",
+    "level": "C1",
+    "meaning": "membahas pilihan kebijakan",
+    "example": "The committee agreed to discuss the policy options before making a decision."
+  },
+  {
+    "id": "plus279",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "consider the wider consequences",
+    "level": "C1",
+    "meaning": "mempertimbangkan konsekuensi yang lebih luas",
+    "example": "The committee agreed to consider the wider consequences before making a decision."
+  },
+  {
+    "id": "plus280",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "review the wider consequences",
+    "level": "C1",
+    "meaning": "meninjau konsekuensi yang lebih luas",
+    "example": "The committee agreed to review the wider consequences before making a decision."
+  },
+  {
+    "id": "plus281",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "weigh the wider consequences",
+    "level": "C1",
+    "meaning": "menimbang konsekuensi yang lebih luas",
+    "example": "The committee agreed to weigh the wider consequences before making a decision."
+  },
+  {
+    "id": "plus282",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "discuss the wider consequences",
+    "level": "C1",
+    "meaning": "membahas konsekuensi yang lebih luas",
+    "example": "The committee agreed to discuss the wider consequences before making a decision."
+  },
+  {
+    "id": "plus283",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "consider the ethical implications",
+    "level": "C1",
+    "meaning": "mempertimbangkan implikasi etis",
+    "example": "The committee agreed to consider the ethical implications before making a decision."
+  },
+  {
+    "id": "plus284",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "review the ethical implications",
+    "level": "C1",
+    "meaning": "meninjau implikasi etis",
+    "example": "The committee agreed to review the ethical implications before making a decision."
+  },
+  {
+    "id": "plus285",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "weigh the ethical implications",
+    "level": "C1",
+    "meaning": "menimbang implikasi etis",
+    "example": "The committee agreed to weigh the ethical implications before making a decision."
+  },
+  {
+    "id": "plus286",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "discuss the ethical implications",
+    "level": "C1",
+    "meaning": "membahas implikasi etis",
+    "example": "The committee agreed to discuss the ethical implications before making a decision."
+  },
+  {
+    "id": "plus287",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "encourage sustainable tourism",
+    "level": "B2",
+    "meaning": "mendorong pariwisata berkelanjutan",
+    "example": "The new policy could encourage sustainable tourism in rural communities."
+  },
+  {
+    "id": "plus288",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "promote sustainable tourism",
+    "level": "B2",
+    "meaning": "menggalakkan pariwisata berkelanjutan",
+    "example": "The new policy could promote sustainable tourism in rural communities."
+  },
+  {
+    "id": "plus289",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "facilitate sustainable tourism",
+    "level": "B2",
+    "meaning": "memfasilitasi pariwisata berkelanjutan",
+    "example": "The new policy could facilitate sustainable tourism in rural communities."
+  },
+  {
+    "id": "plus290",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support sustainable tourism",
+    "level": "B2",
+    "meaning": "mendukung pariwisata berkelanjutan",
+    "example": "The new policy could support sustainable tourism in rural communities."
+  },
+  {
+    "id": "plus291",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "encourage lifelong learning",
+    "level": "B2",
+    "meaning": "mendorong pembelajaran sepanjang hayat",
+    "example": "The new policy could encourage lifelong learning in rural communities."
+  },
+  {
+    "id": "plus292",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "promote lifelong learning",
+    "level": "B2",
+    "meaning": "menggalakkan pembelajaran sepanjang hayat",
+    "example": "The new policy could promote lifelong learning in rural communities."
+  },
+  {
+    "id": "plus293",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "facilitate lifelong learning",
+    "level": "B2",
+    "meaning": "memfasilitasi pembelajaran sepanjang hayat",
+    "example": "The new policy could facilitate lifelong learning in rural communities."
+  },
+  {
+    "id": "plus294",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "encourage economic growth",
+    "level": "B2",
+    "meaning": "mendorong pertumbuhan ekonomi",
+    "example": "The new policy could encourage economic growth in rural communities."
+  },
+  {
+    "id": "plus295",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "promote economic growth",
+    "level": "B2",
+    "meaning": "menggalakkan pertumbuhan ekonomi",
+    "example": "The new policy could promote economic growth in rural communities."
+  },
+  {
+    "id": "plus296",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "facilitate economic growth",
+    "level": "B2",
+    "meaning": "memfasilitasi pertumbuhan ekonomi",
+    "example": "The new policy could facilitate economic growth in rural communities."
+  },
+  {
+    "id": "plus297",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support economic growth",
+    "level": "B2",
+    "meaning": "mendukung pertumbuhan ekonomi",
+    "example": "The new policy could support economic growth in rural communities."
+  },
+  {
+    "id": "plus298",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "encourage local entrepreneurship",
+    "level": "B2",
+    "meaning": "mendorong kewirausahaan lokal",
+    "example": "The new policy could encourage local entrepreneurship in rural communities."
+  },
+  {
+    "id": "plus299",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "promote local entrepreneurship",
+    "level": "B2",
+    "meaning": "menggalakkan kewirausahaan lokal",
+    "example": "The new policy could promote local entrepreneurship in rural communities."
+  },
+  {
+    "id": "plus300",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "facilitate local entrepreneurship",
+    "level": "B2",
+    "meaning": "memfasilitasi kewirausahaan lokal",
+    "example": "The new policy could facilitate local entrepreneurship in rural communities."
+  },
+  {
+    "id": "plus301",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support local entrepreneurship",
+    "level": "B2",
+    "meaning": "mendukung kewirausahaan lokal",
+    "example": "The new policy could support local entrepreneurship in rural communities."
+  },
+  {
+    "id": "plus302",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "encourage community participation",
+    "level": "B2",
+    "meaning": "mendorong partisipasi masyarakat",
+    "example": "The new policy could encourage community participation in rural communities."
+  },
+  {
+    "id": "plus303",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "promote community participation",
+    "level": "B2",
+    "meaning": "menggalakkan partisipasi masyarakat",
+    "example": "The new policy could promote community participation in rural communities."
+  },
+  {
+    "id": "plus304",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "facilitate community participation",
+    "level": "B2",
+    "meaning": "memfasilitasi partisipasi masyarakat",
+    "example": "The new policy could facilitate community participation in rural communities."
+  },
+  {
+    "id": "plus305",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support community participation",
+    "level": "B2",
+    "meaning": "mendukung partisipasi masyarakat",
+    "example": "The new policy could support community participation in rural communities."
+  },
+  {
+    "id": "plus306",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "encourage cultural exchange",
+    "level": "B2",
+    "meaning": "mendorong pertukaran budaya",
+    "example": "The new policy could encourage cultural exchange in rural communities."
+  },
+  {
+    "id": "plus307",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "promote cultural exchange",
+    "level": "B2",
+    "meaning": "menggalakkan pertukaran budaya",
+    "example": "The new policy could promote cultural exchange in rural communities."
+  },
+  {
+    "id": "plus308",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "facilitate cultural exchange",
+    "level": "B2",
+    "meaning": "memfasilitasi pertukaran budaya",
+    "example": "The new policy could facilitate cultural exchange in rural communities."
+  },
+  {
+    "id": "plus309",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support cultural exchange",
+    "level": "B2",
+    "meaning": "mendukung pertukaran budaya",
+    "example": "The new policy could support cultural exchange in rural communities."
+  },
+  {
+    "id": "plus310",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "encourage social inclusion",
+    "level": "B2",
+    "meaning": "mendorong inklusi sosial",
+    "example": "The new policy could encourage social inclusion in rural communities."
+  },
+  {
+    "id": "plus311",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "promote social inclusion",
+    "level": "B2",
+    "meaning": "menggalakkan inklusi sosial",
+    "example": "The new policy could promote social inclusion in rural communities."
+  },
+  {
+    "id": "plus312",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "facilitate social inclusion",
+    "level": "B2",
+    "meaning": "memfasilitasi inklusi sosial",
+    "example": "The new policy could facilitate social inclusion in rural communities."
+  },
+  {
+    "id": "plus313",
+    "category": "IELTS",
+    "kind": "Kolokasi",
+    "term": "support social inclusion",
+    "level": "B2",
+    "meaning": "mendukung inklusi sosial",
+    "example": "The new policy could support social inclusion in rural communities."
+  }
+]

@@ -8,7 +8,20 @@ function studyContext() {
         id: stopwatch.session.meta.id + '-lab9-' + studyUI.activePane,
         source: 'stopwatch',
         category: 'IELTS',
-        skill: ['Vocabulary', 'Review', 'Review', 'Listening', 'Writing'][studyUI.activePane],
+        skill: [
+          'Vocabulary',
+          'Review',
+          'Review',
+          'Listening',
+          'Writing',
+          'Review',
+          'Reading',
+          'Listening',
+          'Speaking',
+          'Writing',
+          'Grammar',
+          'Review',
+        ][studyUI.activePane],
         title: sectionNames[studyUI.activePane],
       }
     : scholarshipContext();

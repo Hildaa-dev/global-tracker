@@ -18,7 +18,7 @@ const player = { audio: null };
 const workspace = { state: null, week: monday(), tab: 'home' };
 
 const studyUI = {
-  activePane: 0,
+  activePane: 5,
   collectionFilter: '',
   skillFilter: '',
   recordingId: '',

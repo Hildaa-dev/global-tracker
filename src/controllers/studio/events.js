@@ -1,0 +1,143 @@
+import { choosePage, screen } from '../../models/studio/state.js';
+import { conversation, draft, media } from '../../models/studio/media.js';
+import { writing } from '../../models/studio/writing.js';
+import { progress, activeLesson } from '../../models/studio/grammar.js';
+import { workspace, studyUI } from '../../models/core/runtime.js';
+import { quota } from '../../models/studio/quota.js';
+import { toast } from '../../views/shared/ui.js';
+import { $ } from '../../views/shared/dom.js';
+import { render, practiceAction } from '../core/controller.js';
+import { go } from '../core/router.js';
+import { save } from '../core/store.js';
+import { switchAI, refresh, watchUsage } from './quota.js';
+import { mediaAction, clearMedia } from './media.js';
+import { batchAction, readAction, grammarAction, writeAction, step } from './study.js';
+const groups = [
+  ['step topic stage line revision askW hint example rewrite essay', writeAction],
+  ['lesson level restart answerG own askG', grammarAction],
+  ['question read timed readAgain highlight capture undo', readAction],
+  ['batch wordNext skip guess askV', batchAction],
+];
+async function dispatch(action, key) {
+  if (quota.busy && !['stopRecord', 'pause'].includes(action)) {
+    toast('Tunggu sebentar, AI sedang memproses jawaban.');
+    return;
+  }
+  if (action === 'switch') return switchAI(key === '1');
+  if (action === 'refresh') return refresh();
+  if (action === 'pane') {
+    if (+key === 11 || +key === 5) refresh();
+    choosePage(+key);
+    go('lab9');
+    return;
+  }
+  if (action === 'task') {
+    practiceAction('pstart', $('#sTask').value);
+    return;
+  }
+  const active = studyUI.activePane;
+  const handler = groups.find(([list]) => list.split(' ').includes(action))?.[1] || mediaAction;
+  const result = await handler(action, key);
+  if (!result) return;
+  save(false);
+  if (
+    action === 'play' ||
+    workspace.tab !== 'lab9' ||
+    (active !== studyUI.activePane && action !== 'lesson')
+  )
+    return;
+  render();
+  if (action === 'lesson' || action === 'topic') window.scrollTo(0, 0);
+  if (action === 'essay') $('#sEssay').closest('details').open = true;
+}
+function onInput({ target: { id, value } }) {
+  switch (id) {
+    case 'sLine':
+      writing().lines[screen.step] = value;
+      delete writing().checked[screen.step];
+      break;
+    case 'sParagraph':
+      writing().paragraph = value;
+      writing().ai = '';
+      break;
+    case 'sEssay':
+      writing().essay = value;
+      writing().essayAI = '';
+      break;
+    case 'sOwn':
+      Object.assign(progress(activeLesson().id), { own: value, checked: false });
+      break;
+    case 'sDict':
+      Object.assign(draft(), { text: value, result: null });
+      break;
+    case 'sVoice':
+      Object.assign(conversation(), { draft: value, ai: '', follow: '' });
+      break;
+    default:
+      return;
+  }
+  save(false);
+}
+function onChange({ target: { id, value } }) {
+  switch (id) {
+    case 'sTopic':
+      screen.write = +value;
+      step(0);
+      break;
+    case 'sTask':
+      screen.task = value;
+      return;
+    case 'sFilter':
+      screen.filter = value;
+      break;
+    case 'sLevel':
+      screen.level = value;
+      break;
+    case 'sGroup':
+      screen.group = value;
+      screen.batch = null;
+      break;
+    case 'sReading':
+      screen.reading = +value;
+      screen.quote = '';
+      break;
+    case 'sMode':
+      screen.mode = value;
+      media.loop = false;
+      break;
+    case 'sSpeed':
+      screen.speed = +value;
+      $('#sVideo').playbackRate = +value;
+      return;
+    case 'sInterview':
+      screen.conversation = +value;
+      screen.help = 0;
+      break;
+    default:
+      return;
+  }
+  render();
+}
+export function initStudio() {
+  watchUsage();
+  document.addEventListener('click', (event) => {
+    const b = event.target.closest('[data-studio]');
+    if (!b) return;
+    dispatch(b.dataset.studio, b.dataset.val).catch((err) => {
+      console.error(err);
+      toast('Aksi belum berhasil. Coba lagi.');
+    });
+  });
+  document.addEventListener('input', onInput);
+  document.addEventListener('change', onChange);
+  document.addEventListener('selectionchange', () => {
+    const selection = window.getSelection();
+    if (
+      selection?.toString().trim() &&
+      $('#sPassage')?.contains(selection.anchorNode) &&
+      $('#sPassage').contains(selection.focusNode)
+    )
+      screen.quote = selection.toString().trim().slice(0, 400);
+  });
+  window.addEventListener('pagehide', clearMedia);
+}

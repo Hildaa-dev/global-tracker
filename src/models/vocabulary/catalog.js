@@ -1,3 +1,4 @@
+import phrases from '../../data/studio/phrases.json' with { type: 'json' };
 import entries from '../../data/vocabulary.json' with { type: 'json' };
 import { studyUI } from '../core/runtime.js';
 import { learningState, savedWords } from '../learning/store.js';
@@ -57,7 +58,7 @@ const normalizeTerm = (x) => x.trim().toLowerCase().replace(/\s+/g, ' ');
 
 let sessionRef = null;
 
-const library = entries.map(({ level: lv, category: cat, ...card }) => ({
+const library = [...entries, ...phrases].map(({ level: lv, category: cat, ...card }) => ({
   ...card,
   lv,
   cat,
