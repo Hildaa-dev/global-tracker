@@ -1,0 +1,1554 @@
+[
+  {
+    "id": "s-medium",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking mock · Learning and work",
+    "minutes": 13,
+    "description": "Three parts; speak aloud or record locally, then paste a transcript or notes.",
+    "parts": [
+      [
+        "Part 1 · 4–5 minutes",
+        "What do you do for work or study? What skill would you like to learn? Do you prefer learning independently or with others? How often do you use English outside work?"
+      ],
+      [
+        "Part 2 · 1 minute preparation + 1–2 minutes speaking",
+        "Describe a time when you learned a difficult skill. Say what the skill was, why you learned it, how you practised it, and explain how you felt when you made progress."
+      ],
+      [
+        "Part 3 · 4–5 minutes",
+        "Why do adults sometimes find it difficult to learn new skills? What role should employers play in training? How might technology change what people need to learn?"
+      ]
+    ],
+    "checklist": [
+      "I spoke aloud and extended answers with reasons or examples.",
+      "I used past and present tenses appropriately.",
+      "I avoided over-repeating words and memorised answers.",
+      "I listened back to a recording to check pauses, clarity and pronunciation."
+    ]
+  },
+  {
+    "id": "s-hard",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking mock · Technology and society",
+    "minutes": 14,
+    "description": "Abstract questions and evaluation in Part 3.",
+    "parts": [
+      [
+        "Part 1 · 4–5 minutes",
+        "How often do you use technology to organise your day? Do you enjoy trying new apps? When do you prefer to communicate in person? Why?"
+      ],
+      [
+        "Part 2 · 1 minute preparation + 1–2 minutes speaking",
+        "Describe a technological change that has influenced your community or workplace. Say what changed, who was affected, how people responded, and explain whether the change was beneficial."
+      ],
+      [
+        "Part 3 · 4–5 minutes",
+        "Should access to digital services be considered a basic public need? What might be lost when human services become automated? How can governments balance innovation and privacy? Do the benefits of digital technology reach all groups equally?"
+      ]
+    ],
+    "checklist": [
+      "I explained abstract ideas and considered counterarguments.",
+      "I used varied vocabulary appropriate to the topic.",
+      "I maintained coherent speech under follow-up questions.",
+      "I reviewed intelligibility and pronunciation from my own recording."
+    ]
+  },
+  {
+    "id": "s-community",
+    "level": "Medium",
+    "skill": "Speaking",
+    "title": "Speaking · Community",
+    "minutes": 14,
+    "description": "Original three-part speaking mock",
+    "parts": [
+      [
+        "Part 1 · 4–5 minutes",
+        "Where did you grow up? What do you like about your neighbourhood? Do you use public facilities?"
+      ],
+      [
+        "Part 2 · 1 minute preparation + 1–2 minutes speaking",
+        "Describe a useful place in your community. Say where it is, what people do there, how you found out about it, and explain why it is useful."
+      ],
+      [
+        "Part 3 · 4–5 minutes",
+        "How can public places improve communities? Should all facilities be free? How can local governments respond to changing needs?"
+      ]
+    ],
+    "checklist": [
+      "I recorded a complete response.",
+      "I extended answers with reasons and examples.",
+      "I checked repeated grammar errors.",
+      "I reviewed pronunciation and hesitation."
+    ],
+    "review": "Record Part 2; transcribe 3 sentences with grammar errors; repeat the answer with corrections."
+  },
+  {
+    "id": "s-career",
+    "level": "Hard",
+    "skill": "Speaking",
+    "title": "Speaking · Career changes",
+    "minutes": 14,
+    "description": "Original three-part speaking mock",
+    "parts": [
+      [
+        "Part 1 · 4–5 minutes",
+        "What do you enjoy about your work? Have your professional interests changed?"
+      ],
+      [
+        "Part 2 · 1 minute preparation + 1–2 minutes speaking",
+        "Describe a professional decision you made. Say what the decision was, what options you considered, what influenced you, and explain its consequences."
+      ],
+      [
+        "Part 3 · 4–5 minutes",
+        "Why do people change careers? Should education prepare people for one occupation or several? How might automation influence career choices?"
+      ]
+    ],
+    "checklist": [
+      "I recorded a complete response.",
+      "I extended answers with reasons and examples.",
+      "I checked repeated grammar errors.",
+      "I reviewed pronunciation and hesitation."
+    ],
+    "review": "Record Part 2; transcribe 3 sentences with grammar errors; repeat the answer with corrections."
+  },
+  {
+    "id": "s-environment",
+    "level": "Hard",
+    "skill": "Speaking",
+    "title": "Speaking · Sustainable living",
+    "minutes": 14,
+    "description": "Original three-part speaking mock",
+    "parts": [
+      [
+        "Part 1 · 4–5 minutes",
+        "Do you travel by public transport? What environmental habits do you have?"
+      ],
+      [
+        "Part 2 · 1 minute preparation + 1–2 minutes speaking",
+        "Describe a change that improved your local environment. Say what changed, who was involved, and explain the impact."
+      ],
+      [
+        "Part 3 · 4–5 minutes",
+        "How should governments balance economic growth and environmental protection? What responsibilities do businesses have? Why might individuals resist changes?"
+      ]
+    ],
+    "checklist": [
+      "I recorded a complete response.",
+      "I extended answers with reasons and examples.",
+      "I checked repeated grammar errors.",
+      "I reviewed pronunciation and hesitation."
+    ],
+    "review": "Record Part 2; transcribe 3 sentences with grammar errors; repeat the answer with corrections."
+  },
+  {
+    "id": "s-learning",
+    "level": "Medium",
+    "skill": "Speaking",
+    "title": "Speaking · Education",
+    "minutes": 14,
+    "description": "Original three-part speaking mock",
+    "parts": [
+      [
+        "Part 1 · 4–5 minutes",
+        "Do you like studying alone? What subject interests you? How do you practise English?"
+      ],
+      [
+        "Part 2 · 1 minute preparation + 1–2 minutes speaking",
+        "Describe a teacher who influenced you. Say what they taught, what they did differently, and explain why they influenced you."
+      ],
+      [
+        "Part 3 · 4–5 minutes",
+        "What makes a teacher effective? Can technology replace some teaching? Should students be assessed in different ways?"
+      ]
+    ],
+    "checklist": [
+      "I recorded a complete response.",
+      "I extended answers with reasons and examples.",
+      "I checked repeated grammar errors.",
+      "I reviewed pronunciation and hesitation."
+    ],
+    "review": "Record Part 2; transcribe 3 sentences with grammar errors; repeat the answer with corrections."
+  },
+  {
+    "id": "v2-s-daily",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Daily routines and learning",
+    "minutes": 14,
+    "description": "IELTS Speaking · tiga bagian original",
+    "parts": [
+      ["Part 1", "What do you do in the morning? Do you prefer studying alone?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a skill you learned recently. Say what it was, how you learned it, why you learned it and how you felt."
+      ],
+      ["Part 3", "Why do adults learn new skills? Is it easier to learn now than in the past?"]
+    ],
+    "checklist": [
+      "Answer in connected ideas",
+      "Develop Part 2 with detail",
+      "Explain and justify opinions in Part 3",
+      "Listen for pauses and grammar errors",
+      "Review pronunciation from recording"
+    ],
+    "review": "Rekam suara; cek fluency, grammar, vocabulary, pronunciation dengan rubrik resmi."
+  },
+  {
+    "id": "v2-s-place",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Places and community",
+    "minutes": 14,
+    "description": "IELTS Speaking · tiga bagian original",
+    "parts": [
+      ["Part 1", "Where do you live? What places do you enjoy visiting?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a place where you like to study or work. Say where it is, what it looks like, what you do there and why you like it."
+      ],
+      ["Part 3", "What makes public spaces useful? Should cities invest in quiet places?"]
+    ],
+    "checklist": [
+      "Answer in connected ideas",
+      "Develop Part 2 with detail",
+      "Explain and justify opinions in Part 3",
+      "Listen for pauses and grammar errors",
+      "Review pronunciation from recording"
+    ],
+    "review": "Rekam suara; cek fluency, grammar, vocabulary, pronunciation dengan rubrik resmi."
+  },
+  {
+    "id": "v2-s-teaching",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Teaching and feedback",
+    "minutes": 14,
+    "description": "IELTS Speaking · tiga bagian original",
+    "parts": [
+      ["Part 1", "What do you enjoy about learning? How do you know when you have improved?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a time you helped someone learn something. Say who, what you taught, what difficulties arose and what you learned."
+      ],
+      [
+        "Part 3",
+        "How should teachers measure progress? Is feedback from technology as useful as feedback from people?"
+      ]
+    ],
+    "checklist": [
+      "Answer in connected ideas",
+      "Develop Part 2 with detail",
+      "Explain and justify opinions in Part 3",
+      "Listen for pauses and grammar errors",
+      "Review pronunciation from recording"
+    ],
+    "review": "Rekam suara; cek fluency, grammar, vocabulary, pronunciation dengan rubrik resmi."
+  },
+  {
+    "id": "v2-s-work",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Work and technology",
+    "minutes": 14,
+    "description": "IELTS Speaking · tiga bagian original",
+    "parts": [
+      ["Part 1", "What technology do you use for work? Do you prefer flexible working hours?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a project that challenged you. Say what you did, what made it difficult, how you solved a problem and what happened."
+      ],
+      [
+        "Part 3",
+        "How does remote work affect teamwork? Should employers assess performance by hours or outcomes?"
+      ]
+    ],
+    "checklist": [
+      "Answer in connected ideas",
+      "Develop Part 2 with detail",
+      "Explain and justify opinions in Part 3",
+      "Listen for pauses and grammar errors",
+      "Review pronunciation from recording"
+    ],
+    "review": "Rekam suara; cek fluency, grammar, vocabulary, pronunciation dengan rubrik resmi."
+  },
+  {
+    "id": "v2-s-ethics",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Technology and responsibility",
+    "minutes": 14,
+    "description": "IELTS Speaking · tiga bagian original",
+    "parts": [
+      ["Part 1", "Do you use automated tools? How do you check information?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a decision where you had to weigh competing priorities. Say what they were, how you decided, what the result was and what you would change."
+      ],
+      [
+        "Part 3",
+        "Who should be responsible for automated decisions? Can regulation slow innovation? How can societies balance these concerns?"
+      ]
+    ],
+    "checklist": [
+      "Answer in connected ideas",
+      "Develop Part 2 with detail",
+      "Explain and justify opinions in Part 3",
+      "Listen for pauses and grammar errors",
+      "Review pronunciation from recording"
+    ],
+    "review": "Rekam suara; cek fluency, grammar, vocabulary, pronunciation dengan rubrik resmi."
+  },
+  {
+    "id": "v2-s-education",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Education and social mobility",
+    "minutes": 14,
+    "description": "IELTS Speaking · tiga bagian original",
+    "parts": [
+      ["Part 1", "What subjects interest you? How have your studies changed over time?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe an educational opportunity that influenced your plans. Say what it was, how you found it, what impact it had and why it mattered."
+      ],
+      [
+        "Part 3",
+        "To what extent can education reduce inequality? How should governments evaluate educational investment? Should countries compete for international graduates?"
+      ]
+    ],
+    "checklist": [
+      "Answer in connected ideas",
+      "Develop Part 2 with detail",
+      "Explain and justify opinions in Part 3",
+      "Listen for pauses and grammar errors",
+      "Review pronunciation from recording"
+    ],
+    "review": "Rekam suara; cek fluency, grammar, vocabulary, pronunciation dengan rubrik resmi."
+  },
+  {
+    "id": "v3-s-1",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · Learning habits",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "What do you study regularly? How do you organise your time?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a useful study habit. Explain how you developed it, how you use it and why it helps."
+      ],
+      [
+        "Part 3",
+        "Why do some people struggle to study independently? How can schools teach effective study habits?"
+      ]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-2",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · A useful object",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "What objects do you carry every day? Do you prefer to buy things online?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe an object that helps you do your work. Explain how you got it and why it is useful."
+      ],
+      [
+        "Part 3",
+        "How has technology changed the way people work? Do people replace devices too often?"
+      ]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-3",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · Local community",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "Where do you spend time in your community? Do you know your neighbours?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a local public place you enjoy. Say where it is, what you do there and why you like it."
+      ],
+      ["Part 3", "Why are public spaces important? Should governments invest in them?"]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-4",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · A memorable class",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "What subjects did you enjoy at school? Do you prefer practical tasks?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a class that made a strong impression on you. Explain what happened and what you learned."
+      ],
+      ["Part 3", "What makes teaching effective? How should schools evaluate learning?"]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-5",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · Managing change",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "Do you like trying new things? How do you deal with changes to plans?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a time you adapted to an unexpected change. Explain what changed, what you did and what you learned."
+      ],
+      [
+        "Part 3",
+        "Why are adaptability and planning important? Can organisations teach people to manage change?"
+      ]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-6",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · Teamwork",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "Do you work in teams? What makes a good colleague?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a project where teamwork mattered. Explain each person's role and how challenges were resolved."
+      ],
+      ["Part 3", "How can remote teams build trust? When is individual work more effective?"]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-7",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · A difficult decision",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "How do you make decisions? Do you ask others for advice?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a difficult decision you made. Explain the options and how you decided."
+      ],
+      ["Part 3", "What influences decision-making? Should people rely on data or experience?"]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-8",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Technology and privacy",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "What applications do you use regularly? Do you check privacy settings?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a technology you find valuable but have concerns about. Explain the benefits and risks."
+      ],
+      [
+        "Part 3",
+        "Who should protect digital privacy? How can societies balance innovation and regulation?"
+      ]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-9",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Learning opportunities",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      [
+        "Part 1",
+        "What learning opportunities are available where you live? Do you use online courses?"
+      ],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe an opportunity that helped you develop a skill. Explain how you found it and why it mattered."
+      ],
+      ["Part 3", "How can communities reduce unequal access to education? Is technology enough?"]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-10",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Sustainability",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "Do you recycle? What environmental issues concern you?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe an initiative that reduces waste. Explain how it works and why it may be effective."
+      ],
+      [
+        "Part 3",
+        "What motivates sustainable behaviour? Should governments use incentives or regulations?"
+      ]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-11",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Professional feedback",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "Do you receive feedback at work or school? How do you react to criticism?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe helpful feedback you received. Explain what changed after you acted on it."
+      ],
+      [
+        "Part 3",
+        "How can organisations encourage honest feedback? Are performance measurements always fair?"
+      ]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-12",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Communication",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "Do you prefer written or spoken communication? What makes a message clear?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a situation in which communication was difficult. Explain how you resolved it."
+      ],
+      ["Part 3", "How does technology affect communication? Can misunderstandings be prevented?"]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-13",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Research and evidence",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      ["Part 1", "Do you read research or news regularly? How do you check information?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a time new evidence changed your opinion. Explain what you previously believed and what convinced you."
+      ],
+      [
+        "Part 3",
+        "Why is evidence sometimes interpreted differently? How should experts communicate uncertainty?"
+      ]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v3-s-14",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Future of work",
+    "minutes": 14,
+    "description": "Original 3-part speaking practice · record and review",
+    "parts": [
+      [
+        "Part 1",
+        "What changes do you expect in your profession? Do you enjoy learning new skills?"
+      ],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a future career goal. Explain the skills you need and what challenges you expect."
+      ],
+      [
+        "Part 3",
+        "How might automation change work? What should employers do to support displaced workers?"
+      ]
+    ],
+    "checklist": [
+      "Answer with examples",
+      "Develop Part 2 for 1–2 minutes",
+      "Support Part 3 opinions",
+      "Review grammar and vocabulary",
+      "Listen to recording for fluency and pronunciation"
+    ],
+    "review": "Rekam jawaban, gunakan rubrik resmi atau feedback tutor. Band tidak otomatis."
+  },
+  {
+    "id": "v4-s-easy-1",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · Morning routine",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "What time do you usually get up? Do you follow a routine?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a morning you enjoyed. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "Why do routines matter? Do people have less free time nowadays?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-2",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · Favourite meal",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "What food do you enjoy? Do you cook?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a meal you enjoyed with other people. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "What influences food choices? How do eating habits change over time?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-3",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · Books",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you enjoy reading? What do you read?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a book or article you found interesting. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "Why do people read? Is digital reading different from printed reading?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-4",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · A journey",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "How do you usually travel? Do you like public transport?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a journey you remember. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "Why do people travel? How can transport improve cities?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-5",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · A helpful person",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you often ask for help? Who do you ask?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe someone who helped you learn something. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "Why do people help others? How can schools encourage collaboration?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-6",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · Free time",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "What do you do in your free time? Do you spend it alone?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe an activity you enjoy on weekends. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "How important is leisure? Should people plan their free time?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-7",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · A new place",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you enjoy exploring new places? Where do you go?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a place you visited for the first time. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "Why do people travel to unfamiliar places? How does tourism affect communities?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-8",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · Shopping",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you like shopping? What do you buy online?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe something useful you bought. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "Why do people choose different shops? Does advertising influence decisions?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-9",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · Weather",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "What weather do you prefer? Does weather affect your day?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a day when the weather influenced your plans. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "How can weather affect work? Why is weather information useful?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-10",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · Music",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you listen to music? When do you listen to it?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a song or performance you enjoyed. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "What role does music play in society? Should schools teach music?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-11",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · A useful website",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "How often do you use the internet? Which websites help you?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a website you use for learning or work. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "Why are digital skills important? What problems can arise online?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-12",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · An achievement",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "What goals do you set? Do you celebrate progress?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe something you achieved recently. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "What motivates people? Is competition always helpful?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-13",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · A gift",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you enjoy giving gifts? What makes a good gift?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a gift you received or gave. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "Why are gifts important in some cultures? Has gift-giving changed?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-14",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · A sport or activity",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you enjoy exercise? What did you do as a child?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a physical activity you enjoy. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "Why is exercise important? How can cities support active lifestyles?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-easy-15",
+    "skill": "Speaking",
+    "level": "Easy",
+    "title": "Speaking · Studying at home",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Where do you usually study? What helps you concentrate?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe your ideal study space. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "How do study environments affect learning? Should schools offer quiet spaces?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-medium-1",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · A lesson from a mistake",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you learn from mistakes? Do you ask for feedback?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a mistake that taught you something important. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      [
+        "Part 3",
+        "Why do people avoid admitting mistakes? How can organisations learn from failures?"
+      ]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-medium-2",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · A time-saving tool",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "What tools help you work? Do new tools always save time?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a tool that changed the way you manage tasks. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "How does automation affect work? When should people avoid new tools?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-medium-3",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · Local businesses",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you prefer small shops or large stores? Do you know local business owners?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a local business you admire. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "How can local businesses compete? What role does technology play?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-medium-4",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · A group decision",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you like making decisions with others? How do you handle disagreement?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a decision made by a group you participated in. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "What makes group decisions effective? Should groups always seek consensus?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-medium-5",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · An educational challenge",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "What subjects are challenging for you? Do you study alone?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a challenging topic you learned successfully. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      [
+        "Part 3",
+        "Why do learners struggle with some topics? How can teachers support different needs?"
+      ]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-medium-6",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · Working across cultures",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Have you communicated with people from other countries? What did you learn?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe an experience communicating across cultures. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "How can misunderstandings arise? What skills help international teams?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-medium-7",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · Managing deadlines",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "How do you keep track of tasks? Are deadlines motivating?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a deadline you managed successfully. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "When do deadlines improve productivity? Can they reduce quality?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-medium-8",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · A public service",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Which public services do you use? How have they changed?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a public service that helped you. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "What makes services accessible? Should more services move online?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-medium-9",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · A sustainable choice",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you consider environmental impacts when buying things?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a choice you made to reduce waste. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      [
+        "Part 3",
+        "Can individuals make a difference? What policies might encourage sustainable choices?"
+      ]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-medium-10",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · An online community",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you participate in online groups? What makes them useful?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe an online community you found helpful. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "How do online communities support learning? What risks can they create?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-medium-11",
+    "skill": "Speaking",
+    "level": "Medium",
+    "title": "Speaking · Giving a presentation",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you speak in front of people? How do you prepare?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a presentation that you gave or watched. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      [
+        "Part 3",
+        "What makes a presentation effective? Should public speaking be taught in schools?"
+      ]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-hard-1",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Fairness and metrics",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Do you track your own progress? Are numbers always meaningful?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a situation where a numerical result did not tell the whole story. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      [
+        "Part 3",
+        "How should institutions evaluate success? Can quantitative indicators create unintended incentives?"
+      ]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-hard-2",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Access to technology",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "How do you access digital services? Do you know people who struggle with them?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a digital service that could be more accessible. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      [
+        "Part 3",
+        "What causes digital exclusion? What responsibilities should governments and companies have?"
+      ]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-hard-3",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · The value of uncertainty",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "How do you react to uncertain information? Do you prefer clear answers?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a situation where you made a decision with incomplete information. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      [
+        "Part 3",
+        "How should experts communicate uncertainty? Why might the public prefer simple answers?"
+      ]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-hard-4",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · A changing profession",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "How has your work changed? What skills are becoming more important?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a professional role that you think will change considerably. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      ["Part 3", "How can workers prepare for technological change? Who should fund retraining?"]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-hard-5",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Ethical trade-offs",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      [
+        "Part 1",
+        "Do you consider consequences when choosing products? Do companies explain their choices?"
+      ],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a choice involving competing ethical concerns. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      [
+        "Part 3",
+        "How should organisations resolve conflicts between efficiency and fairness? Can regulation address every problem?"
+      ]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-hard-6",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Urban resilience",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      [
+        "Part 1",
+        "Do you think your area is prepared for disruptions? What services are essential?"
+      ],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a change that could make a community more resilient. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      [
+        "Part 3",
+        "How should cities prioritise uncertain future risks? How might adaptation measures create unintended consequences?"
+      ]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-hard-7",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Interpreting evidence",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      [
+        "Part 1",
+        "Do you compare sources before forming an opinion? What makes a source convincing?"
+      ],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a claim that you evaluated critically. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      [
+        "Part 3",
+        "Why can reliable studies reach different conclusions? How should policymakers weigh incomplete evidence?"
+      ]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  },
+  {
+    "id": "v4-s-hard-8",
+    "skill": "Speaking",
+    "level": "Hard",
+    "title": "Speaking · Global talent",
+    "minutes": 14,
+    "description": "Original three-part speaking practice",
+    "parts": [
+      ["Part 1", "Are international jobs appealing to you? What skills are important for them?"],
+      [
+        "Part 2 · 1 minute preparation, 1–2 minutes speaking",
+        "Describe a career opportunity that involves working internationally. Say what happened or what the situation was, give specific details, and explain why it mattered."
+      ],
+      [
+        "Part 3",
+        "How might international remote employment affect skills and wages? How can employers make cross-border opportunities equitable?"
+      ]
+    ],
+    "checklist": [
+      "Develop answers with examples",
+      "Speak for 1–2 minutes in Part 2",
+      "Explain and justify Part 3 ideas",
+      "Review grammar and vocabulary",
+      "Check pronunciation using recording"
+    ],
+    "review": "Rekam jawaban dan gunakan rubrik resmi; hasil pronunciation memerlukan audio."
+  }
+]

@@ -1,0 +1,7202 @@
+[
+  {
+    "id": "lib0",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "Let me think",
+    "meaning": "beri aku waktu untuk berpikir",
+    "example": "Let me think, did we meet last year?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib1",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "What I mean is",
+    "meaning": "maksudku",
+    "example": "What I mean is that we need more time.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib2",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "I'm not sure",
+    "meaning": "aku belum yakin",
+    "example": "I'm not sure which bus to take.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib3",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "As far as I know",
+    "meaning": "setahuku",
+    "example": "As far as I know, the shop closes at six.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib4",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "That makes sense",
+    "meaning": "itu masuk akal",
+    "example": "That makes sense to me now.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib5",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "Could you repeat that",
+    "meaning": "bisa ulangi itu",
+    "example": "Could you repeat that a little more slowly?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib6",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "It depends on",
+    "meaning": "itu tergantung pada",
+    "example": "It depends on how much time we have.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib7",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "I was wondering",
+    "meaning": "aku ingin tahu",
+    "example": "I was wondering if you could help.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib8",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "I agree with you",
+    "meaning": "aku sependapat denganmu",
+    "example": "I agree with you about the price.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib9",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "I'm used to",
+    "meaning": "aku terbiasa",
+    "example": "I'm used to teaching in English.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib10",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "I tend to",
+    "meaning": "aku cenderung",
+    "example": "I tend to forget names.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib11",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "I'd rather",
+    "meaning": "aku lebih memilih",
+    "example": "I'd rather stay home tonight.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib12",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "By the way",
+    "meaning": "ngomong-ngomong",
+    "example": "By the way, how was your trip?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib13",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "To be honest",
+    "meaning": "sejujurnya",
+    "example": "To be honest, I felt nervous.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib14",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "In my experience",
+    "meaning": "menurut pengalamanku",
+    "example": "In my experience, kids learn through play.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib15",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "Let me check",
+    "meaning": "biar kuperiksa",
+    "example": "Let me check my calendar.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib16",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "For example",
+    "meaning": "sebagai contoh",
+    "example": "For example, we could start with a quiz.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib17",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "I see your point",
+    "meaning": "aku paham pendapatmu",
+    "example": "I see your point, but the cost worries me.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib18",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "How about",
+    "meaning": "bagaimana kalau",
+    "example": "How about meeting after lunch?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib19",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "I'm looking forward to",
+    "meaning": "aku menantikan",
+    "example": "I'm looking forward to hearing from you.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib20",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "Let me put it another way",
+    "meaning": "biar kujelaskan dengan cara lain",
+    "example": "Let me put it another way. Imagine a smaller class.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib21",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "I've lost my train of thought",
+    "meaning": "aku lupa tadi mau bilang apa",
+    "example": "I've lost my train of thought. Where was I?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib22",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "It slipped my mind",
+    "meaning": "aku kelupaan",
+    "example": "It slipped my mind until you called.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib23",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "Now that you mention it",
+    "meaning": "setelah kamu menyinggungnya",
+    "example": "Now that you mention it, I have seen her before.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib24",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "I'm torn between",
+    "meaning": "aku bimbang antara",
+    "example": "I'm torn between teaching and research.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib25",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "The thing is",
+    "meaning": "masalahnya begini",
+    "example": "The thing is, the train has already left.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib26",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "I can relate to that",
+    "meaning": "aku juga pernah merasakan itu",
+    "example": "I can relate to that. I used to work nights.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib27",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "It turns out",
+    "meaning": "ternyata",
+    "example": "It turns out we grew up in the same town.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib28",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "I wouldn't say that",
+    "meaning": "aku tidak akan bilang begitu",
+    "example": "I wouldn't say that. We still have time.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib29",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "I take your point",
+    "meaning": "aku mengerti alasanmu",
+    "example": "I take your point about the workload.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib30",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "If I remember correctly",
+    "meaning": "kalau ingatanku benar",
+    "example": "If I remember correctly, we met in June.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib31",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "It caught me off guard",
+    "meaning": "itu membuatku kaget karena tak siap",
+    "example": "It caught me off guard when she asked about my plans.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib32",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "I didn't catch that",
+    "meaning": "aku tadi kurang dengar",
+    "example": "I didn't catch that. Did you say fifteen?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib33",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "What struck me was",
+    "meaning": "hal yang menarik perhatianku adalah",
+    "example": "What struck me was how calm he sounded.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib34",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "I ended up",
+    "meaning": "akhirnya aku justru",
+    "example": "I ended up taking the wrong train.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib35",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "That reminds me",
+    "meaning": "itu mengingatkanku",
+    "example": "That reminds me, I need to call Dad.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib36",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "I can't quite explain",
+    "meaning": "aku sulit menjelaskan",
+    "example": "I can't quite explain why it felt strange.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib37",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "Speaking of",
+    "meaning": "bicara soal",
+    "example": "Speaking of travel, have you booked a flight?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib38",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "I'm curious about",
+    "meaning": "aku penasaran tentang",
+    "example": "I'm curious about how the game works.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib39",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "It takes a while",
+    "meaning": "butuh waktu cukup lama",
+    "example": "It takes a while to adjust to a new routine.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib40",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "Off the top of my head",
+    "meaning": "secara spontan tanpa mengecek",
+    "example": "Off the top of my head, I can name three options.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib41",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I can't put my finger on it",
+    "meaning": "aku sulit menentukan tepatnya",
+    "example": "Something feels odd, but I can't put my finger on it.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib42",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "It dawned on me",
+    "meaning": "aku baru tersadar",
+    "example": "It dawned on me that I'd left the keys inside.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib43",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "With hindsight",
+    "meaning": "setelah melihat kembali",
+    "example": "With hindsight, I should have asked sooner.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib44",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I'm inclined to think",
+    "meaning": "aku cenderung berpendapat",
+    "example": "I'm inclined to think that we need a break.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib45",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "If I understand you correctly",
+    "meaning": "kalau aku menangkap maksudmu dengan tepat",
+    "example": "If I understand you correctly, you want a refund.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib46",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I have mixed feelings about",
+    "meaning": "perasaanku campur aduk tentang",
+    "example": "I have mixed feelings about leaving home.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib47",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I wouldn't rule out",
+    "meaning": "aku tidak menutup kemungkinan",
+    "example": "I wouldn't rule out moving abroad.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib48",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I take issue with",
+    "meaning": "aku keberatan dengan",
+    "example": "I take issue with the way he framed the question.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib49",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "To some extent",
+    "meaning": "sampai batas tertentu",
+    "example": "To some extent, I share your concerns.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib50",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I can see where you're coming from",
+    "meaning": "aku mengerti sudut pandangmu",
+    "example": "I can see where you're coming from, although my experience was different.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib51",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I was under the impression",
+    "meaning": "tadinya aku mengira",
+    "example": "I was under the impression that lunch was included.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib52",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "It's worth bearing in mind",
+    "meaning": "perlu diingat",
+    "example": "It's worth bearing in mind that the roads may flood.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib53",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I wouldn't go that far",
+    "meaning": "aku tidak sepenuhnya setuju sejauh itu",
+    "example": "I wouldn't go that far. It was difficult, not impossible.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib54",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "On reflection",
+    "meaning": "setelah kupikir ulang",
+    "example": "On reflection, the quieter room was better.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib55",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "That said",
+    "meaning": "meski begitu",
+    "example": "That said, I still enjoyed the course.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib56",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "For the most part",
+    "meaning": "secara umum",
+    "example": "For the most part, we got along well.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib57",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I was taken aback",
+    "meaning": "aku sangat terkejut",
+    "example": "I was taken aback by her honesty.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib58",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I stand corrected",
+    "meaning": "aku mengakui koreksimu",
+    "example": "I stand corrected. The meeting is on Thursday.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib59",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "To put it mildly",
+    "meaning": "kalau diperhalus",
+    "example": "To put it mildly, the hotel was disappointing.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib60",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "I beg to differ",
+    "meaning": "izinkan aku berbeda pendapat",
+    "example": "I beg to differ on that last point.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib61",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "Far be it from me",
+    "meaning": "bukan maksudku untuk lancang",
+    "example": "Far be it from me to tell you how to teach.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib62",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "Be that as it may",
+    "meaning": "sekalipun demikian",
+    "example": "Be that as it may, we still owe her an answer.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib63",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "I wouldn't put it past him",
+    "meaning": "aku tidak heran jika dia sampai melakukan itu",
+    "example": "I wouldn't put it past him to cancel at the last minute.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib64",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "That remains to be seen",
+    "meaning": "itu masih perlu dibuktikan",
+    "example": "Will it last? That remains to be seen.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib65",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "For what it's worth",
+    "meaning": "entah membantu atau tidak",
+    "example": "For what it's worth, I thought you handled it well.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib66",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "If memory serves",
+    "meaning": "kalau tidak salah ingat",
+    "example": "If memory serves, she joined us in April.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib67",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "I can't make head or tail of",
+    "meaning": "aku sama sekali tidak memahami",
+    "example": "I can't make head or tail of these instructions.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib68",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "It goes against the grain",
+    "meaning": "itu bertentangan dengan prinsipku",
+    "example": "It goes against the grain to charge a friend.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib69",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "I wouldn't read too much into",
+    "meaning": "aku tak akan menafsirkan secara berlebihan",
+    "example": "I wouldn't read too much into a short reply.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib70",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "It beggars belief",
+    "meaning": "sungguh sulit dipercaya",
+    "example": "It beggars belief that nobody noticed.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib71",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "That's neither here nor there",
+    "meaning": "itu tidak relevan dengan persoalan ini",
+    "example": "That's neither here nor there. We need a solution.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib72",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "Suffice it to say",
+    "meaning": "cukup kukatakan",
+    "example": "Suffice it to say that we won't be returning.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib73",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "I wouldn't dream of",
+    "meaning": "aku sama sekali tak berniat",
+    "example": "I wouldn't dream of interrupting you.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib74",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "To all intents and purposes",
+    "meaning": "praktisnya",
+    "example": "To all intents and purposes, the project is finished.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib75",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "I'm at a loss for words",
+    "meaning": "aku sampai kehabisan kata-kata",
+    "example": "I'm at a loss for words after hearing the news.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib76",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "You took the words right out of my mouth",
+    "meaning": "itu persis yang mau kukatakan",
+    "example": "You took the words right out of my mouth. I was thinking the same thing.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib77",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "I wouldn't wish it on anyone",
+    "meaning": "aku tak ingin siapa pun mengalaminya",
+    "example": "The journey was awful. I wouldn't wish it on anyone.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib78",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "I owe you an apology",
+    "meaning": "aku perlu meminta maaf kepadamu",
+    "example": "I owe you an apology for jumping to conclusions.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib79",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "On the face of it",
+    "meaning": "kalau dilihat sekilas",
+    "example": "On the face of it, both offers look identical.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib80",
+    "level": "B1",
+    "category": "Slang",
+    "term": "hang out",
+    "meaning": "nongkrong",
+    "example": "Let's hang out after class.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib81",
+    "level": "B1",
+    "category": "Slang",
+    "term": "no worries",
+    "meaning": "nggak masalah",
+    "example": "Oh, no worries! I can wait.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib82",
+    "level": "B1",
+    "category": "Slang",
+    "term": "my bad",
+    "meaning": "salah gue",
+    "example": "Oops, my bad. Wrong link.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib83",
+    "level": "B1",
+    "category": "Slang",
+    "term": "chill",
+    "meaning": "santai",
+    "example": "Let's just chill at home.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib84",
+    "level": "B1",
+    "category": "Slang",
+    "term": "awesome",
+    "meaning": "keren banget",
+    "example": "That game looks awesome.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib85",
+    "level": "B1",
+    "category": "Slang",
+    "term": "no way",
+    "meaning": "nggak mungkin",
+    "example": "Oh, no way! You won?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib86",
+    "level": "B1",
+    "category": "Slang",
+    "term": "a blast",
+    "meaning": "pengalaman seru banget",
+    "example": "We had a blast at the party.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib87",
+    "level": "B1",
+    "category": "Slang",
+    "term": "grab a bite",
+    "meaning": "cari makan sebentar",
+    "example": "Let's grab a bite before class.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib88",
+    "level": "B1",
+    "category": "Slang",
+    "term": "I'm in",
+    "meaning": "gue ikut",
+    "example": "I'm in! What time?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib89",
+    "level": "B1",
+    "category": "Slang",
+    "term": "see ya",
+    "meaning": "sampai ketemu",
+    "example": "Okay, see ya tomorrow!",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib90",
+    "level": "B1",
+    "category": "Slang",
+    "term": "yep",
+    "meaning": "iya",
+    "example": "Oh, yep, that's mine.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib91",
+    "level": "B1",
+    "category": "Slang",
+    "term": "nope",
+    "meaning": "nggak",
+    "example": "Oh, nope. Wrong room.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib92",
+    "level": "B1",
+    "category": "Slang",
+    "term": "kinda",
+    "meaning": "agak, bentuk santai kind of",
+    "example": "I'm kinda tired.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib93",
+    "level": "B1",
+    "category": "Slang",
+    "term": "gonna",
+    "meaning": "bakal, bentuk santai going to",
+    "example": "I'm gonna call her.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib94",
+    "level": "B1",
+    "category": "Slang",
+    "term": "wanna",
+    "meaning": "ingin, bentuk santai want to",
+    "example": "Do you wanna join us?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib95",
+    "level": "B1",
+    "category": "Slang",
+    "term": "buddy",
+    "meaning": "teman akrab",
+    "example": "My gym buddy moved away.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib96",
+    "level": "B1",
+    "category": "Slang",
+    "term": "cool",
+    "meaning": "asik atau keren",
+    "example": "That's a cool idea.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib97",
+    "level": "B1",
+    "category": "Slang",
+    "term": "super busy",
+    "meaning": "sibuk banget",
+    "example": "I'm super busy this week.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib98",
+    "level": "B1",
+    "category": "Slang",
+    "term": "take it easy",
+    "meaning": "santai aja",
+    "example": "You should take it easy tonight.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib99",
+    "level": "B1",
+    "category": "Slang",
+    "term": "what's up",
+    "meaning": "ada apa atau apa kabar",
+    "example": "Hey, what's up?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib100",
+    "level": "B2",
+    "category": "Slang",
+    "term": "I'm down",
+    "meaning": "gue mau ikut",
+    "example": "I'm down for pizza tonight.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib101",
+    "level": "B2",
+    "category": "Slang",
+    "term": "hit me up",
+    "meaning": "hubungi gue",
+    "example": "Just hit me up when you're free.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib102",
+    "level": "B2",
+    "category": "Slang",
+    "term": "I'm beat",
+    "meaning": "gue capek banget",
+    "example": "I'm beat after six classes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib103",
+    "level": "B2",
+    "category": "Slang",
+    "term": "bail on",
+    "meaning": "membatalkan janji dengan",
+    "example": "Please don't bail on me again.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib104",
+    "level": "B2",
+    "category": "Slang",
+    "term": "no biggie",
+    "meaning": "bukan masalah besar",
+    "example": "It's no biggie. We can reschedule.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib105",
+    "level": "B2",
+    "category": "Slang",
+    "term": "a rip-off",
+    "meaning": "kemahalan banget",
+    "example": "That ticket was a rip-off.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib106",
+    "level": "B2",
+    "category": "Slang",
+    "term": "ghost",
+    "meaning": "tiba-tiba memutus kontak",
+    "example": "Why did he ghost me?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib107",
+    "level": "B2",
+    "category": "Slang",
+    "term": "crash",
+    "meaning": "langsung tidur karena lelah",
+    "example": "I'm going to crash early.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib108",
+    "level": "B2",
+    "category": "Slang",
+    "term": "legit",
+    "meaning": "beneran bagus atau asli",
+    "example": "This place is legit.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib109",
+    "level": "B2",
+    "category": "Slang",
+    "term": "low-key",
+    "meaning": "diam-diam atau agak",
+    "example": "I'm low-key excited about the trip.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib110",
+    "level": "B2",
+    "category": "Slang",
+    "term": "vibe",
+    "meaning": "suasana khas",
+    "example": "I love the vibe here.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib111",
+    "level": "B2",
+    "category": "Slang",
+    "term": "bummer",
+    "meaning": "hal yang bikin kecewa",
+    "example": "What a bummer! The concert sold out.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib112",
+    "level": "B2",
+    "category": "Slang",
+    "term": "I'm broke",
+    "meaning": "gue lagi bokek",
+    "example": "I'm broke until payday.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib113",
+    "level": "B2",
+    "category": "Slang",
+    "term": "catch up",
+    "meaning": "ngobrol setelah lama tak bertemu",
+    "example": "Let's catch up over coffee.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib114",
+    "level": "B2",
+    "category": "Slang",
+    "term": "freak out",
+    "meaning": "panik banget",
+    "example": "Try not to freak out before the exam.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib115",
+    "level": "B2",
+    "category": "Slang",
+    "term": "give me a heads-up",
+    "meaning": "kasih tahu gue sebelumnya",
+    "example": "Please give me a heads-up before you visit.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib116",
+    "level": "B2",
+    "category": "Slang",
+    "term": "hold up",
+    "meaning": "tunggu sebentar",
+    "example": "Hey, hold up! I forgot my bag.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib117",
+    "level": "B2",
+    "category": "Slang",
+    "term": "mess up",
+    "meaning": "mengacaukan",
+    "example": "I don't want to mess up my interview.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib118",
+    "level": "B2",
+    "category": "Slang",
+    "term": "nailed it",
+    "meaning": "berhasil dengan sangat baik",
+    "example": "You absolutely nailed it today!",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib119",
+    "level": "B2",
+    "category": "Slang",
+    "term": "stoked",
+    "meaning": "antusias banget",
+    "example": "I'm stoked about the new job.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib120",
+    "level": "C1",
+    "category": "Slang",
+    "term": "spill the tea",
+    "meaning": "bocorin gosipnya",
+    "example": "Come on, spill the tea!",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib121",
+    "level": "C1",
+    "category": "Slang",
+    "term": "throw shade",
+    "meaning": "menyindir secara halus",
+    "example": "Did she just throw shade at me?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib122",
+    "level": "C1",
+    "category": "Slang",
+    "term": "salty",
+    "meaning": "kesal karena merasa kalah",
+    "example": "He's still salty about the score.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib123",
+    "level": "C1",
+    "category": "Slang",
+    "term": "flaky",
+    "meaning": "suka ingkar janji",
+    "example": "My flatmate is a bit flaky.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib124",
+    "level": "C1",
+    "category": "Slang",
+    "term": "sketchy",
+    "meaning": "mencurigakan",
+    "example": "That payment link looks sketchy.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib125",
+    "level": "C1",
+    "category": "Slang",
+    "term": "a long shot",
+    "meaning": "peluang kecil",
+    "example": "It's a long shot, but I'll apply.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib126",
+    "level": "C1",
+    "category": "Slang",
+    "term": "call it a day",
+    "meaning": "sudahi dulu untuk hari ini",
+    "example": "Let's call it a day and get dinner.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib127",
+    "level": "C1",
+    "category": "Slang",
+    "term": "on the fence",
+    "meaning": "masih ragu memilih",
+    "example": "I'm on the fence about going.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib128",
+    "level": "C1",
+    "category": "Slang",
+    "term": "out of the loop",
+    "meaning": "ketinggalan kabar",
+    "example": "I've been out of the loop since Monday.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib129",
+    "level": "C1",
+    "category": "Slang",
+    "term": "ditch",
+    "meaning": "meninggalkan atau membatalkan",
+    "example": "Let's ditch the plan and walk.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib130",
+    "level": "C1",
+    "category": "Slang",
+    "term": "a heads-up",
+    "meaning": "peringatan awal",
+    "example": "Thanks for a heads-up about the traffic.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib131",
+    "level": "C1",
+    "category": "Slang",
+    "term": "swing by",
+    "meaning": "mampir sebentar",
+    "example": "Can you swing by after work?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib132",
+    "level": "C1",
+    "category": "Slang",
+    "term": "blow off steam",
+    "meaning": "melepas stres",
+    "example": "I run to blow off steam.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib133",
+    "level": "C1",
+    "category": "Slang",
+    "term": "not my cup of tea",
+    "meaning": "bukan seleraku",
+    "example": "Reality TV is not my cup of tea.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib134",
+    "level": "C1",
+    "category": "Slang",
+    "term": "a no-brainer",
+    "meaning": "pilihan yang jelas banget",
+    "example": "Taking the train was a no-brainer.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib135",
+    "level": "C1",
+    "category": "Slang",
+    "term": "go the extra mile",
+    "meaning": "berusaha lebih dari yang diminta",
+    "example": "Our tutor would always go the extra mile.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib136",
+    "level": "C1",
+    "category": "Slang",
+    "term": "get the hang of",
+    "meaning": "mulai menguasai cara",
+    "example": "You'll get the hang of it soon.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib137",
+    "level": "C1",
+    "category": "Slang",
+    "term": "splash out",
+    "meaning": "mengeluarkan banyak uang untuk kesenangan",
+    "example": "We decided to splash out on dinner.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib138",
+    "level": "C1",
+    "category": "Slang",
+    "term": "rubbish",
+    "meaning": "omong kosong, Inggris",
+    "example": "That's absolute rubbish.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib139",
+    "level": "C1",
+    "category": "Slang",
+    "term": "gutted",
+    "meaning": "kecewa berat, Inggris",
+    "example": "I was gutted when the match was cancelled.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib140",
+    "level": "C2",
+    "category": "Slang",
+    "term": "take the mickey",
+    "meaning": "meledek, Inggris",
+    "example": "Are you trying to take the mickey out of me?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib141",
+    "level": "C2",
+    "category": "Slang",
+    "term": "chuffed to bits",
+    "meaning": "senang banget, Inggris",
+    "example": "I'm chuffed to bits with my results.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib142",
+    "level": "C2",
+    "category": "Slang",
+    "term": "a bit of a faff",
+    "meaning": "agak ribet, Inggris",
+    "example": "Setting it up was a bit of a faff.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib143",
+    "level": "C2",
+    "category": "Slang",
+    "term": "knackered",
+    "meaning": "capek berat, Inggris",
+    "example": "I'm absolutely knackered after that shift.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib144",
+    "level": "C2",
+    "category": "Slang",
+    "term": "gobsmacked",
+    "meaning": "terperangah, Inggris",
+    "example": "I was gobsmacked by the price.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib145",
+    "level": "C2",
+    "category": "Slang",
+    "term": "dodgy",
+    "meaning": "meragukan, Inggris",
+    "example": "That charger looks dodgy.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib146",
+    "level": "C2",
+    "category": "Slang",
+    "term": "a cheeky Nando's",
+    "meaning": "makan spontan di Nando's, Inggris",
+    "example": "Anyone fancy a cheeky Nando's?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib147",
+    "level": "C2",
+    "category": "Slang",
+    "term": "give it a miss",
+    "meaning": "memilih untuk melewatkannya",
+    "example": "I'll give it a miss this time.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib148",
+    "level": "C2",
+    "category": "Slang",
+    "term": "under the weather",
+    "meaning": "kurang enak badan",
+    "example": "I'm feeling a bit under the weather.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib149",
+    "level": "C2",
+    "category": "Slang",
+    "term": "pull my leg",
+    "meaning": "mengerjai aku",
+    "example": "Are you trying to pull my leg?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib150",
+    "level": "C2",
+    "category": "Slang",
+    "term": "take a rain check",
+    "meaning": "menunda ajakan ke lain waktu",
+    "example": "Can I take a rain check on dinner?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib151",
+    "level": "C2",
+    "category": "Slang",
+    "term": "out of whack",
+    "meaning": "tidak beres atau tidak selaras",
+    "example": "My sleep schedule is out of whack.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib152",
+    "level": "C2",
+    "category": "Slang",
+    "term": "go pear-shaped",
+    "meaning": "berantakan, Inggris",
+    "example": "Things can go pear-shaped quickly.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib153",
+    "level": "C2",
+    "category": "Slang",
+    "term": "throw a spanner in the works",
+    "meaning": "mengacaukan rencana, Inggris",
+    "example": "A delay could throw a spanner in the works.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib154",
+    "level": "C2",
+    "category": "Slang",
+    "term": "get cold feet",
+    "meaning": "mendadak takut sebelum bertindak",
+    "example": "I always get cold feet before a big trip.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib155",
+    "level": "C2",
+    "category": "Slang",
+    "term": "bend over backwards",
+    "meaning": "berusaha mati-matian membantu",
+    "example": "They bend over backwards to make guests comfortable.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib156",
+    "level": "C2",
+    "category": "Slang",
+    "term": "a tough act to follow",
+    "meaning": "standar tinggi yang sulit ditandingi",
+    "example": "Our last speaker was a tough act to follow.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib157",
+    "level": "C2",
+    "category": "Slang",
+    "term": "a different kettle of fish",
+    "meaning": "perkara yang sangat berbeda",
+    "example": "Teaching adults is a different kettle of fish.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib158",
+    "level": "C2",
+    "category": "Slang",
+    "term": "go down a rabbit hole",
+    "meaning": "terlalu asyik mendalami satu hal",
+    "example": "I often go down a rabbit hole when researching books.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib159",
+    "level": "C2",
+    "category": "Slang",
+    "term": "wing it",
+    "meaning": "improvisasi tanpa persiapan",
+    "example": "I forgot my notes, so I'll have to wing it.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib160",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "improve access",
+    "meaning": "memperbaiki akses",
+    "example": "We need to improve access before the next school year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib161",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "reduce waste",
+    "meaning": "mengurangi sampah",
+    "example": "We need to reduce waste before the next school year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib162",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "provide support",
+    "meaning": "memberikan dukungan",
+    "example": "We need to provide support before the next school year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib163",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "collect data",
+    "meaning": "mengumpulkan data",
+    "example": "We need to collect data before the next school year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib164",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "increase funding",
+    "meaning": "menambah pendanaan",
+    "example": "We need to increase funding before the next school year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib165",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "lower costs",
+    "meaning": "menurunkan biaya",
+    "example": "We need to lower costs before the next school year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib166",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "create opportunities",
+    "meaning": "menciptakan peluang",
+    "example": "We need to create opportunities before the next school year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib167",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "compare results",
+    "meaning": "membandingkan hasil",
+    "example": "We need to compare results before the next school year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib168",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "train teachers",
+    "meaning": "melatih guru",
+    "example": "We need to train teachers before the next school year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib169",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "develop skills",
+    "meaning": "mengembangkan keterampilan",
+    "example": "We need to develop skills before the next school year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib170",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "a steady decline",
+    "meaning": "penurunan stabil",
+    "example": "The chart shows a steady decline between 2015 and 2020.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib171",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "a gradual increase",
+    "meaning": "kenaikan bertahap",
+    "example": "The chart shows a gradual increase between 2015 and 2020.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib172",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "a sharp fall",
+    "meaning": "penurunan tajam",
+    "example": "The chart shows a sharp fall between 2015 and 2020.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib173",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "a small rise",
+    "meaning": "kenaikan kecil",
+    "example": "The chart shows a small rise between 2015 and 2020.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib174",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "little change",
+    "meaning": "sedikit perubahan",
+    "example": "The chart shows little change between 2015 and 2020.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib175",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "rapid growth",
+    "meaning": "pertumbuhan cepat",
+    "example": "The chart shows rapid growth between 2015 and 2020.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib176",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "a clear trend",
+    "meaning": "tren yang jelas",
+    "example": "The chart shows a clear trend between 2015 and 2020.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib177",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "a drop in sales",
+    "meaning": "penurunan penjualan",
+    "example": "The chart shows a drop in sales between 2015 and 2020.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib178",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "a rise in prices",
+    "meaning": "kenaikan harga",
+    "example": "The chart shows a rise in prices between 2015 and 2020.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib179",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "changes in demand",
+    "meaning": "perubahan permintaan",
+    "example": "The chart shows changes in demand between 2015 and 2020.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib180",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "public transport",
+    "meaning": "transportasi umum",
+    "example": "The survey focused on public transport in rural areas.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib181",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "health care",
+    "meaning": "layanan kesehatan",
+    "example": "The survey focused on health care in rural areas.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib182",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "air quality",
+    "meaning": "kualitas udara",
+    "example": "The survey focused on air quality in rural areas.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib183",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "living costs",
+    "meaning": "biaya hidup",
+    "example": "The survey focused on living costs in rural areas.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib184",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "job opportunities",
+    "meaning": "peluang kerja",
+    "example": "The survey focused on job opportunities in rural areas.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib185",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "internet access",
+    "meaning": "akses internet",
+    "example": "The survey focused on internet access in rural areas.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib186",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "water supply",
+    "meaning": "pasokan air",
+    "example": "The survey focused on water supply in rural areas.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib187",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "housing costs",
+    "meaning": "biaya perumahan",
+    "example": "The survey focused on housing costs in rural areas.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib188",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "school attendance",
+    "meaning": "kehadiran di sekolah",
+    "example": "The survey focused on school attendance in rural areas.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib189",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "daily routines",
+    "meaning": "rutinitas sehari-hari",
+    "example": "The survey focused on daily routines in rural areas.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib190",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "address inequality",
+    "meaning": "mengatasi ketimpangan",
+    "example": "The findings suggest that schools should address inequality.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib191",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "promote independence",
+    "meaning": "mendorong kemandirian",
+    "example": "The findings suggest that schools should promote independence.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib192",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "encourage participation",
+    "meaning": "mendorong partisipasi",
+    "example": "The findings suggest that schools should encourage participation.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib193",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "raise awareness",
+    "meaning": "meningkatkan kesadaran",
+    "example": "The findings suggest that schools should raise awareness.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib194",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "measure progress",
+    "meaning": "mengukur kemajuan",
+    "example": "The findings suggest that schools should measure progress.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib195",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "close the gap",
+    "meaning": "memperkecil kesenjangan",
+    "example": "The findings suggest that schools should close the gap.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib196",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "set clear objectives",
+    "meaning": "menetapkan tujuan yang jelas",
+    "example": "The findings suggest that schools should set clear objectives.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib197",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "adopt new methods",
+    "meaning": "mengadopsi metode baru",
+    "example": "The findings suggest that schools should adopt new methods.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib198",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "assess the impact",
+    "meaning": "menilai dampak",
+    "example": "The findings suggest that schools should assess the impact.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib199",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "support lifelong learning",
+    "meaning": "mendukung pembelajaran sepanjang hayat",
+    "example": "The findings suggest that schools should support lifelong learning.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib200",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "a significant difference",
+    "meaning": "perbedaan yang signifikan",
+    "example": "The researchers found a significant difference in both cities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib201",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "a strong link",
+    "meaning": "hubungan yang kuat",
+    "example": "The researchers found a strong link in both cities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib202",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "a similar pattern",
+    "meaning": "pola yang serupa",
+    "example": "The researchers found a similar pattern in both cities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib203",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "a lack of evidence",
+    "meaning": "kurangnya bukti",
+    "example": "The researchers found a lack of evidence in both cities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib204",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "a shortage of housing",
+    "meaning": "kekurangan perumahan",
+    "example": "The researchers found a shortage of housing in both cities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib205",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "unequal access",
+    "meaning": "akses yang tidak merata",
+    "example": "The researchers found unequal access in both cities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib206",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "a growing demand for housing",
+    "meaning": "permintaan perumahan yang meningkat",
+    "example": "The researchers found a growing demand for housing in both cities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib207",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "a wide range of services",
+    "meaning": "beragam layanan",
+    "example": "The researchers found a wide range of services in both cities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib208",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "a slight improvement",
+    "meaning": "sedikit perbaikan",
+    "example": "The researchers found a slight improvement in both cities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib209",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "a downward trend",
+    "meaning": "tren menurun",
+    "example": "The researchers found a downward trend in both cities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib210",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "ease traffic congestion",
+    "meaning": "mengurangi kemacetan",
+    "example": "The proposal could ease traffic congestion over the next decade.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib211",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "protect natural resources",
+    "meaning": "melindungi sumber daya alam",
+    "example": "The proposal could protect natural resources over the next decade.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib212",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "cut carbon emissions",
+    "meaning": "memangkas emisi karbon",
+    "example": "The proposal could cut carbon emissions over the next decade.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib213",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "boost productivity",
+    "meaning": "meningkatkan produktivitas",
+    "example": "The proposal could boost productivity over the next decade.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib214",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "reduce dependence on imports",
+    "meaning": "mengurangi ketergantungan pada impor",
+    "example": "The proposal could reduce dependence on imports over the next decade.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib215",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "benefit local communities",
+    "meaning": "menguntungkan masyarakat setempat",
+    "example": "The proposal could benefit local communities over the next decade.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib216",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "put pressure on schools",
+    "meaning": "memberi tekanan pada sekolah",
+    "example": "The proposal could put pressure on schools over the next decade.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib217",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "pose a threat to wildlife",
+    "meaning": "mengancam satwa liar",
+    "example": "The proposal could pose a threat to wildlife over the next decade.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib218",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "lead to higher taxes",
+    "meaning": "menyebabkan kenaikan pajak",
+    "example": "The proposal could lead to higher taxes over the next decade.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib219",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "improve living standards",
+    "meaning": "meningkatkan taraf hidup",
+    "example": "The proposal could improve living standards over the next decade.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib220",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "establish causality",
+    "meaning": "memastikan hubungan sebab akibat",
+    "example": "Further research is needed to establish causality.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib221",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "challenge assumptions",
+    "meaning": "menguji asumsi secara kritis",
+    "example": "Further research is needed to challenge assumptions.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib222",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "identify underlying causes",
+    "meaning": "mengidentifikasi penyebab mendasar",
+    "example": "Further research is needed to identify underlying causes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib223",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "assess long-term outcomes",
+    "meaning": "menilai hasil jangka panjang",
+    "example": "Further research is needed to assess long-term outcomes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib224",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "account for variation",
+    "meaning": "menjelaskan variasi",
+    "example": "Further research is needed to account for variation.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib225",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "verify the findings",
+    "meaning": "memeriksa kebenaran temuan",
+    "example": "Further research is needed to verify the findings.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib226",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "evaluate the intervention",
+    "meaning": "mengevaluasi intervensi",
+    "example": "Further research is needed to evaluate the intervention.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib227",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "determine the extent of bias",
+    "meaning": "menentukan tingkat bias",
+    "example": "Further research is needed to determine the extent of bias.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib228",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "test the hypothesis",
+    "meaning": "menguji hipotesis",
+    "example": "Further research is needed to test the hypothesis.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib229",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "distinguish correlation from causation",
+    "meaning": "membedakan korelasi dari sebab akibat",
+    "example": "Further research is needed to distinguish correlation from causation.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib230",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "alleviate poverty",
+    "meaning": "meringankan kemiskinan",
+    "example": "The policy aims to alleviate poverty without raising taxes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib231",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "mitigate the effects of inflation",
+    "meaning": "meredam dampak inflasi",
+    "example": "The policy aims to mitigate the effects of inflation without raising taxes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib232",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "foster social cohesion",
+    "meaning": "memupuk kohesi sosial",
+    "example": "The policy aims to foster social cohesion without raising taxes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib233",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "safeguard public health",
+    "meaning": "melindungi kesehatan masyarakat",
+    "example": "The policy aims to safeguard public health without raising taxes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib234",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "enhance mobility",
+    "meaning": "meningkatkan mobilitas",
+    "example": "The policy aims to enhance mobility without raising taxes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib235",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "bridge the digital divide",
+    "meaning": "menjembatani kesenjangan digital",
+    "example": "The policy aims to bridge the digital divide without raising taxes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib236",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "curb excessive consumption",
+    "meaning": "mengendalikan konsumsi berlebihan",
+    "example": "The policy aims to curb excessive consumption without raising taxes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib237",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "tackle systemic barriers",
+    "meaning": "menangani hambatan sistemik",
+    "example": "The policy aims to tackle systemic barriers without raising taxes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib238",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "broaden participation",
+    "meaning": "memperluas keikutsertaan",
+    "example": "The policy aims to broaden participation without raising taxes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib239",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "facilitate social integration",
+    "meaning": "memudahkan integrasi sosial",
+    "example": "The policy aims to facilitate social integration without raising taxes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib240",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "methodological limitations",
+    "meaning": "keterbatasan metodologis",
+    "example": "The authors acknowledge methodological limitations in their study.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib241",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "potential bias",
+    "meaning": "potensi bias",
+    "example": "The authors acknowledge potential bias in their study.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib242",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "a lack of reliable data",
+    "meaning": "kurangnya data andal",
+    "example": "The authors acknowledge a lack of reliable data in their study.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib243",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "a discrepancy in the figures",
+    "meaning": "ketidaksesuaian angka",
+    "example": "The authors acknowledge a discrepancy in the figures in their study.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib244",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "conflicting evidence",
+    "meaning": "bukti yang saling bertentangan",
+    "example": "The authors acknowledge conflicting evidence in their study.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib245",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "a narrow sample",
+    "meaning": "sampel yang kurang beragam",
+    "example": "The authors acknowledge a narrow sample in their study.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib246",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "considerable uncertainty",
+    "meaning": "ketidakpastian yang besar",
+    "example": "The authors acknowledge considerable uncertainty in their study.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib247",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "an unexpected outcome",
+    "meaning": "hasil yang tak terduga",
+    "example": "The authors acknowledge an unexpected outcome in their study.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib248",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "a measurement error",
+    "meaning": "kesalahan pengukuran",
+    "example": "The authors acknowledge a measurement error in their study.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib249",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "an ethical dilemma",
+    "meaning": "dilema etis",
+    "example": "The authors acknowledge an ethical dilemma in their study.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib250",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "substantiate the claim",
+    "meaning": "mendukung klaim dengan bukti",
+    "example": "The evidence is insufficient to substantiate the claim.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib251",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "refute the allegation",
+    "meaning": "membantah tuduhan dengan bukti",
+    "example": "The evidence is insufficient to refute the allegation.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib252",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "corroborate the account",
+    "meaning": "menguatkan kesaksian dengan bukti lain",
+    "example": "The evidence is insufficient to corroborate the account.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib253",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "dispel lingering doubts",
+    "meaning": "menghilangkan keraguan tersisa",
+    "example": "The evidence is insufficient to dispel lingering doubts.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib254",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "overturn the prevailing view",
+    "meaning": "mematahkan pandangan dominan",
+    "example": "The evidence is insufficient to overturn the prevailing view.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib255",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "warrant such a conclusion",
+    "meaning": "membenarkan kesimpulan seperti itu",
+    "example": "The evidence is insufficient to warrant such a conclusion.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib256",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "reconcile conflicting accounts",
+    "meaning": "mendamaikan keterangan yang bertentangan",
+    "example": "The evidence is insufficient to reconcile conflicting accounts.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib257",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "rule out confounding factors",
+    "meaning": "menyingkirkan kemungkinan faktor perancu",
+    "example": "The evidence is insufficient to rule out confounding factors.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib258",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "validate the underlying premise",
+    "meaning": "memastikan kebenaran premis dasar",
+    "example": "The evidence is insufficient to validate the underlying premise.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib259",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "justify a blanket ban",
+    "meaning": "membenarkan larangan menyeluruh",
+    "example": "The evidence is insufficient to justify a blanket ban.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib260",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "exacerbate existing disparities",
+    "meaning": "memperburuk kesenjangan yang ada",
+    "example": "A poorly designed subsidy can exacerbate existing disparities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib261",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "entrench inequality",
+    "meaning": "mengukuhkan ketimpangan",
+    "example": "A poorly designed subsidy can entrench inequality.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib262",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "undermine public confidence",
+    "meaning": "mengikis kepercayaan publik",
+    "example": "A poorly designed subsidy can undermine public confidence.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib263",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "distort market incentives",
+    "meaning": "mendistorsi insentif pasar",
+    "example": "A poorly designed subsidy can distort market incentives.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib264",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "perpetuate dependence",
+    "meaning": "melanggengkan ketergantungan",
+    "example": "A poorly designed subsidy can perpetuate dependence.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib265",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "stifle innovation",
+    "meaning": "menghambat inovasi",
+    "example": "A poorly designed subsidy can stifle innovation.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib266",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "erode purchasing power",
+    "meaning": "menggerus daya beli",
+    "example": "A poorly designed subsidy can erode purchasing power.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib267",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "compound the problem",
+    "meaning": "memperparah masalah",
+    "example": "A poorly designed subsidy can compound the problem.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib268",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "disproportionately affect tenants",
+    "meaning": "berdampak lebih besar pada penyewa",
+    "example": "A poorly designed subsidy can disproportionately affect tenants.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib269",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "have unintended repercussions",
+    "meaning": "menimbulkan konsekuensi tak diinginkan",
+    "example": "A poorly designed subsidy can have unintended repercussions.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib270",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "a subtle distinction",
+    "meaning": "perbedaan yang halus",
+    "example": "The debate hinges on a subtle distinction.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib271",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "a contentious assumption",
+    "meaning": "asumsi yang diperdebatkan",
+    "example": "The debate hinges on a contentious assumption.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib272",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "a fundamental misconception",
+    "meaning": "kesalahpahaman mendasar",
+    "example": "The debate hinges on a fundamental misconception.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib273",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "an implicit premise",
+    "meaning": "premis yang tersirat",
+    "example": "The debate hinges on an implicit premise.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib274",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "a spurious correlation",
+    "meaning": "korelasi semu",
+    "example": "The debate hinges on a spurious correlation.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib275",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "a false dichotomy",
+    "meaning": "dikotomi palsu",
+    "example": "The debate hinges on a false dichotomy.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib276",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "the interplay between supply and demand",
+    "meaning": "interaksi antara penawaran dan permintaan",
+    "example": "The debate hinges on the interplay between supply and demand.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib277",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "a nuanced interpretation",
+    "meaning": "penafsiran yang mempertimbangkan detail halus",
+    "example": "The debate hinges on a nuanced interpretation.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib278",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "a plausible alternative explanation",
+    "meaning": "penjelasan alternatif yang masuk akal",
+    "example": "The debate hinges on a plausible alternative explanation.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib279",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "the validity of the inference",
+    "meaning": "keabsahan simpulan yang ditarik",
+    "example": "The debate hinges on the validity of the inference.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib280",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "send an update",
+    "meaning": "mengirim kabar terbaru",
+    "example": "Could you send an update before lunch?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib281",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "join a call",
+    "meaning": "bergabung dalam panggilan",
+    "example": "Could you join a call before lunch?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib282",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "share the link",
+    "meaning": "membagikan tautan",
+    "example": "Could you share the link before lunch?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib283",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "book a meeting room",
+    "meaning": "memesan ruang rapat",
+    "example": "Could you book a meeting room before lunch?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib284",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "check the file",
+    "meaning": "memeriksa berkas",
+    "example": "Could you check the file before lunch?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib285",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "confirm the date",
+    "meaning": "memastikan tanggal",
+    "example": "Could you confirm the date before lunch?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib286",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "reply to the client",
+    "meaning": "membalas klien",
+    "example": "Could you reply to the client before lunch?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib287",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "send an invoice",
+    "meaning": "mengirim tagihan",
+    "example": "Could you send an invoice before lunch?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib288",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "place an order",
+    "meaning": "melakukan pemesanan",
+    "example": "Could you place an order before lunch?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib289",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "review the draft",
+    "meaning": "meninjau draf",
+    "example": "Could you review the draft before lunch?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib290",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "apply for a job",
+    "meaning": "melamar pekerjaan",
+    "example": "I need to apply for a job this week.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib291",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "prepare for an interview",
+    "meaning": "bersiap untuk wawancara",
+    "example": "I need to prepare for an interview this week.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib292",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "update my CV",
+    "meaning": "memperbarui CV",
+    "example": "I need to update my CV this week.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib293",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "finish a project",
+    "meaning": "menyelesaikan proyek",
+    "example": "I need to finish a project this week.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib294",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "meet a deadline",
+    "meaning": "memenuhi tenggat",
+    "example": "I need to meet a deadline this week.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib295",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "take a day off",
+    "meaning": "mengambil cuti sehari",
+    "example": "I need to take a day off this week.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib296",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "give a presentation",
+    "meaning": "melakukan presentasi",
+    "example": "I need to give a presentation this week.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib297",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "write a report",
+    "meaning": "menulis laporan",
+    "example": "I need to write a report this week.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib298",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "check my schedule",
+    "meaning": "memeriksa jadwal",
+    "example": "I need to check my schedule this week.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib299",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "set a goal",
+    "meaning": "menetapkan target",
+    "example": "I need to set a goal this week.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib300",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "working hours",
+    "meaning": "jam kerja",
+    "example": "We discussed working hours during the interview.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib301",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "paid leave",
+    "meaning": "cuti berbayar",
+    "example": "We discussed paid leave during the interview.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib302",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "the starting salary",
+    "meaning": "gaji awal",
+    "example": "We discussed the starting salary during the interview.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib303",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "remote work",
+    "meaning": "kerja jarak jauh",
+    "example": "We discussed remote work during the interview.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib304",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "the job description",
+    "meaning": "deskripsi pekerjaan",
+    "example": "We discussed the job description during the interview.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib305",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "training costs",
+    "meaning": "biaya pelatihan",
+    "example": "We discussed training costs during the interview.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib306",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "career goals",
+    "meaning": "tujuan karier",
+    "example": "We discussed career goals during the interview.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib307",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "team meetings",
+    "meaning": "rapat tim",
+    "example": "We discussed team meetings during the interview.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib308",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "customer service",
+    "meaning": "layanan pelanggan",
+    "example": "We discussed customer service during the interview.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib309",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "the start date",
+    "meaning": "tanggal mulai",
+    "example": "We discussed the start date during the interview.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib310",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "clarify the requirements",
+    "meaning": "memperjelas persyaratan",
+    "example": "Let's clarify the requirements before we start development.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib311",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "define the scope",
+    "meaning": "menentukan lingkup",
+    "example": "Let's define the scope before we start development.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib312",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "agree on a timeline",
+    "meaning": "menyepakati jadwal",
+    "example": "Let's agree on a timeline before we start development.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib313",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "assign responsibilities",
+    "meaning": "membagi tanggung jawab",
+    "example": "Let's assign responsibilities before we start development.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib314",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "set priorities",
+    "meaning": "menentukan prioritas",
+    "example": "Let's set priorities before we start development.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib315",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "estimate the workload",
+    "meaning": "memperkirakan beban kerja",
+    "example": "Let's estimate the workload before we start development.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib316",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "review the budget",
+    "meaning": "meninjau anggaran",
+    "example": "Let's review the budget before we start development.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib317",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "gather feedback",
+    "meaning": "mengumpulkan umpan balik",
+    "example": "Let's gather feedback before we start development.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib318",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "identify risks",
+    "meaning": "mengidentifikasi risiko",
+    "example": "Let's identify risks before we start development.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib319",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "choose a supplier",
+    "meaning": "memilih pemasok",
+    "example": "Let's choose a supplier before we start development.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib320",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "resolve customer complaints",
+    "meaning": "menangani keluhan pelanggan",
+    "example": "In my last role, I helped the team resolve customer complaints.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib321",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "improve retention",
+    "meaning": "meningkatkan retensi",
+    "example": "In my last role, I helped the team improve retention.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib322",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "design learning materials",
+    "meaning": "merancang materi belajar",
+    "example": "In my last role, I helped the team design learning materials.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib323",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "launch a product",
+    "meaning": "meluncurkan produk",
+    "example": "In my last role, I helped the team launch a product.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib324",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "conduct user interviews",
+    "meaning": "melakukan wawancara pengguna",
+    "example": "In my last role, I helped the team conduct user interviews.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib325",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "track performance",
+    "meaning": "memantau kinerja",
+    "example": "In my last role, I helped the team track performance.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib326",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "reduce response times",
+    "meaning": "memangkas waktu respons",
+    "example": "In my last role, I helped the team reduce response times.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib327",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "automate routine tasks",
+    "meaning": "mengotomatiskan tugas rutin",
+    "example": "In my last role, I helped the team automate routine tasks.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib328",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "onboard new hires",
+    "meaning": "membimbing karyawan baru",
+    "example": "In my last role, I helped the team onboard new hires.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib329",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "manage client expectations",
+    "meaning": "mengelola ekspektasi klien",
+    "example": "In my last role, I helped the team manage client expectations.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib330",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "follow up on my application",
+    "meaning": "menindaklanjuti lamaran",
+    "example": "I'd like to follow up on my application during our next call.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib331",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "discuss compensation",
+    "meaning": "membahas kompensasi",
+    "example": "I'd like to discuss compensation during our next call.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib332",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "negotiate the terms",
+    "meaning": "menegosiasikan ketentuan",
+    "example": "I'd like to negotiate the terms during our next call.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib333",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "request an extension",
+    "meaning": "meminta perpanjangan",
+    "example": "I'd like to request an extension during our next call.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib334",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "raise a concern",
+    "meaning": "menyampaikan kekhawatiran",
+    "example": "I'd like to raise a concern during our next call.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib335",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "walk you through the demo",
+    "meaning": "memandu kamu melihat demo",
+    "example": "I'd like to walk you through the demo during our next call.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib336",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "outline the next steps",
+    "meaning": "menguraikan langkah selanjutnya",
+    "example": "I'd like to outline the next steps during our next call.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib337",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "ask for clarification",
+    "meaning": "meminta penjelasan lebih lanjut",
+    "example": "I'd like to ask for clarification during our next call.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib338",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "suggest an alternative",
+    "meaning": "menyarankan alternatif",
+    "example": "I'd like to suggest an alternative during our next call.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib339",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "check in with the team",
+    "meaning": "menanyakan kondisi tim",
+    "example": "I'd like to check in with the team during our next call.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib340",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "streamline operations",
+    "meaning": "menyederhanakan operasional",
+    "example": "My first priority would be to streamline operations.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib341",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "align stakeholder expectations",
+    "meaning": "menyelaraskan harapan pemangku kepentingan",
+    "example": "My first priority would be to align stakeholder expectations.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib342",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "establish a baseline",
+    "meaning": "menetapkan tolok ukur awal",
+    "example": "My first priority would be to establish a baseline.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib343",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "allocate resources",
+    "meaning": "mengalokasikan sumber daya",
+    "example": "My first priority would be to allocate resources.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib344",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "remove bottlenecks",
+    "meaning": "menyingkirkan hambatan proses",
+    "example": "My first priority would be to remove bottlenecks.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib345",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "assess feasibility",
+    "meaning": "menilai kelayakan",
+    "example": "My first priority would be to assess feasibility.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib346",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "quantify the benefits",
+    "meaning": "mengukur manfaat secara numerik",
+    "example": "My first priority would be to quantify the benefits.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib347",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "resolve outstanding issues",
+    "meaning": "menyelesaikan masalah yang masih terbuka",
+    "example": "My first priority would be to resolve outstanding issues.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib348",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "secure approval",
+    "meaning": "mendapat persetujuan",
+    "example": "My first priority would be to secure approval.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib349",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "delegate effectively",
+    "meaning": "mendelegasikan secara efektif",
+    "example": "My first priority would be to delegate effectively.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib350",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "increase profit margins",
+    "meaning": "meningkatkan margin laba",
+    "example": "The new strategy could increase profit margins within a year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib351",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "reduce customer churn",
+    "meaning": "mengurangi pelanggan yang berhenti",
+    "example": "The new strategy could reduce customer churn within a year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib352",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "generate recurring revenue",
+    "meaning": "menghasilkan pendapatan berulang",
+    "example": "The new strategy could generate recurring revenue within a year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib353",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "improve cash flow",
+    "meaning": "memperbaiki arus kas",
+    "example": "The new strategy could improve cash flow within a year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib354",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "cut overheads",
+    "meaning": "memangkas biaya tidak langsung",
+    "example": "The new strategy could cut overheads within a year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib355",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "strengthen our market position",
+    "meaning": "memperkuat posisi pasar",
+    "example": "The new strategy could strengthen our market position within a year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib356",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "drive adoption",
+    "meaning": "mendorong penggunaan produk",
+    "example": "The new strategy could drive adoption within a year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib357",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "improve conversion rates",
+    "meaning": "meningkatkan rasio konversi",
+    "example": "The new strategy could improve conversion rates within a year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib358",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "expand our customer base",
+    "meaning": "memperluas basis pelanggan",
+    "example": "The new strategy could expand our customer base within a year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib359",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "reduce acquisition costs",
+    "meaning": "menurunkan biaya akuisisi",
+    "example": "The new strategy could reduce acquisition costs within a year.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib360",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "conduct due diligence",
+    "meaning": "melakukan pemeriksaan menyeluruh",
+    "example": "Before signing, we should conduct due diligence.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib361",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "clarify ownership",
+    "meaning": "memperjelas kepemilikan",
+    "example": "Before signing, we should clarify ownership.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib362",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "specify deliverables",
+    "meaning": "merinci hasil kerja yang harus diserahkan",
+    "example": "Before signing, we should specify deliverables.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib363",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "agree on milestones",
+    "meaning": "menyepakati tonggak proyek",
+    "example": "Before signing, we should agree on milestones.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib364",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "address compliance risks",
+    "meaning": "menangani risiko kepatuhan",
+    "example": "Before signing, we should address compliance risks.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib365",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "review the payment terms",
+    "meaning": "meninjau ketentuan pembayaran",
+    "example": "Before signing, we should review the payment terms.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib366",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "negotiate a higher rate",
+    "meaning": "menegosiasikan tarif lebih tinggi",
+    "example": "Before signing, we should negotiate a higher rate.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib367",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "obtain written consent",
+    "meaning": "memperoleh izin tertulis",
+    "example": "Before signing, we should obtain written consent.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib368",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "check the notice period",
+    "meaning": "memeriksa masa pemberitahuan",
+    "example": "Before signing, we should check the notice period.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib369",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "define success criteria",
+    "meaning": "menentukan kriteria keberhasilan",
+    "example": "Before signing, we should define success criteria.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib370",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "scrutinise the projections",
+    "meaning": "menelaah proyeksi secara kritis",
+    "example": "The board asked us to scrutinise the projections.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib371",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "reassess our exposure",
+    "meaning": "menilai ulang paparan risiko",
+    "example": "The board asked us to reassess our exposure.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib372",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "substantiate our estimates",
+    "meaning": "mendukung estimasi dengan bukti",
+    "example": "The board asked us to substantiate our estimates.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib373",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "rectify the discrepancy",
+    "meaning": "membetulkan ketidaksesuaian",
+    "example": "The board asked us to rectify the discrepancy.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib374",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "safeguard proprietary information",
+    "meaning": "melindungi informasi milik perusahaan",
+    "example": "The board asked us to safeguard proprietary information.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib375",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "preempt potential objections",
+    "meaning": "mengantisipasi keberatan sebelum muncul",
+    "example": "The board asked us to preempt potential objections.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib376",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "reconcile competing priorities",
+    "meaning": "menyelaraskan prioritas yang bersaing",
+    "example": "The board asked us to reconcile competing priorities.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib377",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "devise a contingency plan",
+    "meaning": "merancang rencana cadangan",
+    "example": "The board asked us to devise a contingency plan.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib378",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "disclose any conflicts of interest",
+    "meaning": "mengungkapkan konflik kepentingan",
+    "example": "The board asked us to disclose any conflicts of interest.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib379",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "articulate the rationale",
+    "meaning": "mengutarakan dasar pertimbangan",
+    "example": "The board asked us to articulate the rationale.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib380",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "a breach of contract",
+    "meaning": "pelanggaran kontrak",
+    "example": "An independent review revealed a breach of contract.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib381",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "a material misstatement",
+    "meaning": "kesalahan pelaporan yang material",
+    "example": "An independent review revealed a material misstatement.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib382",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "a regulatory loophole",
+    "meaning": "celah regulasi",
+    "example": "An independent review revealed a regulatory loophole.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib383",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "an undisclosed liability",
+    "meaning": "kewajiban yang belum diungkap",
+    "example": "An independent review revealed an undisclosed liability.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib384",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "a breakdown in communication",
+    "meaning": "kegagalan komunikasi",
+    "example": "An independent review revealed a breakdown in communication.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib385",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "a lapse in oversight",
+    "meaning": "kelalaian pengawasan",
+    "example": "An independent review revealed a lapse in oversight.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib386",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "a systemic flaw",
+    "meaning": "kelemahan sistemik",
+    "example": "An independent review revealed a systemic flaw.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib387",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "a shortfall in funding",
+    "meaning": "kekurangan pendanaan",
+    "example": "An independent review revealed a shortfall in funding.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib388",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "a conflict of jurisdiction",
+    "meaning": "konflik yurisdiksi",
+    "example": "An independent review revealed a conflict of jurisdiction.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib389",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "an unenforceable clause",
+    "meaning": "klausul yang tak bisa ditegakkan",
+    "example": "An independent review revealed an unenforceable clause.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib390",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "break the deadlock",
+    "meaning": "memecah kebuntuan",
+    "example": "The mediator helped both parties break the deadlock.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib391",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "reach an amicable settlement",
+    "meaning": "mencapai kesepakatan damai",
+    "example": "The mediator helped both parties reach an amicable settlement.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib392",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "iron out the details",
+    "meaning": "membereskan detail tersisa",
+    "example": "The mediator helped both parties iron out the details.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib393",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "avert a dispute",
+    "meaning": "mencegah perselisihan",
+    "example": "The mediator helped both parties avert a dispute.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib394",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "renegotiate the agreement",
+    "meaning": "merundingkan ulang kesepakatan",
+    "example": "The mediator helped both parties renegotiate the agreement.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib395",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "arrive at a consensus",
+    "meaning": "mencapai mufakat",
+    "example": "The mediator helped both parties arrive at a consensus.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib396",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "make reciprocal concessions",
+    "meaning": "saling memberi kelonggaran",
+    "example": "The mediator helped both parties make reciprocal concessions.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib397",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "establish common ground",
+    "meaning": "menemukan titik temu",
+    "example": "The mediator helped both parties establish common ground.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib398",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "resolve an impasse",
+    "meaning": "mengatasi situasi buntu",
+    "example": "The mediator helped both parties resolve an impasse.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib399",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "preserve goodwill",
+    "meaning": "menjaga hubungan baik",
+    "example": "The mediator helped both parties preserve goodwill.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib400",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "read the question",
+    "meaning": "membaca pertanyaan",
+    "example": "Can you read the question for the class?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib401",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "explain your answer",
+    "meaning": "menjelaskan jawabanmu",
+    "example": "Can you explain your answer for the class?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib402",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "give an example",
+    "meaning": "memberi contoh",
+    "example": "Can you give an example for the class?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib403",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "share your screen",
+    "meaning": "membagikan layar",
+    "example": "Can you share your screen for the class?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib404",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "repeat the sentence",
+    "meaning": "mengulang kalimat",
+    "example": "Can you repeat the sentence for the class?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib405",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "draw a picture",
+    "meaning": "menggambar ilustrasi",
+    "example": "Can you draw a picture for the class?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib406",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "write a sentence",
+    "meaning": "menulis kalimat",
+    "example": "Can you write a sentence for the class?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib407",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "show your work",
+    "meaning": "menunjukkan proses pengerjaan",
+    "example": "Can you show your work for the class?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib408",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "describe the problem",
+    "meaning": "menjelaskan masalah",
+    "example": "Can you describe the problem for the class?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib409",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "open the file",
+    "meaning": "membuka berkas",
+    "example": "Can you open the file for the class?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib410",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "try again",
+    "meaning": "mencoba lagi",
+    "example": "Let's try again together.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib411",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "solve the puzzle",
+    "meaning": "memecahkan teka-teki",
+    "example": "Let's solve the puzzle together.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib412",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "check the answer",
+    "meaning": "memeriksa jawaban",
+    "example": "Let's check the answer together.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib413",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "run the code",
+    "meaning": "menjalankan kode",
+    "example": "Let's run the code together.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib414",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "find the mistake",
+    "meaning": "menemukan kesalahan",
+    "example": "Let's find the mistake together.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib415",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "practise speaking",
+    "meaning": "berlatih berbicara",
+    "example": "Let's practise speaking together.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib416",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "read aloud",
+    "meaning": "membaca dengan suara lantang",
+    "example": "Let's read aloud together.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib417",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "build a game",
+    "meaning": "membuat permainan",
+    "example": "Let's build a game together.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib418",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "review the lesson",
+    "meaning": "mengulas pelajaran",
+    "example": "Let's review the lesson together.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib419",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "work in pairs",
+    "meaning": "bekerja berpasangan",
+    "example": "Let's work in pairs together.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib420",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "predict the output",
+    "meaning": "memprediksi keluaran",
+    "example": "Before you run the code, try to predict the output.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib421",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "spot the error",
+    "meaning": "menemukan letak kesalahan",
+    "example": "Before you run the code, try to spot the error.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib422",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "trace the loop",
+    "meaning": "menelusuri perulangan",
+    "example": "Before you run the code, try to trace the loop.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib423",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "break down the problem",
+    "meaning": "memecah masalah menjadi bagian kecil",
+    "example": "Before you run the code, try to break down the problem.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib424",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "identify the pattern",
+    "meaning": "mengenali pola",
+    "example": "Before you run the code, try to identify the pattern.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib425",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "check the indentation",
+    "meaning": "memeriksa indentasi",
+    "example": "Before you run the code, try to check the indentation.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib426",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "describe your approach",
+    "meaning": "menjabarkan pendekatanmu",
+    "example": "Before you run the code, try to describe your approach.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib427",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "compare the solutions",
+    "meaning": "membandingkan solusi",
+    "example": "Before you run the code, try to compare the solutions.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib428",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "simplify the expression",
+    "meaning": "menyederhanakan ekspresi",
+    "example": "Before you run the code, try to simplify the expression.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib429",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "test your assumptions",
+    "meaning": "menguji dugaan awal",
+    "example": "Before you run the code, try to test your assumptions.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib430",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "check understanding",
+    "meaning": "mengecek pemahaman",
+    "example": "I use short quizzes to check understanding.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib431",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "give instant feedback",
+    "meaning": "memberi umpan balik seketika",
+    "example": "I use short quizzes to give instant feedback.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib432",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "keep students engaged",
+    "meaning": "menjaga keterlibatan siswa",
+    "example": "I use short quizzes to keep students engaged.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib433",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "build confidence",
+    "meaning": "membangun rasa percaya diri",
+    "example": "I use short quizzes to build confidence.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib434",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "identify learning gaps",
+    "meaning": "mengenali celah belajar",
+    "example": "I use short quizzes to identify learning gaps.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib435",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "encourage discussion",
+    "meaning": "mendorong diskusi",
+    "example": "I use short quizzes to encourage discussion.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib436",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "introduce a topic",
+    "meaning": "memperkenalkan topik",
+    "example": "I use short quizzes to introduce a topic.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib437",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "review key concepts",
+    "meaning": "meninjau konsep utama",
+    "example": "I use short quizzes to review key concepts.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib438",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "monitor participation",
+    "meaning": "memantau partisipasi",
+    "example": "I use short quizzes to monitor participation.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib439",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "reinforce vocabulary",
+    "meaning": "memperkuat ingatan kosakata",
+    "example": "I use short quizzes to reinforce vocabulary.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib440",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "scaffold learning",
+    "meaning": "memberi bantuan belajar bertahap",
+    "example": "As a learning designer, I aim to scaffold learning.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib441",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "adapt instruction",
+    "meaning": "menyesuaikan pengajaran",
+    "example": "As a learning designer, I aim to adapt instruction.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib442",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "differentiate tasks",
+    "meaning": "membedakan tugas sesuai kebutuhan",
+    "example": "As a learning designer, I aim to differentiate tasks.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib443",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "activate prior knowledge",
+    "meaning": "mengaktifkan pengetahuan awal",
+    "example": "As a learning designer, I aim to activate prior knowledge.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib444",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "reduce cognitive load",
+    "meaning": "mengurangi beban kognitif",
+    "example": "As a learning designer, I aim to reduce cognitive load.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib445",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "provide constructive feedback",
+    "meaning": "memberikan masukan membangun",
+    "example": "As a learning designer, I aim to provide constructive feedback.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib446",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "define measurable outcomes",
+    "meaning": "merumuskan hasil yang terukur",
+    "example": "As a learning designer, I aim to define measurable outcomes.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib447",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "align assessment with objectives",
+    "meaning": "menyelaraskan penilaian dengan tujuan",
+    "example": "As a learning designer, I aim to align assessment with objectives.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib448",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "foster learner autonomy",
+    "meaning": "menumbuhkan kemandirian pelajar",
+    "example": "As a learning designer, I aim to foster learner autonomy.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib449",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "encourage peer assessment",
+    "meaning": "mendorong penilaian antarteman",
+    "example": "As a learning designer, I aim to encourage peer assessment.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib450",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "instructional design",
+    "meaning": "desain pembelajaran",
+    "example": "The workshop explores instructional design.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib451",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "formative assessment",
+    "meaning": "penilaian selama proses belajar",
+    "example": "The workshop explores formative assessment.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib452",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "retrieval practice",
+    "meaning": "latihan mengingat kembali",
+    "example": "The workshop explores retrieval practice.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib453",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "spaced repetition",
+    "meaning": "pengulangan berjarak",
+    "example": "The workshop explores spaced repetition.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib454",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "inclusive teaching",
+    "meaning": "pengajaran inklusif",
+    "example": "The workshop explores inclusive teaching.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib455",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "learner engagement",
+    "meaning": "keterlibatan pelajar",
+    "example": "The workshop explores learner engagement.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib456",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "collaborative learning",
+    "meaning": "pembelajaran kolaboratif",
+    "example": "The workshop explores collaborative learning.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib457",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "evidence-based instruction",
+    "meaning": "pengajaran berbasis bukti",
+    "example": "The workshop explores evidence-based instruction.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib458",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "digital literacy",
+    "meaning": "literasi digital",
+    "example": "The workshop explores digital literacy.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib459",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "self-directed learning",
+    "meaning": "pembelajaran mandiri",
+    "example": "The workshop explores self-directed learning.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib460",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "disentangle the effects of tutoring and practice",
+    "meaning": "memisahkan pengaruh les dan latihan",
+    "example": "The research team set out to disentangle the effects of tutoring and practice.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib461",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "elicit prior conceptions",
+    "meaning": "menggali pemahaman awal",
+    "example": "The research team set out to elicit prior conceptions.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib462",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "pinpoint misconceptions",
+    "meaning": "menentukan kekeliruan konsep secara tepat",
+    "example": "The research team set out to pinpoint misconceptions.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib463",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "gauge conceptual understanding",
+    "meaning": "menaksir pemahaman konseptual",
+    "example": "The research team set out to gauge conceptual understanding.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib464",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "isolate the effect of feedback",
+    "meaning": "mengisolasi pengaruh umpan balik",
+    "example": "The research team set out to isolate the effect of feedback.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib465",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "examine transfer across contexts",
+    "meaning": "mengkaji penerapan lintas konteks",
+    "example": "The research team set out to examine transfer across contexts.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib466",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "triangulate the findings",
+    "meaning": "memeriksa silang temuan dari beberapa sumber",
+    "example": "The research team set out to triangulate the findings.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib467",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "operationalise the concept",
+    "meaning": "menjabarkan konsep menjadi ukuran konkret",
+    "example": "The research team set out to operationalise the concept.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib468",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "validate the assessment instrument",
+    "meaning": "memvalidasi instrumen penilaian",
+    "example": "The research team set out to validate the assessment instrument.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib469",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "discern subtle patterns",
+    "meaning": "mengenali pola yang samar",
+    "example": "The research team set out to discern subtle patterns.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib470",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "pedagogical content knowledge",
+    "meaning": "pengetahuan tentang cara mengajarkan materi",
+    "example": "The seminar examined pedagogical content knowledge.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib471",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "metacognitive awareness",
+    "meaning": "kesadaran akan proses berpikir sendiri",
+    "example": "The seminar examined metacognitive awareness.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib472",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "the validity of standardised tests",
+    "meaning": "validitas tes terstandar",
+    "example": "The seminar examined the validity of standardised tests.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib473",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "the reliability of peer ratings",
+    "meaning": "keandalan penilaian teman sebaya",
+    "example": "The seminar examined the reliability of peer ratings.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib474",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "inter-rater agreement",
+    "meaning": "kesepakatan antarpenilai",
+    "example": "The seminar examined inter-rater agreement.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib475",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "the pitfalls of rote learning",
+    "meaning": "kelemahan menghafal tanpa memahami",
+    "example": "The seminar examined the pitfalls of rote learning.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib476",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "the merits of implicit instruction",
+    "meaning": "manfaat pengajaran implisit",
+    "example": "The seminar examined the merits of implicit instruction.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib477",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "the limitations of self-reporting",
+    "meaning": "keterbatasan laporan mandiri",
+    "example": "The seminar examined the limitations of self-reporting.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib478",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "the nuances of classroom discourse",
+    "meaning": "nuansa wacana kelas",
+    "example": "The seminar examined the nuances of classroom discourse.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib479",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "the interplay of motivation and attainment",
+    "meaning": "hubungan timbal balik motivasi dan capaian",
+    "example": "The seminar examined the interplay of motivation and attainment.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib480",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "nervous",
+    "meaning": "gugup",
+    "example": "I felt nervous when I started teaching.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib481",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "excited",
+    "meaning": "antusias",
+    "example": "I felt excited when I started teaching.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib482",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "proud",
+    "meaning": "bangga",
+    "example": "I felt proud when I started teaching.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib483",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "confused",
+    "meaning": "bingung",
+    "example": "I felt confused when I started teaching.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib484",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "shy",
+    "meaning": "malu",
+    "example": "I felt shy when I started teaching.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib485",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "lonely",
+    "meaning": "kesepian",
+    "example": "I felt lonely when I started teaching.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib486",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "hopeful",
+    "meaning": "penuh harapan",
+    "example": "I felt hopeful when I started teaching.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib487",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "uncomfortable",
+    "meaning": "tidak nyaman",
+    "example": "I felt uncomfortable when I started teaching.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib488",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "curious",
+    "meaning": "penasaran",
+    "example": "I felt curious when I started teaching.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib489",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "lucky",
+    "meaning": "beruntung",
+    "example": "I felt lucky when I started teaching.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib490",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "useful",
+    "meaning": "berguna",
+    "example": "I found the course useful.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib491",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "difficult",
+    "meaning": "sulit",
+    "example": "I found the course difficult.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib492",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "expensive",
+    "meaning": "mahal",
+    "example": "I found the course expensive.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib493",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "interesting",
+    "meaning": "menarik",
+    "example": "I found the course interesting.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib494",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "boring",
+    "meaning": "membosankan",
+    "example": "I found the course boring.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib495",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "enjoyable",
+    "meaning": "menyenangkan",
+    "example": "I found the course enjoyable.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib496",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "helpful",
+    "meaning": "membantu",
+    "example": "I found the course helpful.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib497",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "simple",
+    "meaning": "sederhana",
+    "example": "I found the course simple.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib498",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "practical",
+    "meaning": "praktis",
+    "example": "I found the course practical.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib499",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "easy",
+    "meaning": "mudah",
+    "example": "I found the course easy.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib500",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "relieved",
+    "meaning": "lega",
+    "example": "After the interview, I felt relieved.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib501",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "disappointed",
+    "meaning": "kecewa",
+    "example": "After the interview, I felt disappointed.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib502",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "overwhelmed",
+    "meaning": "kewalahan",
+    "example": "After the interview, I felt overwhelmed.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib503",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "frustrated",
+    "meaning": "frustrasi",
+    "example": "After the interview, I felt frustrated.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib504",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "embarrassed",
+    "meaning": "merasa malu karena kejadian tertentu",
+    "example": "After the interview, I felt embarrassed.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib505",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "exhausted",
+    "meaning": "kelelahan",
+    "example": "After the interview, I felt exhausted.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib506",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "grateful",
+    "meaning": "bersyukur",
+    "example": "After the interview, I felt grateful.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib507",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "uncertain",
+    "meaning": "tidak yakin",
+    "example": "After the interview, I felt uncertain.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib508",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "motivated",
+    "meaning": "termotivasi",
+    "example": "After the interview, I felt motivated.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib509",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "discouraged",
+    "meaning": "patah semangat",
+    "example": "After the interview, I felt discouraged.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib510",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "reliable",
+    "meaning": "dapat diandalkan",
+    "example": "My colleague is incredibly reliable.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib511",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "patient",
+    "meaning": "sabar",
+    "example": "My colleague is incredibly patient.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib512",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "considerate",
+    "meaning": "tenggang rasa",
+    "example": "My colleague is incredibly considerate.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib513",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "supportive",
+    "meaning": "suka memberi dukungan",
+    "example": "My colleague is incredibly supportive.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib514",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "generous",
+    "meaning": "murah hati",
+    "example": "My colleague is incredibly generous.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib515",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "organised",
+    "meaning": "terorganisasi",
+    "example": "My colleague is incredibly organised.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib516",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "flexible",
+    "meaning": "fleksibel",
+    "example": "My colleague is incredibly flexible.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib517",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "efficient",
+    "meaning": "efisien",
+    "example": "My colleague is incredibly efficient.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib518",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "independent",
+    "meaning": "mandiri",
+    "example": "My colleague is incredibly independent.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib519",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "creative",
+    "meaning": "kreatif",
+    "example": "My colleague is incredibly creative.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib520",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "convincing",
+    "meaning": "meyakinkan",
+    "example": "I found her explanation convincing.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib521",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "misleading",
+    "meaning": "menyesatkan",
+    "example": "I found her explanation misleading.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib522",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "vague",
+    "meaning": "samar",
+    "example": "I found her explanation vague.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib523",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "insightful",
+    "meaning": "penuh wawasan",
+    "example": "I found her explanation insightful.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib524",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "reassuring",
+    "meaning": "menenangkan",
+    "example": "I found her explanation reassuring.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib525",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "thought-provoking",
+    "meaning": "memancing pemikiran",
+    "example": "I found her explanation thought-provoking.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib526",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "straightforward",
+    "meaning": "mudah dipahami",
+    "example": "I found her explanation straightforward.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib527",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "contradictory",
+    "meaning": "saling bertentangan",
+    "example": "I found her explanation contradictory.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib528",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "persuasive",
+    "meaning": "persuasif",
+    "example": "I found her explanation persuasive.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib529",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "detailed",
+    "meaning": "terperinci",
+    "example": "I found her explanation detailed.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib530",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "hesitant",
+    "meaning": "ragu-ragu",
+    "example": "He sounded hesitant when we spoke.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib531",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "defensive",
+    "meaning": "bersikap membela diri",
+    "example": "He sounded defensive when we spoke.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib532",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "sceptical",
+    "meaning": "skeptis",
+    "example": "He sounded sceptical when we spoke.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib533",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "optimistic",
+    "meaning": "optimistis",
+    "example": "He sounded optimistic when we spoke.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib534",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "genuine",
+    "meaning": "tulus",
+    "example": "He sounded genuine when we spoke.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib535",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "indifferent",
+    "meaning": "tidak peduli",
+    "example": "He sounded indifferent when we spoke.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib536",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "distracted",
+    "meaning": "perhatiannya teralihkan",
+    "example": "He sounded distracted when we spoke.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib537",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "resentful",
+    "meaning": "menyimpan kekesalan",
+    "example": "He sounded resentful when we spoke.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib538",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "apologetic",
+    "meaning": "menunjukkan rasa bersalah",
+    "example": "He sounded apologetic when we spoke.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib539",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "sympathetic",
+    "meaning": "penuh simpati",
+    "example": "He sounded sympathetic when we spoke.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib540",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "blunt",
+    "meaning": "terus terang hingga terasa kasar",
+    "example": "Her reply was surprisingly blunt.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib541",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "evasive",
+    "meaning": "mengelak",
+    "example": "Her reply was surprisingly evasive.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib542",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "candid",
+    "meaning": "terus terang tanpa menutupi",
+    "example": "Her reply was surprisingly candid.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib543",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "terse",
+    "meaning": "singkat dan terkesan ketus",
+    "example": "Her reply was surprisingly terse.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib544",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "tactful",
+    "meaning": "bijaksana menjaga perasaan",
+    "example": "Her reply was surprisingly tactful.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib545",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "ambiguous",
+    "meaning": "bermakna ganda",
+    "example": "Her reply was surprisingly ambiguous.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib546",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "dismissive",
+    "meaning": "meremehkan",
+    "example": "Her reply was surprisingly dismissive.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib547",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "condescending",
+    "meaning": "bernada merendahkan",
+    "example": "Her reply was surprisingly condescending.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib548",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "cryptic",
+    "meaning": "sulit dimengerti karena tersamar",
+    "example": "Her reply was surprisingly cryptic.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib549",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "forthright",
+    "meaning": "lugas tanpa ragu",
+    "example": "Her reply was surprisingly forthright.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib550",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "composed",
+    "meaning": "tenang dan terkendali",
+    "example": "My mentor remained composed throughout the discussion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib551",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "impartial",
+    "meaning": "tidak memihak",
+    "example": "My mentor remained impartial throughout the discussion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib552",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "noncommittal",
+    "meaning": "enggan memberi kepastian",
+    "example": "My mentor remained noncommittal throughout the discussion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib553",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "adamant",
+    "meaning": "bersikeras",
+    "example": "My mentor remained adamant throughout the discussion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib554",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "reticent",
+    "meaning": "enggan bicara",
+    "example": "My mentor remained reticent throughout the discussion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib555",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "unfazed",
+    "meaning": "tidak terusik",
+    "example": "My mentor remained unfazed throughout the discussion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib556",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "level-headed",
+    "meaning": "berkepala dingin",
+    "example": "My mentor remained level-headed throughout the discussion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib557",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "diplomatic",
+    "meaning": "pandai menjaga hubungan",
+    "example": "My mentor remained diplomatic throughout the discussion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib558",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "attentive",
+    "meaning": "penuh perhatian",
+    "example": "My mentor remained attentive throughout the discussion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib559",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "unflappable",
+    "meaning": "sulit dibuat panik",
+    "example": "My mentor remained unflappable throughout the discussion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib560",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "education",
+    "meaning": "pendidikan",
+    "example": "The report discusses education in Indonesia.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib561",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "pollution",
+    "meaning": "polusi",
+    "example": "The report discusses pollution in Indonesia.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib562",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "tourism",
+    "meaning": "pariwisata",
+    "example": "The report discusses tourism in Indonesia.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib563",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "employment",
+    "meaning": "pekerjaan atau ketenagakerjaan",
+    "example": "The report discusses employment in Indonesia.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib564",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "poverty",
+    "meaning": "kemiskinan",
+    "example": "The report discusses poverty in Indonesia.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib565",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "agriculture",
+    "meaning": "pertanian",
+    "example": "The report discusses agriculture in Indonesia.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib566",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "technology",
+    "meaning": "teknologi",
+    "example": "The report discusses technology in Indonesia.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib567",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "industry",
+    "meaning": "industri",
+    "example": "The report discusses industry in Indonesia.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib568",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "transport",
+    "meaning": "transportasi",
+    "example": "The report discusses transport in Indonesia.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib569",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "health",
+    "meaning": "kesehatan",
+    "example": "The report discusses health in Indonesia.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib570",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "sustainability",
+    "meaning": "keberlanjutan",
+    "example": "The lecture focused on sustainability.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib571",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "inequality",
+    "meaning": "ketimpangan",
+    "example": "The lecture focused on inequality.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib572",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "migration",
+    "meaning": "migrasi",
+    "example": "The lecture focused on migration.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib573",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "urbanisation",
+    "meaning": "urbanisasi",
+    "example": "The lecture focused on urbanisation.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib574",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "biodiversity",
+    "meaning": "keanekaragaman hayati",
+    "example": "The lecture focused on biodiversity.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib575",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "conservation",
+    "meaning": "pelestarian",
+    "example": "The lecture focused on conservation.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib576",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "consumption",
+    "meaning": "konsumsi",
+    "example": "The lecture focused on consumption.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib577",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "infrastructure",
+    "meaning": "infrastruktur",
+    "example": "The lecture focused on infrastructure.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib578",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "productivity",
+    "meaning": "produktivitas",
+    "example": "The lecture focused on productivity.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib579",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "inflation",
+    "meaning": "inflasi",
+    "example": "The lecture focused on inflation.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib580",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "accountability",
+    "meaning": "akuntabilitas",
+    "example": "The study highlights the importance of accountability.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib581",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "transparency",
+    "meaning": "keterbukaan",
+    "example": "The study highlights the importance of transparency.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib582",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "resilience",
+    "meaning": "ketangguhan",
+    "example": "The study highlights the importance of resilience.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib583",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "adaptability",
+    "meaning": "kemampuan beradaptasi",
+    "example": "The study highlights the importance of adaptability.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib584",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "accessibility",
+    "meaning": "kemudahan akses",
+    "example": "The study highlights the importance of accessibility.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib585",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "autonomy",
+    "meaning": "otonomi",
+    "example": "The study highlights the importance of autonomy.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib586",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "inclusion",
+    "meaning": "inklusi",
+    "example": "The study highlights the importance of inclusion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib587",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "equity",
+    "meaning": "keadilan sesuai kebutuhan",
+    "example": "The study highlights the importance of equity.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib588",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "diversity",
+    "meaning": "keragaman",
+    "example": "The study highlights the importance of diversity.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib589",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "cooperation",
+    "meaning": "kerja sama",
+    "example": "The study highlights the importance of cooperation.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib590",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "gentrification",
+    "meaning": "perubahan kawasan yang dapat menggusur warga lama",
+    "example": "The article examines the effects of gentrification on local communities.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib591",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "displacement",
+    "meaning": "pemindahan penduduk secara terpaksa",
+    "example": "The article examines the effects of displacement on local communities.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib592",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "segregation",
+    "meaning": "pemisahan antarkelompok",
+    "example": "The article examines the effects of segregation on local communities.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib593",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "marginalisation",
+    "meaning": "peminggiran kelompok",
+    "example": "The article examines the effects of marginalisation on local communities.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib594",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "decentralisation",
+    "meaning": "desentralisasi",
+    "example": "The article examines the effects of decentralisation on local communities.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib595",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "deregulation",
+    "meaning": "pengurangan regulasi",
+    "example": "The article examines the effects of deregulation on local communities.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib596",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "austerity",
+    "meaning": "kebijakan penghematan anggaran",
+    "example": "The article examines the effects of austerity on local communities.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib597",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "deprivation",
+    "meaning": "kekurangan kebutuhan dasar",
+    "example": "The article examines the effects of deprivation on local communities.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib598",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "polarisation",
+    "meaning": "polarisasi",
+    "example": "The article examines the effects of polarisation on local communities.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib599",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "deindustrialisation",
+    "meaning": "penurunan peran sektor industri",
+    "example": "The article examines the effects of deindustrialisation on local communities.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib600",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "receipt",
+    "meaning": "bukti pembayaran",
+    "example": "Could you send me the receipt?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib601",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "invoice",
+    "meaning": "tagihan",
+    "example": "Could you send me the invoice?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib602",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "email address",
+    "meaning": "alamat surel",
+    "example": "Could you send me the email address?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib603",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "contract",
+    "meaning": "kontrak",
+    "example": "Could you send me the contract?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib604",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "schedule",
+    "meaning": "jadwal",
+    "example": "Could you send me the schedule?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib605",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "agenda",
+    "meaning": "agenda",
+    "example": "Could you send me the agenda?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib606",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "presentation",
+    "meaning": "presentasi",
+    "example": "Could you send me the presentation?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib607",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "document",
+    "meaning": "dokumen",
+    "example": "Could you send me the document?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib608",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "link",
+    "meaning": "tautan",
+    "example": "Could you send me the link?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib609",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "invitation",
+    "meaning": "undangan",
+    "example": "Could you send me the invitation?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib610",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "proposal",
+    "meaning": "proposal",
+    "example": "We need to revise the proposal before Friday.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib611",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "budget",
+    "meaning": "anggaran",
+    "example": "We need to revise the budget before Friday.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib612",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "timeline",
+    "meaning": "linimasa",
+    "example": "We need to revise the timeline before Friday.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib613",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "forecast",
+    "meaning": "perkiraan",
+    "example": "We need to revise the forecast before Friday.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib614",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "estimate of costs",
+    "meaning": "estimasi biaya",
+    "example": "We need to revise the estimate of costs before Friday.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib615",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "quotation",
+    "meaning": "penawaran harga",
+    "example": "We need to revise the quotation before Friday.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib616",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "strategy",
+    "meaning": "strategi",
+    "example": "We need to revise the strategy before Friday.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib617",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "policy",
+    "meaning": "kebijakan",
+    "example": "We need to revise the policy before Friday.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib618",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "guidelines",
+    "meaning": "pedoman",
+    "example": "We need to revise the guidelines before Friday.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib619",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "agreement",
+    "meaning": "kesepakatan",
+    "example": "We need to revise the agreement before Friday.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib620",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "recruitment",
+    "meaning": "perekrutan",
+    "example": "We need to discuss recruitment with management.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib621",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "procurement",
+    "meaning": "pengadaan",
+    "example": "We need to discuss procurement with management.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib622",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "outsourcing",
+    "meaning": "alih daya",
+    "example": "We need to discuss outsourcing with management.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib623",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "compliance",
+    "meaning": "kepatuhan",
+    "example": "We need to discuss compliance with management.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib624",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "compensation",
+    "meaning": "imbalan kerja",
+    "example": "We need to discuss compensation with management.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib625",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "profitability",
+    "meaning": "profitabilitas",
+    "example": "We need to discuss profitability with management.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib626",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "scalability",
+    "meaning": "kemampuan untuk diperluas",
+    "example": "We need to discuss scalability with management.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib627",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "retention",
+    "meaning": "retensi",
+    "example": "We need to discuss retention with management.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib628",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "turnover",
+    "meaning": "pergantian karyawan atau omzet tergantung konteks",
+    "example": "We need to discuss turnover with management.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib629",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "restructuring",
+    "meaning": "restrukturisasi",
+    "example": "We need to discuss restructuring with management.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib630",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "arbitration",
+    "meaning": "arbitrase",
+    "example": "The contract includes a clause on arbitration.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib631",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "indemnity",
+    "meaning": "jaminan ganti rugi",
+    "example": "The contract includes a clause on indemnity.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib632",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "liability",
+    "meaning": "tanggung jawab hukum",
+    "example": "The contract includes a clause on liability.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib633",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "confidentiality",
+    "meaning": "kerahasiaan",
+    "example": "The contract includes a clause on confidentiality.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib634",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "termination",
+    "meaning": "pengakhiran kontrak",
+    "example": "The contract includes a clause on termination.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib635",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "exclusivity",
+    "meaning": "hak eksklusif",
+    "example": "The contract includes a clause on exclusivity.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib636",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "severability",
+    "meaning": "keterpisahan ketentuan kontrak",
+    "example": "The contract includes a clause on severability.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib637",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "jurisdiction",
+    "meaning": "yurisdiksi",
+    "example": "The contract includes a clause on jurisdiction.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib638",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "restitution",
+    "meaning": "pengembalian atau pemulihan kerugian",
+    "example": "The contract includes a clause on restitution.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib639",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "remuneration",
+    "meaning": "imbalan atau upah",
+    "example": "The contract includes a clause on remuneration.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib640",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "Could you say that again",
+    "meaning": "bisa katakan sekali lagi",
+    "example": "Could you say that again more slowly?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib641",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "Let me try",
+    "meaning": "biar aku coba",
+    "example": "Let me try to explain it.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib642",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "I'm not familiar with",
+    "meaning": "aku belum kenal dengan",
+    "example": "I'm not familiar with that expression.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib643",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "What do you call",
+    "meaning": "apa sebutan untuk",
+    "example": "What do you call this in English?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib644",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "Here's an example",
+    "meaning": "ini contohnya",
+    "example": "Here's an example from yesterday's lesson.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib645",
+    "level": "B1",
+    "category": "Percakapan",
+    "term": "Do you mean",
+    "meaning": "apa maksudmu",
+    "example": "Do you mean the first option?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib646",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "In other words",
+    "meaning": "dengan kata lain",
+    "example": "In other words, we need a simpler plan.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib647",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "What I'm trying to say is",
+    "meaning": "yang ingin kusampaikan adalah",
+    "example": "What I'm trying to say is that timing matters.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib648",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "Let me rephrase that",
+    "meaning": "biar kusampaikan ulang",
+    "example": "Let me rephrase that. Which part felt difficult?",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib649",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "I can't think of the word",
+    "meaning": "aku lupa kata yang tepat",
+    "example": "I can't think of the word, but it's a tool for cutting paper.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib650",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "I'm not entirely sure",
+    "meaning": "aku belum sepenuhnya yakin",
+    "example": "I'm not entirely sure how it works.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib651",
+    "level": "B2",
+    "category": "Percakapan",
+    "term": "To give you an idea",
+    "meaning": "sebagai gambaran",
+    "example": "To give you an idea, I taught eight classes yesterday.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib652",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "What it comes down to is",
+    "meaning": "intinya adalah",
+    "example": "What it comes down to is whether we have enough time.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib653",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I'd like to add that",
+    "meaning": "aku ingin menambahkan bahwa",
+    "example": "I'd like to add that the course is free.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib654",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I see things differently",
+    "meaning": "aku punya pandangan berbeda",
+    "example": "I see things differently after teaching online.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib655",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "That brings me to",
+    "meaning": "itu mengantarkanku pada",
+    "example": "That brings me to my next point.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib656",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "Let me elaborate",
+    "meaning": "izinkan aku menjelaskan lebih jauh",
+    "example": "Let me elaborate on the second issue.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib657",
+    "level": "C1",
+    "category": "Percakapan",
+    "term": "I have reservations about",
+    "meaning": "aku punya keberatan tentang",
+    "example": "I have reservations about the new schedule.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib658",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "If I may interject",
+    "meaning": "kalau boleh menyela",
+    "example": "If I may interject, there's another option.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib659",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "I stand by what I said",
+    "meaning": "aku tetap berpegang pada ucapanku",
+    "example": "I stand by what I said about the deadline.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib660",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "Let me qualify that",
+    "meaning": "biar kuperjelas batas pernyataan tadi",
+    "example": "Let me qualify that. It works for small groups only.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib661",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "That's beside the point",
+    "meaning": "itu di luar inti persoalan",
+    "example": "That's beside the point. We need to discuss safety.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib662",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "I wouldn't go so far as to say",
+    "meaning": "aku tidak akan sampai mengatakan",
+    "example": "I wouldn't go so far as to say that the trial failed.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib663",
+    "level": "C2",
+    "category": "Percakapan",
+    "term": "I take that back",
+    "meaning": "aku tarik kembali ucapanku",
+    "example": "I take that back. I misread the message.",
+    "kind": "Frasa"
+  },
+  {
+    "id": "lib664",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "improve",
+    "meaning": "memperbaiki",
+    "example": "We need to improve access before the next school year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib665",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "reduce",
+    "meaning": "mengurangi",
+    "example": "We need to reduce waste before the next school year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib666",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "provide",
+    "meaning": "memberikan",
+    "example": "We need to provide support before the next school year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib667",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "increase",
+    "meaning": "menambah",
+    "example": "We need to increase funding before the next school year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib668",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "lower",
+    "meaning": "menurunkan",
+    "example": "We need to lower costs before the next school year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib669",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "create",
+    "meaning": "menciptakan",
+    "example": "We need to create opportunities before the next school year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib670",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "compare",
+    "meaning": "membandingkan",
+    "example": "We need to compare results before the next school year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib671",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "train",
+    "meaning": "melatih",
+    "example": "We need to train teachers before the next school year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib672",
+    "level": "B1",
+    "category": "IELTS",
+    "term": "develop",
+    "meaning": "mengembangkan",
+    "example": "We need to develop skills before the next school year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib673",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "address",
+    "meaning": "mengatasi",
+    "example": "The findings suggest that schools should address inequality.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib674",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "promote",
+    "meaning": "mendorong",
+    "example": "The findings suggest that schools should promote independence.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib675",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "encourage",
+    "meaning": "mendorong",
+    "example": "The findings suggest that schools should encourage participation.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib676",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "measure",
+    "meaning": "mengukur",
+    "example": "The findings suggest that schools should measure progress.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib677",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "close",
+    "meaning": "memperkecil",
+    "example": "The findings suggest that schools should close the gap.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib678",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "adopt",
+    "meaning": "mengadopsi",
+    "example": "The findings suggest that schools should adopt new methods.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib679",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "assess",
+    "meaning": "menilai",
+    "example": "The findings suggest that schools should assess the impact.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib680",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "support",
+    "meaning": "mendukung",
+    "example": "The findings suggest that schools should support lifelong learning.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib681",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "ease",
+    "meaning": "mengurangi",
+    "example": "The proposal could ease traffic congestion over the next decade.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib682",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "protect",
+    "meaning": "melindungi",
+    "example": "The proposal could protect natural resources over the next decade.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib683",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "boost",
+    "meaning": "meningkatkan",
+    "example": "The proposal could boost productivity over the next decade.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib684",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "benefit",
+    "meaning": "menguntungkan",
+    "example": "The proposal could benefit local communities over the next decade.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib685",
+    "level": "B2",
+    "category": "IELTS",
+    "term": "pose",
+    "meaning": "menimbulkan",
+    "example": "The proposal could pose a threat to wildlife over the next decade.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib686",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "establish",
+    "meaning": "memastikan",
+    "example": "Further research is needed to establish causality.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib687",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "challenge",
+    "meaning": "menguji",
+    "example": "Further research is needed to challenge assumptions.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib688",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "identify",
+    "meaning": "mengidentifikasi",
+    "example": "Further research is needed to identify underlying causes.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib689",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "verify",
+    "meaning": "memeriksa",
+    "example": "Further research is needed to verify the findings.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib690",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "evaluate",
+    "meaning": "mengevaluasi",
+    "example": "Further research is needed to evaluate the intervention.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib691",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "determine",
+    "meaning": "menentukan",
+    "example": "Further research is needed to determine the extent of bias.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib692",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "test",
+    "meaning": "menguji",
+    "example": "Further research is needed to test the hypothesis.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib693",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "distinguish",
+    "meaning": "membedakan",
+    "example": "Further research is needed to distinguish correlation from causation.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib694",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "alleviate",
+    "meaning": "meringankan",
+    "example": "The policy aims to alleviate poverty without raising taxes.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib695",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "mitigate",
+    "meaning": "meredam",
+    "example": "The policy aims to mitigate the effects of inflation without raising taxes.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib696",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "foster",
+    "meaning": "memupuk",
+    "example": "The policy aims to foster social cohesion without raising taxes.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib697",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "safeguard",
+    "meaning": "melindungi",
+    "example": "The policy aims to safeguard public health without raising taxes.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib698",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "enhance",
+    "meaning": "meningkatkan",
+    "example": "The policy aims to enhance mobility without raising taxes.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib699",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "curb",
+    "meaning": "mengendalikan",
+    "example": "The policy aims to curb excessive consumption without raising taxes.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib700",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "tackle",
+    "meaning": "menangani",
+    "example": "The policy aims to tackle systemic barriers without raising taxes.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib701",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "broaden",
+    "meaning": "memperluas",
+    "example": "The policy aims to broaden participation without raising taxes.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib702",
+    "level": "C1",
+    "category": "IELTS",
+    "term": "facilitate",
+    "meaning": "memudahkan",
+    "example": "The policy aims to facilitate social integration without raising taxes.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib703",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "substantiate",
+    "meaning": "memperkuat dengan bukti",
+    "example": "The evidence is insufficient to substantiate the claim.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib704",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "refute",
+    "meaning": "membantah",
+    "example": "The evidence is insufficient to refute the allegation.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib705",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "corroborate",
+    "meaning": "menguatkan dengan bukti terpisah",
+    "example": "The evidence is insufficient to corroborate the account.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib706",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "dispel",
+    "meaning": "menghilangkan",
+    "example": "The evidence is insufficient to dispel lingering doubts.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib707",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "overturn",
+    "meaning": "mematahkan",
+    "example": "The evidence is insufficient to overturn the prevailing view.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib708",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "warrant",
+    "meaning": "membenarkan",
+    "example": "The evidence is insufficient to warrant such a conclusion.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib709",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "reconcile",
+    "meaning": "mendamaikan",
+    "example": "The evidence is insufficient to reconcile conflicting accounts.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib710",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "validate",
+    "meaning": "memastikan keabsahan",
+    "example": "The evidence is insufficient to validate the underlying premise.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib711",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "justify",
+    "meaning": "membenarkan",
+    "example": "The evidence is insufficient to justify a blanket ban.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib712",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "exacerbate",
+    "meaning": "memperburuk",
+    "example": "A poorly designed subsidy can exacerbate existing disparities.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib713",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "entrench",
+    "meaning": "mengukuhkan",
+    "example": "A poorly designed subsidy can entrench inequality.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib714",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "undermine",
+    "meaning": "mengikis",
+    "example": "A poorly designed subsidy can undermine public confidence.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib715",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "distort",
+    "meaning": "mendistorsi",
+    "example": "A poorly designed subsidy can distort market incentives.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib716",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "perpetuate",
+    "meaning": "melanggengkan",
+    "example": "A poorly designed subsidy can perpetuate dependence.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib717",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "stifle",
+    "meaning": "menghambat",
+    "example": "A poorly designed subsidy can stifle innovation.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib718",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "erode",
+    "meaning": "menggerus",
+    "example": "A poorly designed subsidy can erode purchasing power.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib719",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "compound",
+    "meaning": "memperparah",
+    "example": "A poorly designed subsidy can compound the problem.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib720",
+    "level": "C2",
+    "category": "IELTS",
+    "term": "disproportionately",
+    "meaning": "secara tidak sebanding",
+    "example": "A poorly designed subsidy can disproportionately affect tenants.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib721",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "send",
+    "meaning": "mengirim",
+    "example": "Could you send an update before lunch?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib722",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "join",
+    "meaning": "bergabung",
+    "example": "Could you join a call before lunch?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib723",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "share",
+    "meaning": "membagikan",
+    "example": "Could you share the link before lunch?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib724",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "confirm",
+    "meaning": "memastikan",
+    "example": "Could you confirm the date before lunch?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib725",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "reply",
+    "meaning": "membalas",
+    "example": "Could you reply to the client before lunch?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib726",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "apply",
+    "meaning": "melamar",
+    "example": "I need to apply for a job this week.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib727",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "prepare",
+    "meaning": "bersiap",
+    "example": "I need to prepare for an interview this week.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib728",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "update",
+    "meaning": "memperbarui",
+    "example": "I need to update my CV this week.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib729",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "finish",
+    "meaning": "menyelesaikan",
+    "example": "I need to finish a project this week.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib730",
+    "level": "B1",
+    "category": "Bisnis",
+    "term": "write",
+    "meaning": "menulis",
+    "example": "I need to write a report this week.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib731",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "clarify",
+    "meaning": "memperjelas",
+    "example": "Let's clarify the requirements before we start development.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib732",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "define",
+    "meaning": "menentukan",
+    "example": "Let's define the scope before we start development.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib733",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "assign",
+    "meaning": "membagi",
+    "example": "Let's assign responsibilities before we start development.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib734",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "estimate",
+    "meaning": "memperkirakan",
+    "example": "Let's estimate the workload before we start development.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib735",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "choose",
+    "meaning": "memilih",
+    "example": "Let's choose a supplier before we start development.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib736",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "resolve",
+    "meaning": "menangani",
+    "example": "In my last role, I helped the team resolve customer complaints.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib737",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "design",
+    "meaning": "merancang",
+    "example": "In my last role, I helped the team design learning materials.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib738",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "track",
+    "meaning": "memantau",
+    "example": "In my last role, I helped the team track performance.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib739",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "automate",
+    "meaning": "mengotomatiskan",
+    "example": "In my last role, I helped the team automate routine tasks.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib740",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "onboard",
+    "meaning": "membimbing anggota baru",
+    "example": "In my last role, I helped the team onboard new hires.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib741",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "manage",
+    "meaning": "mengelola",
+    "example": "In my last role, I helped the team manage client expectations.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib742",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "discuss",
+    "meaning": "membahas",
+    "example": "I'd like to discuss compensation during our next call.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib743",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "negotiate",
+    "meaning": "menegosiasikan",
+    "example": "I'd like to negotiate the terms during our next call.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib744",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "request",
+    "meaning": "meminta",
+    "example": "I'd like to request an extension during our next call.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib745",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "outline",
+    "meaning": "menguraikan",
+    "example": "I'd like to outline the next steps during our next call.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib746",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "ask",
+    "meaning": "meminta",
+    "example": "I'd like to ask for clarification during our next call.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib747",
+    "level": "B2",
+    "category": "Bisnis",
+    "term": "suggest",
+    "meaning": "menyarankan",
+    "example": "I'd like to suggest an alternative during our next call.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib748",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "streamline",
+    "meaning": "menyederhanakan",
+    "example": "My first priority would be to streamline operations.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib749",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "align",
+    "meaning": "menyelaraskan",
+    "example": "My first priority would be to align stakeholder expectations.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib750",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "allocate",
+    "meaning": "mengalokasikan",
+    "example": "My first priority would be to allocate resources.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib751",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "remove",
+    "meaning": "menyingkirkan",
+    "example": "My first priority would be to remove bottlenecks.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib752",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "quantify",
+    "meaning": "mengukur secara numerik",
+    "example": "My first priority would be to quantify the benefits.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib753",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "secure",
+    "meaning": "mendapat",
+    "example": "My first priority would be to secure approval.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib754",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "delegate",
+    "meaning": "mendelegasikan",
+    "example": "My first priority would be to delegate effectively.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib755",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "generate",
+    "meaning": "menghasilkan",
+    "example": "The new strategy could generate recurring revenue within a year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib756",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "strengthen",
+    "meaning": "memperkuat",
+    "example": "The new strategy could strengthen our market position within a year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib757",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "expand",
+    "meaning": "memperluas",
+    "example": "The new strategy could expand our customer base within a year.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib758",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "specify",
+    "meaning": "merinci",
+    "example": "Before signing, we should specify deliverables.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib759",
+    "level": "C1",
+    "category": "Bisnis",
+    "term": "obtain",
+    "meaning": "memperoleh",
+    "example": "Before signing, we should obtain written consent.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib760",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "scrutinise",
+    "meaning": "menelaah secara cermat",
+    "example": "The board asked us to scrutinise the projections.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib761",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "reassess",
+    "meaning": "menilai ulang",
+    "example": "The board asked us to reassess our exposure.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib762",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "rectify",
+    "meaning": "membetulkan",
+    "example": "The board asked us to rectify the discrepancy.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib763",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "preempt",
+    "meaning": "mengantisipasi",
+    "example": "The board asked us to preempt potential objections.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib764",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "devise",
+    "meaning": "merancang",
+    "example": "The board asked us to devise a contingency plan.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib765",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "disclose",
+    "meaning": "mengungkapkan",
+    "example": "The board asked us to disclose any conflicts of interest.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib766",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "articulate",
+    "meaning": "mengutarakan dengan jelas",
+    "example": "The board asked us to articulate the rationale.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib767",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "avert",
+    "meaning": "mencegah",
+    "example": "The mediator helped both parties avert a dispute.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib768",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "renegotiate",
+    "meaning": "merundingkan ulang",
+    "example": "The mediator helped both parties renegotiate the agreement.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib769",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "arrive",
+    "meaning": "sampai",
+    "example": "The mediator helped both parties arrive at a consensus.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib770",
+    "level": "C2",
+    "category": "Bisnis",
+    "term": "preserve",
+    "meaning": "menjaga",
+    "example": "The mediator helped both parties preserve goodwill.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib771",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "explain",
+    "meaning": "menjelaskan",
+    "example": "Can you explain your answer for the class?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib772",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "repeat",
+    "meaning": "mengulang",
+    "example": "Can you repeat the sentence for the class?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib773",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "draw",
+    "meaning": "menggambar",
+    "example": "Can you draw a picture for the class?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib774",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "show",
+    "meaning": "menunjukkan",
+    "example": "Can you show your work for the class?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib775",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "describe",
+    "meaning": "menjelaskan",
+    "example": "Can you describe the problem for the class?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib776",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "open",
+    "meaning": "membuka",
+    "example": "Can you open the file for the class?",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib777",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "try",
+    "meaning": "mencoba",
+    "example": "Let's try again together.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib778",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "solve",
+    "meaning": "memecahkan",
+    "example": "Let's solve the puzzle together.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib779",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "practise",
+    "meaning": "berlatih",
+    "example": "Let's practise speaking together.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib780",
+    "level": "B1",
+    "category": "Mengajar",
+    "term": "build",
+    "meaning": "membuat",
+    "example": "Let's build a game together.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib781",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "predict",
+    "meaning": "memprediksi",
+    "example": "Before you run the code, try to predict the output.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib782",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "trace",
+    "meaning": "menelusuri",
+    "example": "Before you run the code, try to trace the loop.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib783",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "simplify",
+    "meaning": "menyederhanakan",
+    "example": "Before you run the code, try to simplify the expression.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib784",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "introduce",
+    "meaning": "memperkenalkan",
+    "example": "I use short quizzes to introduce a topic.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib785",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "monitor",
+    "meaning": "memantau",
+    "example": "I use short quizzes to monitor participation.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib786",
+    "level": "B2",
+    "category": "Mengajar",
+    "term": "reinforce",
+    "meaning": "memperkuat",
+    "example": "I use short quizzes to reinforce vocabulary.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib787",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "scaffold",
+    "meaning": "menopang proses belajar secara bertahap",
+    "example": "As a learning designer, I aim to scaffold learning.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib788",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "adapt",
+    "meaning": "menyesuaikan",
+    "example": "As a learning designer, I aim to adapt instruction.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib789",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "differentiate",
+    "meaning": "membedakan",
+    "example": "As a learning designer, I aim to differentiate tasks.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib790",
+    "level": "C1",
+    "category": "Mengajar",
+    "term": "activate",
+    "meaning": "mengaktifkan",
+    "example": "As a learning designer, I aim to activate prior knowledge.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib791",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "disentangle",
+    "meaning": "mengurai dan memisahkan",
+    "example": "The research team set out to disentangle the effects of tutoring and practice.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib792",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "elicit",
+    "meaning": "menggali",
+    "example": "The research team set out to elicit prior conceptions.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib793",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "pinpoint",
+    "meaning": "menentukan secara tepat",
+    "example": "The research team set out to pinpoint misconceptions.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib794",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "gauge",
+    "meaning": "menaksir",
+    "example": "The research team set out to gauge conceptual understanding.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib795",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "isolate",
+    "meaning": "mengisolasi",
+    "example": "The research team set out to isolate the effect of feedback.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib796",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "examine",
+    "meaning": "mengkaji",
+    "example": "The research team set out to examine transfer across contexts.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib797",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "triangulate",
+    "meaning": "memeriksa silang beberapa sumber",
+    "example": "The research team set out to triangulate the findings.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib798",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "operationalise",
+    "meaning": "membuat konsep dapat diukur",
+    "example": "The research team set out to operationalise the concept.",
+    "kind": "Kata"
+  },
+  {
+    "id": "lib799",
+    "level": "C2",
+    "category": "Mengajar",
+    "term": "discern",
+    "meaning": "mengenali",
+    "example": "The research team set out to discern subtle patterns.",
+    "kind": "Kata"
+  }
+]

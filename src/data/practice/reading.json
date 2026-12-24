@@ -1,0 +1,2623 @@
+[
+  {
+    "id": "r-medium",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "The changing role of public libraries",
+    "minutes": 15,
+    "description": "Academic passage · True/False/Not Given, completion and multiple choice.",
+    "passage": [
+      [
+        "A",
+        "Public libraries have traditionally been associated with the lending of books. In many towns, however, their function has expanded considerably. Libraries now provide access to computers, quiet workspaces and practical workshops. This shift has been driven partly by demand from people who lack reliable internet connections at home."
+      ],
+      [
+        "B",
+        "A pilot project in the fictional coastal town of Norchester introduced weekly digital skills sessions in 2024. The sessions were free and covered basic email, online forms and video calls. Instead of employing additional specialists, the library trained existing staff and recruited volunteers from a local college. The project initially targeted older residents, but attendance records showed that younger jobseekers also benefited."
+      ],
+      [
+        "C",
+        "The organisers assessed the project through attendance figures and interviews rather than formal examinations. Most participants reported feeling more confident using online services. However, the evaluation could not establish whether their employment prospects had improved. A follow-up study would be needed to measure that outcome."
+      ],
+      [
+        "D",
+        "The project also highlighted a practical problem. Several residents could not attend during normal working hours, so the library introduced two evening sessions each month. The response was positive, yet the organisers warned that longer opening hours would require a stable source of funding. They argued that libraries should expand gradually in response to local needs, rather than offer identical services in every community."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Public libraries have always provided digital skills workshops.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "A says libraries were traditionally associated with lending and have expanded; 'always' contradicts the described change."
+      },
+      {
+        "prompt": "People without reliable home internet contributed to demand for new library services.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "Evidence & paraphrase",
+        "explain": "A explicitly identifies this demand."
+      },
+      {
+        "prompt": "The Norchester programme charged a small registration fee.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "B says the sessions were free."
+      },
+      {
+        "prompt": "The project received funding from the national government.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "No source of funding is identified."
+      },
+      {
+        "prompt": "What group was originally the main audience? Write NO MORE THAN TWO WORDS.",
+        "options": null,
+        "answer": ["older residents"],
+        "topic": "Sentence completion",
+        "explain": "B states the project initially targeted older residents."
+      },
+      {
+        "prompt": "What did the evaluation fail to establish?",
+        "options": [
+          "Whether attendance increased",
+          "Whether volunteers were trained",
+          "Whether employment prospects improved",
+          "Whether people gained confidence"
+        ],
+        "answer": ["Whether employment prospects improved"],
+        "topic": "Evidence & paraphrase",
+        "explain": "C distinguishes reported confidence from unmeasured employment outcomes."
+      },
+      {
+        "prompt": "How many evening sessions were introduced each month? Write ONE WORD OR A NUMBER.",
+        "options": null,
+        "answer": ["two", "2"],
+        "topic": "Detail & numbers",
+        "explain": "D specifies two sessions each month."
+      },
+      {
+        "prompt": "Which paragraph discusses how the programme was evaluated?",
+        "options": ["A", "B", "C", "D"],
+        "answer": ["C"],
+        "topic": "Matching information",
+        "explain": "Paragraph C mentions attendance figures, interviews and the limits of the assessment."
+      },
+      {
+        "prompt": "What is the author's overall recommendation?",
+        "options": [
+          "Replace traditional lending entirely",
+          "Offer identical services everywhere",
+          "Expand services gradually according to local needs",
+          "Make all library services available at night"
+        ],
+        "answer": ["Expand services gradually according to local needs"],
+        "topic": "Main idea",
+        "explain": "The final sentence makes this recommendation explicit."
+      }
+    ]
+  },
+  {
+    "id": "r-hard",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Why urban cooling is more complicated than planting trees",
+    "minutes": 20,
+    "description": "Academic passage · inference, headings, claims and summary completion.",
+    "passage": [
+      [
+        "A",
+        "Cities often experience higher temperatures than their rural surroundings. The phenomenon, commonly described as the urban heat island, is partly attributable to surfaces that absorb and later release solar energy. In response, tree-planting initiatives have become a familiar component of urban climate policy. Yet an increasing number of researchers argue that the number of trees planted is an inadequate measure of a programme's success."
+      ],
+      [
+        "B",
+        "Trees reduce heat in two principal ways: their canopies shade surfaces, while water released through leaves can cool the surrounding air. The relative contribution of these processes varies with climate, species and soil conditions. A tree that thrives in a temperate city may struggle in a region with prolonged dry periods. Moreover, irrigation can place additional pressure on water supplies precisely when demand is highest. Some urban designers therefore select species for survival and shade before considering their potential cooling effect."
+      ],
+      [
+        "C",
+        "The distribution of cooling benefits is equally important. A municipal authority might report an impressive city-wide increase in canopy cover while planting most new trees in parks that were already well shaded. Residents on densely built streets would receive relatively little relief. Researchers have proposed mapping heat exposure against measures of vulnerability, such as age and access to cooling facilities, to identify priority locations. This approach treats cooling as a question of distribution as well as total environmental benefit."
+      ],
+      [
+        "D",
+        "Measurement itself introduces another complication. Satellite instruments estimate surface temperature, whereas residents experience a combination of air temperature, humidity, wind and radiation. A shaded road may appear considerably cooler in satellite data without producing an equally large reduction in air temperature. Conversely, the shade provided by a tree can make walking more comfortable even when the thermometer records only a modest change. Evaluations based on a single indicator may consequently overlook important benefits or exaggerate others."
+      ],
+      [
+        "E",
+        "None of these findings undermines the value of trees. Rather, they suggest that urban cooling is most effective when vegetation is combined with other measures, including reflective materials and shaded pedestrian routes. Strategies also need long-term maintenance budgets: the performance of a young tree is unlikely to resemble that of a mature one. Success should therefore be defined by measurable improvements in human exposure to heat, supported by multiple indicators collected over time."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which heading best describes paragraph B?",
+        "options": [
+          "The importance of economic growth",
+          "Biological cooling and constraints",
+          "The limits of satellite imagery",
+          "The history of city planning"
+        ],
+        "answer": ["Biological cooling and constraints"],
+        "topic": "Matching headings",
+        "explain": "B describes shade and evaporation, then discusses climate and irrigation constraints."
+      },
+      {
+        "prompt": "Which paragraph addresses unequal access to the benefits of trees?",
+        "options": ["A", "B", "C", "D", "E"],
+        "answer": ["C"],
+        "topic": "Matching information",
+        "explain": "C contrasts city-wide canopy gains with vulnerable residents receiving little relief."
+      },
+      {
+        "prompt": "Researchers agree that planting more trees alone guarantees success.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "A explicitly questions tree counts as adequate measures and E advocates combined measures."
+      },
+      {
+        "prompt": "The passage gives the percentage of urban heat caused by road surfaces.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "A mentions heat-absorbing surfaces but gives no percentage."
+      },
+      {
+        "prompt": "The passage suggests that satellite temperature data and human thermal experience are interchangeable.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "Evidence & paraphrase",
+        "explain": "D distinguishes surface temperature from several factors affecting personal experience."
+      },
+      {
+        "prompt": "Complete the summary: Researchers suggest mapping heat exposure against indicators of ___. Write ONE WORD.",
+        "options": null,
+        "answer": ["vulnerability"],
+        "topic": "Summary completion",
+        "explain": "C explicitly says 'measures of vulnerability'."
+      },
+      {
+        "prompt": "Why might shade make walking more comfortable without a large change in air temperature?",
+        "options": [
+          "It alters radiant heat exposure",
+          "It increases the satellite temperature",
+          "It changes the age of the trees",
+          "It eliminates the need for irrigation"
+        ],
+        "answer": ["It alters radiant heat exposure"],
+        "topic": "Inference",
+        "explain": "D notes radiation is part of human experience, and shade improves comfort despite a modest thermometer change."
+      },
+      {
+        "prompt": "What does the author imply about evaluating a newly planted tree?",
+        "options": [
+          "No evaluation is possible",
+          "Short-term results may misrepresent eventual performance",
+          "The tree must be replaced immediately",
+          "Only water consumption should be recorded"
+        ],
+        "answer": ["Short-term results may misrepresent eventual performance"],
+        "topic": "Inference",
+        "explain": "E says young and mature trees differ and advocates collecting indicators over time."
+      },
+      {
+        "prompt": "What is the main argument?",
+        "options": [
+          "Satellite data are unreliable in every context",
+          "Replacing all trees with reflective materials is preferable",
+          "Cooling programmes should assess real exposure and distribution using multiple measures",
+          "All cities should adopt the same planting target"
+        ],
+        "answer": [
+          "Cooling programmes should assess real exposure and distribution using multiple measures"
+        ],
+        "topic": "Main idea",
+        "explain": "C–E link distribution, multiple indicators and human exposure."
+      }
+    ]
+  },
+  {
+    "id": "r-water",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "Recovering water in dry cities",
+    "minutes": 20,
+    "description": "Original academic passage · IELTS-style mixed question types",
+    "passage": [
+      [
+        "A",
+        "Urban water systems traditionally transport rainwater away from buildings as rapidly as possible. This approach protects roads and foundations, but it also means that water which might otherwise be useful is lost. Cities experiencing longer dry periods have begun to reconsider the design of their drainage networks. A frequently proposed alternative is to collect rainfall close to where it lands, through gardens, tanks and permeable surfaces."
+      ],
+      [
+        "B",
+        "At the fictional city of Harven, planners tested two approaches in adjacent neighbourhoods. One used household storage tanks connected to roof gutters; the other replaced segments of pavement with porous materials. Tanks reduced pressure on treated water supplies when residents used the stored rain for gardens. The permeable pavement, by contrast, primarily reduced surface flooding during short storms. The project did not attempt to establish which intervention was cheaper over its whole life."
+      ],
+      [
+        "C",
+        "The researchers found that weather conditions alone did not explain performance. Some residents neglected to empty their tanks before major storms, leaving little space for incoming rainfall. Others reported that maintaining connections and filters required more time than anticipated. Officials subsequently distributed a simple maintenance schedule and offered demonstrations at community centres. They did not make attendance compulsory."
+      ],
+      [
+        "D",
+        "Monitoring also exposed an important gap in information. While meters recorded how much water entered tanks, they did not show whether households substituted rainwater for treated supplies or simply increased their garden watering. Researchers therefore added interviews to the next evaluation. Their aim was to understand behaviour alongside technical performance rather than assume that capacity was equivalent to conservation."
+      ],
+      [
+        "E",
+        "Although the trial produced encouraging results, city officials advised against applying a single design everywhere. Sites with contaminated soil may be unsuitable for infiltration and buildings with small roofs may not collect enough water to justify large tanks. A neighbourhood assessment should precede investment. The long-term aim is not merely to install equipment but to reduce vulnerability to both flood events and water shortages."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Rainwater was historically removed quickly from urban buildings.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "A describes rapid drainage as the traditional approach."
+      },
+      {
+        "prompt": "Harven's trial found that tanks were cheaper than permeable pavement over their lifetime.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "B explicitly says full-life costs were not established."
+      },
+      {
+        "prompt": "The porous pavement was mainly used to reduce surface flooding.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "Evidence & paraphrase",
+        "explain": "B contrasts pavement's storm role with tanks' water supply role."
+      },
+      {
+        "prompt": "Attendance at maintenance demonstrations was obligatory.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "C states that attendance was not compulsory."
+      },
+      {
+        "prompt": "Which paragraph describes a measurement limitation?",
+        "options": ["A", "B", "C", "D", "E"],
+        "answer": ["D"],
+        "topic": "Matching information",
+        "explain": "D explains that meters cannot distinguish how rainwater was used."
+      },
+      {
+        "prompt": "Which paragraph identifies limits related to soil and roof size?",
+        "options": ["A", "B", "C", "D", "E"],
+        "answer": ["E"],
+        "topic": "Matching information",
+        "explain": "E identifies site-specific conditions."
+      },
+      {
+        "prompt": "The tanks were connected to ___. Write NO MORE THAN TWO WORDS.",
+        "options": null,
+        "answer": ["roof gutters"],
+        "topic": "Sentence completion",
+        "explain": "B identifies roof gutters."
+      },
+      {
+        "prompt": "To understand household behaviour the evaluators added ___. ONE WORD.",
+        "options": null,
+        "answer": ["interviews"],
+        "topic": "Summary completion",
+        "explain": "D says interviews were added."
+      },
+      {
+        "prompt": "What problem did residents encounter?",
+        "options": [
+          "They had no access to demonstrations",
+          "The tanks could not collect rainfall",
+          "Maintenance took more time than expected",
+          "All tanks leaked"
+        ],
+        "answer": ["Maintenance took more time than expected"],
+        "topic": "Specific detail",
+        "explain": "C reports unexpected maintenance time."
+      },
+      {
+        "prompt": "What is the central recommendation?",
+        "options": [
+          "Use only household tanks",
+          "Install the same equipment throughout cities",
+          "Evaluate each neighbourhood before selecting methods",
+          "Measure conservation exclusively by tank capacity"
+        ],
+        "answer": ["Evaluate each neighbourhood before selecting methods"],
+        "topic": "Main idea",
+        "explain": "E advocates neighbourhood assessment."
+      }
+    ]
+  },
+  {
+    "id": "r-memory",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Why retrieval changes what learners remember",
+    "minutes": 20,
+    "description": "Original academic passage · IELTS-style mixed question types",
+    "passage": [
+      [
+        "A",
+        "When studying unfamiliar material, learners frequently judge their progress by how easily they can recognise a concept in their notes. Recognition can be misleading, however: an explanation which appears familiar when displayed may be difficult to reproduce without assistance. Psychologists distinguish between the sense of fluency during study and the ability to retrieve information later. The distinction matters when deciding which learning activities are worth repeating."
+      ],
+      [
+        "B",
+        "In a hypothetical experiment, two groups studied short explanations of scientific processes. One group reread the explanations three times, while the other attempted to reconstruct them from memory after an initial reading. Both groups spent the same amount of time on the task. On an immediate recognition test, the rereading group performed slightly better. A week later, the retrieval group produced more complete explanations without notes. The experiment was designed to separate immediate familiarity from delayed access."
+      ],
+      [
+        "C",
+        "Not every attempt to retrieve knowledge necessarily improves understanding. When learners recall incorrect details and receive no corrective information, mistakes can persist. For this reason, some teachers combine low-stakes quizzes with explanations which show why each alternative is inaccurate. The aim is not to eliminate mistakes during practice, but to ensure they become opportunities to revise a mental representation rather than reinforce it."
+      ],
+      [
+        "D",
+        "Spacing introduces another complication. A question answered successfully several times in a single sitting may feel mastered. Reintroducing it after other topics have intervened can be more challenging, but difficulty should not automatically be interpreted as evidence of declining competence. A well-designed schedule increases the interval between reviews when retrieval is successful and shortens it when errors reveal incomplete understanding."
+      ],
+      [
+        "E",
+        "There are nevertheless limits to the analogy between remembering facts and developing complex skills. An essay cannot be mastered simply by recalling a list of grammatical rules. Learners need to apply rules while also selecting relevant evidence and organising ideas. Retrieval remains useful when integrated with realistic tasks, for example recalling common sentence errors during revision. Assessments should therefore examine transfer to unfamiliar contexts, not only repetition of previously practised questions."
+      ],
+      [
+        "F",
+        "An important implication concerns the way progress is reported. A dashboard that rewards completed pages or repeated correct responses may encourage convenient activities rather than robust learning. Better indicators include delayed performance and the ability to explain reasoning. None provides a complete picture alone, but together they help learners decide what to practise next."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which heading best fits paragraph A?",
+        "options": [
+          "Familiarity versus access",
+          "The cost of forgetting",
+          "The history of recognition",
+          "The value of speed"
+        ],
+        "answer": ["Familiarity versus access"],
+        "topic": "Matching headings",
+        "explain": "A distinguishes recognition from later retrieval."
+      },
+      {
+        "prompt": "Which heading best fits paragraph C?",
+        "options": [
+          "Examinations in schools",
+          "Feedback as a correction mechanism",
+          "Why errors must be eliminated",
+          "The failure of memory"
+        ],
+        "answer": ["Feedback as a correction mechanism"],
+        "topic": "Matching headings",
+        "explain": "C focuses on corrective explanations."
+      },
+      {
+        "prompt": "Which heading best fits paragraph E?",
+        "options": [
+          "Grammar lists alone",
+          "The limits of applying memory research to complex skills",
+          "Writing faster through memorisation",
+          "Assessment without transfer"
+        ],
+        "answer": ["The limits of applying memory research to complex skills"],
+        "topic": "Matching headings",
+        "explain": "E distinguishes recalling rules from applying them."
+      },
+      {
+        "prompt": "Which group performed better on immediate recognition?",
+        "options": ["Retrieval group", "Rereading group", "Both equally", "Not stated"],
+        "answer": ["Rereading group"],
+        "topic": "Evidence & paraphrase",
+        "explain": "B explicitly states a slight advantage for rereading."
+      },
+      {
+        "prompt": "The groups spent different amounts of time studying.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "B says their time was equal."
+      },
+      {
+        "prompt": "The experiment included an assessment one month later.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "Only immediate and one-week results are specified."
+      },
+      {
+        "prompt": "The author argues that every retrieval attempt improves understanding.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "C explains that incorrect retrieval without feedback can persist."
+      },
+      {
+        "prompt": "The schedule should shorten intervals when what occurs? ONE WORD.",
+        "options": null,
+        "answer": ["errors"],
+        "topic": "Summary completion",
+        "explain": "D: shorten intervals when errors reveal incomplete understanding."
+      },
+      {
+        "prompt": "Which paragraph mentions indicators that might reward convenient activities?",
+        "options": ["A", "B", "C", "D", "E", "F"],
+        "answer": ["F"],
+        "topic": "Matching information",
+        "explain": "F discusses dashboard incentives."
+      },
+      {
+        "prompt": "What does the author imply about essay writing?",
+        "options": [
+          "Recall of grammar rules is enough",
+          "Feedback is unrelated to writing",
+          "Application in unfamiliar tasks matters",
+          "Essay practice should be postponed until facts are mastered"
+        ],
+        "answer": ["Application in unfamiliar tasks matters"],
+        "topic": "Inference",
+        "explain": "E emphasizes transfer to unfamiliar contexts."
+      },
+      {
+        "prompt": "Delayed performance and the ability to explain ___ are proposed indicators. ONE WORD.",
+        "options": null,
+        "answer": ["reasoning"],
+        "topic": "Sentence completion",
+        "explain": "F names these two indicators."
+      },
+      {
+        "prompt": "What is the overall purpose?",
+        "options": [
+          "To advocate rereading exclusively",
+          "To explore when retrieval supports durable and transferable learning",
+          "To promote a single scoring system",
+          "To show that forgetting is always beneficial"
+        ],
+        "answer": ["To explore when retrieval supports durable and transferable learning"],
+        "topic": "Main idea",
+        "explain": "The passage explains benefits, conditions and limitations."
+      }
+    ]
+  },
+  {
+    "id": "r-noise",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Measuring the value of quiet streets",
+    "minutes": 20,
+    "description": "Original academic passage · IELTS-style mixed question types",
+    "passage": [
+      [
+        "A",
+        "Transportation planning commonly evaluates changes by measuring travel times, vehicle flows and collision rates. Noise, although increasingly recognised as an environmental concern, is less readily incorporated into such analyses. A reduction in average sound levels may be significant for residents even when overall travel time remains unchanged. Conversely, a measure described as successful by transport models may increase disturbance on streets previously considered quiet."
+      ],
+      [
+        "B",
+        "In a fictional municipal experiment, a district introduced a low-speed zone alongside a redesign of two main intersections. The average noise level recorded near the intersections fell during the daytime, but measurements taken after midnight remained largely unchanged. The investigators attributed the latter result to a small number of delivery vehicles rather than a steady flow of traffic. They cautioned that daytime averages could conceal sleep-disrupting peaks."
+      ],
+      [
+        "C",
+        "Noise perception is also shaped by expectations and the character of sounds. A regular background hum may be perceived differently from an unpredictable series of loud events, even when instruments produce the same average reading. Researchers used short questionnaires to complement measurements, asking residents about their ability to concentrate, hold conversations and rest. These surveys were not intended to replace acoustic data."
+      ],
+      [
+        "D",
+        "One difficulty emerged when the authority proposed extending the zone. Drivers who avoided redesigned intersections diverted to smaller residential roads. Residents there reported an increase in disturbance despite a decrease in district-wide average levels. The planners responded by examining the distribution of exposure rather than relying solely on the overall reduction. The results suggested that noise policy should account for where burdens are transferred."
+      ],
+      [
+        "E",
+        "Assessing benefits over a longer period requires particular care. People may change habits after road designs change, and businesses may adjust delivery schedules. These behavioural responses can either amplify or undermine initial effects. The authors recommend repeating measurements over several seasons and at multiple times of day. They also emphasise collecting feedback from people unable to attend public meetings."
+      ],
+      [
+        "F",
+        "The point is not that transport efficiency should cease to matter, but that quiet should be treated as one dimension of urban quality. Policy choices involve trade-offs, and a comprehensive evaluation makes those trade-offs visible. A programme that reports improvements without identifying which groups experience them risks concealing unequal outcomes."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which paragraph describes delivery activity at night?",
+        "options": ["A", "B", "C", "D", "E", "F"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "B attributes unchanged night noise to delivery vehicles."
+      },
+      {
+        "prompt": "Which paragraph explains redistribution of disturbance?",
+        "options": ["A", "B", "C", "D", "E", "F"],
+        "answer": ["D"],
+        "topic": "Matching information",
+        "explain": "D describes traffic diverted to residential roads."
+      },
+      {
+        "prompt": "Which heading fits paragraph C?",
+        "options": [
+          "The economic cost of delivery",
+          "Subjective experience of sound",
+          "Measuring road capacity",
+          "The benefits of speed"
+        ],
+        "answer": ["Subjective experience of sound"],
+        "topic": "Matching headings",
+        "explain": "C explains perception and questionnaires."
+      },
+      {
+        "prompt": "The experiment measured a decrease in daytime noise near the intersections.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "Evidence & paraphrase",
+        "explain": "B states daytime levels fell."
+      },
+      {
+        "prompt": "Night-time noise fell by the same amount as daytime noise.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "B says midnight measurements were largely unchanged."
+      },
+      {
+        "prompt": "The investigators interviewed every resident in the district.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "C describes questionnaires, not comprehensive participation."
+      },
+      {
+        "prompt": "The questionnaires were designed to replace acoustic measurements.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "C explicitly says they were not."
+      },
+      {
+        "prompt": "Drivers avoiding intersections travelled along smaller ___. NO MORE THAN TWO WORDS.",
+        "options": null,
+        "answer": ["residential roads"],
+        "topic": "Summary completion",
+        "explain": "D names residential roads."
+      },
+      {
+        "prompt": "The authors advise repeating measurements across several ___. ONE WORD.",
+        "options": null,
+        "answer": ["seasons"],
+        "topic": "Sentence completion",
+        "explain": "E recommends several seasons."
+      },
+      {
+        "prompt": "What problem can district-wide averages conceal?",
+        "options": [
+          "The existence of road signs",
+          "Noise burdens transferred between streets",
+          "The number of intersections",
+          "All effects on vehicle speeds"
+        ],
+        "answer": ["Noise burdens transferred between streets"],
+        "topic": "Inference",
+        "explain": "D contrasts overall improvement with local harm."
+      },
+      {
+        "prompt": "The final paragraph suggests that quiet should be treated as:",
+        "options": [
+          "The only aim of planning",
+          "Unrelated to traffic policy",
+          "One component of urban quality",
+          "Impossible to measure"
+        ],
+        "answer": ["One component of urban quality"],
+        "topic": "Main idea",
+        "explain": "F proposes a multidimensional assessment."
+      },
+      {
+        "prompt": "Why should feedback include people not attending public meetings?",
+        "options": [
+          "They can provide otherwise missing perspectives",
+          "They have better acoustic instruments",
+          "They always oppose policy",
+          "Their views should replace measurements"
+        ],
+        "answer": ["They can provide otherwise missing perspectives"],
+        "topic": "Inference",
+        "explain": "E emphasises additional perspectives, not replacing measurements."
+      }
+    ]
+  },
+  {
+    "id": "v2-r-bike",
+    "skill": "Reading",
+    "level": "Easy",
+    "title": "A town bicycle library",
+    "minutes": 10,
+    "description": "Original academic mini-passage · evidence, paraphrase, completion",
+    "passage": [
+      [
+        "A",
+        "A town library began lending bicycles in May. Residents can borrow a bicycle for two days without paying. The library asks everyone to return it before closing time."
+      ],
+      [
+        "B",
+        "The project was designed for people who do not own bicycles. Volunteers check brakes and tyres each morning. The library hopes the scheme will help people travel locally, but it has not yet measured changes in traffic."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The scheme began in May.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "A states May."
+      },
+      {
+        "prompt": "Borrowers must pay a fee.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "A says without paying."
+      },
+      {
+        "prompt": "The library has twenty bicycles.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "No number of bicycles is supplied."
+      },
+      {
+        "prompt": "Who checks the brakes? ONE WORD.",
+        "options": null,
+        "answer": ["volunteers"],
+        "topic": "Evidence & paraphrase",
+        "explain": "B identifies volunteers."
+      },
+      {
+        "prompt": "What has not been measured?",
+        "options": ["Local traffic changes", "Opening hours", "Tyre pressure"],
+        "answer": ["Local traffic changes"],
+        "topic": "Evidence & paraphrase",
+        "explain": "B states traffic changes have not been measured."
+      }
+    ]
+  },
+  {
+    "id": "v2-r-garden",
+    "skill": "Reading",
+    "level": "Easy",
+    "title": "A school garden",
+    "minutes": 10,
+    "description": "Original academic mini-passage · evidence, paraphrase, completion",
+    "passage": [
+      [
+        "A",
+        "A primary school converted an unused courtyard into a garden. Classes visit once a week to observe plants and record changes. Teachers use the garden for science lessons rather than as a source of school lunches."
+      ],
+      [
+        "B",
+        "During dry weather, pupils water the plants before class. A local gardener offers advice once a month. The school plans to add a small greenhouse next year if it receives enough funding."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The garden replaced a classroom.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "A says an unused courtyard."
+      },
+      {
+        "prompt": "Classes visit weekly.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "Evidence & paraphrase",
+        "explain": "Once a week means weekly."
+      },
+      {
+        "prompt": "The greenhouse has already been built.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "B says it is planned for next year."
+      },
+      {
+        "prompt": "The project cost $5,000.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "No cost is mentioned."
+      },
+      {
+        "prompt": "Who offers advice? ONE WORD.",
+        "options": null,
+        "answer": ["gardener"],
+        "topic": "Evidence & paraphrase",
+        "explain": "B says a local gardener."
+      }
+    ]
+  },
+  {
+    "id": "v2-r-cool",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "Cooling a city street",
+    "minutes": 10,
+    "description": "Original academic mini-passage · evidence, paraphrase, completion",
+    "passage": [
+      [
+        "A",
+        "Urban trees can shade pavements and cool surrounding air through evaporation. Yet their effect depends on species, canopy size, water availability and street geometry. In a fictional study, researchers compared three streets with similar traffic but different levels of tree cover."
+      ],
+      [
+        "B",
+        "Temperatures were recorded at six locations per street every afternoon over four weeks. The most shaded street had lower pavement temperatures, although differences in air temperature were smaller. Because the observations occurred only in summer, the group could not examine effects in winter."
+      ],
+      [
+        "C",
+        "The researchers urged planners to combine trees with other adaptations, such as reflective surfaces and shaded bus stops. They warned that planting a single species could increase vulnerability to disease."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The study controlled traffic by choosing similar streets.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "Evidence & paraphrase",
+        "explain": "A explicitly says similar traffic."
+      },
+      {
+        "prompt": "Air temperature differences exceeded pavement temperature differences.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "B says differences in air temperature were smaller."
+      },
+      {
+        "prompt": "The trees were watered daily.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "Water availability is mentioned but no schedule."
+      },
+      {
+        "prompt": "Which paragraph discusses limits of the observation period?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "B explains the seasonal restriction."
+      },
+      {
+        "prompt": "What could increase vulnerability to disease?",
+        "options": ["A single tree species", "Reflective surfaces", "Shaded bus stops"],
+        "answer": ["A single tree species"],
+        "topic": "Evidence & paraphrase",
+        "explain": "C states this risk."
+      },
+      {
+        "prompt": "What is the main conclusion?",
+        "options": [
+          "Trees work in every street equally.",
+          "Cooling needs context and multiple measures.",
+          "Trees are ineffective."
+        ],
+        "answer": ["Cooling needs context and multiple measures."],
+        "topic": "Main idea",
+        "explain": "A and C emphasise conditions and combined adaptations."
+      }
+    ]
+  },
+  {
+    "id": "v2-r-archive",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "Preserving local voices",
+    "minutes": 10,
+    "description": "Original academic mini-passage · evidence, paraphrase, completion",
+    "passage": [
+      [
+        "A",
+        "A regional archive began recording interviews with retired craftspeople. Unlike earlier collections, which concentrated on finished products, the new project documented decisions made during production. The team believed that practical knowledge was often absent from written records."
+      ],
+      [
+        "B",
+        "Participants approved transcripts before publication and could remove sections they considered private. Although the edited versions were easier to search, historians were concerned that some hesitations and changes of mind might disappear from the record."
+      ],
+      [
+        "C",
+        "The archive released the edited transcripts online while keeping the audio under restricted access. The approach was intended to balance public usefulness, consent and historical detail rather than maximise the number of publicly available files."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Earlier collections focused on production decisions.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "A says finished products."
+      },
+      {
+        "prompt": "Participants could remove private sections.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "Evidence & paraphrase",
+        "explain": "B states that they could."
+      },
+      {
+        "prompt": "The recordings were all made in a studio.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "No venue is identified."
+      },
+      {
+        "prompt": "Which paragraph mentions a possible loss of subtle information?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Historians feared hesitations and changes of mind could disappear."
+      },
+      {
+        "prompt": "Which material was restricted? ONE WORD ONLY.",
+        "options": null,
+        "answer": ["audio"],
+        "topic": "Evidence & paraphrase",
+        "explain": "C says audio was restricted."
+      },
+      {
+        "prompt": "The policy mainly sought to:",
+        "options": ["Publish every file", "Balance access and consent", "Avoid digitisation"],
+        "answer": ["Balance access and consent"],
+        "topic": "Main idea",
+        "explain": "C explicitly describes the trade-off."
+      }
+    ]
+  },
+  {
+    "id": "v2-r-metrics",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "The problem of measuring innovation",
+    "minutes": 15,
+    "description": "Original academic mini-passage · evidence, paraphrase, completion",
+    "passage": [
+      [
+        "A",
+        "Organisations often assess innovation through measurable outputs, such as patents or new product launches. These measures facilitate comparison across departments, yet they may systematically undervalue improvements that are difficult to classify. A small change to a workflow, for instance, can generate substantial savings without producing a recognisable new product."
+      ],
+      [
+        "B",
+        "One consultancy introduced a panel that reviewed projects according to both quantified benefits and narratives of unsuccessful experiments. The second category was included because failures sometimes revealed assumptions that would otherwise remain untested. However, critics argued that narratives could be shaped retrospectively to justify poor decisions."
+      ],
+      [
+        "C",
+        "The panel therefore required teams to record predictions before implementation and compare them with later observations. This did not eliminate judgement, but it made the basis of the judgement more transparent. Nor did the system settle how teams working on problems with different time horizons should be compared."
+      ],
+      [
+        "D",
+        "The proposal was not to abolish numerical indicators. Rather, the authors argued that indicators should be treated as incomplete evidence, and that review processes should be designed to reveal what the indicators omit."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The author advocates eliminating all numeric indicators.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "D explicitly rejects abolition."
+      },
+      {
+        "prompt": "The consultancy treated unsuccessful experiments as potentially informative.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "Evidence & paraphrase",
+        "explain": "B explains why failures were included."
+      },
+      {
+        "prompt": "The panel assessed exactly fifty projects.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "No number is given."
+      },
+      {
+        "prompt": "Which paragraph describes an unresolved comparison problem?",
+        "options": ["A", "B", "C", "D"],
+        "answer": ["C"],
+        "topic": "Matching information",
+        "explain": "C mentions differing time horizons."
+      },
+      {
+        "prompt": "Why were predictions recorded before implementation?",
+        "options": [
+          "To guarantee success",
+          "To make later evaluation more transparent",
+          "To remove all judgement"
+        ],
+        "answer": ["To make later evaluation more transparent"],
+        "topic": "Inference",
+        "explain": "C links prior predictions with transparent judgement."
+      },
+      {
+        "prompt": "The author’s position is best described as:",
+        "options": [
+          "Uncritical support for metrics",
+          "Qualified support for metrics",
+          "Rejection of evaluation"
+        ],
+        "answer": ["Qualified support for metrics"],
+        "topic": "Writer's position",
+        "explain": "D retains indicators but recognises incompleteness."
+      }
+    ]
+  },
+  {
+    "id": "v2-r-adapt",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "When adaptation changes the problem",
+    "minutes": 15,
+    "description": "Original academic mini-passage · evidence, paraphrase, completion",
+    "passage": [
+      [
+        "A",
+        "Coastal communities are increasingly encouraged to adapt infrastructure to flooding. Conventional evaluations often estimate avoided damage by comparing an intervention with a scenario in which no protection is installed. Such estimates are useful, but they may assume that patterns of settlement remain unchanged."
+      ],
+      [
+        "B",
+        "Protection can alter those patterns. If a barrier reduces the apparent risk of flooding, developers may construct additional housing behind it. Over time, the value exposed to a rare but severe flood may increase, even as ordinary flood losses decline. This possibility does not mean barriers are necessarily undesirable; it means that the evaluation must account for behavioural responses."
+      ],
+      [
+        "C",
+        "A planning team in a fictional region compared a barrier with a package of drainage improvements, building restrictions and household grants. Its model included alternative development scenarios rather than a single forecast. Some combinations performed well under modest rainfall increases but poorly under assumptions of unusually rapid construction."
+      ],
+      [
+        "D",
+        "The team recommended a staged approach, with decisions reviewed as information about development and rainfall became available. The approach was criticised for leaving some investments uncertain. Its proponents replied that committing all resources early could make later adjustment more difficult."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The conventional method may assume settlement patterns do not change.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "Evidence & paraphrase",
+        "explain": "A states this assumption."
+      },
+      {
+        "prompt": "Barriers always increase ordinary flood losses.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "B describes ordinary losses declining."
+      },
+      {
+        "prompt": "The planning team obtained funding from an international bank.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "Funding is not stated."
+      },
+      {
+        "prompt": "Which paragraph presents a criticism of the recommended strategy?",
+        "options": ["A", "B", "C", "D"],
+        "answer": ["D"],
+        "topic": "Matching information",
+        "explain": "D notes investment uncertainty."
+      },
+      {
+        "prompt": "Why might the value at risk increase behind a barrier?",
+        "options": [
+          "Developers build additional homes.",
+          "Rainfall automatically doubles.",
+          "The barrier raises property tax."
+        ],
+        "answer": ["Developers build additional homes."],
+        "topic": "Inference",
+        "explain": "B describes development responding to lower perceived risk."
+      },
+      {
+        "prompt": "The staged approach mainly aims to:",
+        "options": [
+          "Avoid every investment",
+          "Preserve flexibility as evidence changes",
+          "Guarantee perfect forecasts"
+        ],
+        "answer": ["Preserve flexibility as evidence changes"],
+        "topic": "Main idea",
+        "explain": "D emphasises reviewing decisions and later adjustment."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-1",
+    "skill": "Reading",
+    "level": "Easy",
+    "title": "Reading · Tool lending",
+    "minutes": 9,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A neighbourhood workshop lends drills and other household tools to members. Instead of purchasing a tool for one small repair, residents can reserve it online. The annual membership fee helps pay for maintenance."
+      ],
+      [
+        "B",
+        "Each borrowed tool is inspected before being returned to the shelves. Volunteers teach basic safety during a short induction, but they do not carry out repairs for borrowers."
+      ],
+      [
+        "C",
+        "The organisers are studying whether members buy fewer new tools. They have not yet compared the total environmental impact of lending with that of purchasing."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Membership helps fund maintenance.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "Volunteers repair members’ belongings.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The workshop has more than 100 members.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph explains how borrowed tools are checked?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "What is checked before tools are returned to the shelves?",
+        "options": [
+          "The price of new tools",
+          "The borrowers’ employment status",
+          "The condition of the tools"
+        ],
+        "answer": ["The condition of the tools"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: The condition of the tools. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-2",
+    "skill": "Reading",
+    "level": "Easy",
+    "title": "Reading · Community bus",
+    "minutes": 9,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A village introduced a small electric bus in September. It runs between the market and the health centre, making six journeys on weekdays. Anyone can use the bus without booking."
+      ],
+      [
+        "B",
+        "The service was originally intended for elderly residents, but students also began using it. The driver counts passengers after each journey. These figures are used to decide whether more departures are needed."
+      ],
+      [
+        "C",
+        "The council has not yet assessed the cost of expanding the route. It plans to discuss the results at a public meeting in spring."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The bus operates on weekdays.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "Passengers must book seats in advance.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The bus uses electricity generated by solar panels.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph explains how passenger information is recorded?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "Why does the driver collect figures?",
+        "options": [
+          "To establish passenger ages",
+          "To help assess demand",
+          "To select a new driver"
+        ],
+        "answer": ["To help assess demand"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: To help assess demand. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-3",
+    "skill": "Reading",
+    "level": "Easy",
+    "title": "Reading · School compost",
+    "minutes": 9,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A secondary school installed a compost bin near its cafeteria. Students collect fruit and vegetable scraps after lunch. The school excludes meat and dairy products from the bin."
+      ],
+      [
+        "B",
+        "Science classes record the weight of scraps every Friday. When the compost is ready, it is used in the school garden. Teachers have also introduced lessons about waste prevention."
+      ],
+      [
+        "C",
+        "The school's next goal is to reduce the amount of food thrown away before it reaches the compost bin. It has not yet measured whether the new lessons change habits at home."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Students record the weight weekly.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "Meat is allowed in the compost bin.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The school garden contains ten fruit trees.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph describes the school's goal regarding food waste?",
+        "options": ["A", "B", "C"],
+        "answer": ["C"],
+        "topic": "Matching information",
+        "explain": "Paragraph C addresses this point."
+      },
+      {
+        "prompt": "What is the next goal?",
+        "options": [
+          "Sell compost to nearby schools",
+          "Stop measuring scraps",
+          "Reduce food waste before composting"
+        ],
+        "answer": ["Reduce food waste before composting"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Reduce food waste before composting. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-4",
+    "skill": "Reading",
+    "level": "Easy",
+    "title": "Reading · Library hearing loop",
+    "minutes": 9,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A library installed a hearing loop in its main meeting room. The equipment helps people with compatible hearing devices listen to speakers more clearly. Staff display a sign near the entrance."
+      ],
+      [
+        "B",
+        "After receiving feedback, the library began checking the system before each public talk. Visitors can ask a member of staff for assistance without revealing personal medical information."
+      ],
+      [
+        "C",
+        "The library wants to extend accessibility improvements to its smaller rooms, but it has not decided which changes to fund first. It will ask visitors about their needs."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Staff check the system before talks.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "Visitors must disclose medical details to get help.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The loop cost £2,000 to install.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph describes checking equipment and providing assistance?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "What is the next step for smaller rooms?",
+        "options": ["Remove meeting equipment", "Consult visitors", "Cancel public talks"],
+        "answer": ["Consult visitors"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Consult visitors. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-5",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "Reading · Citizen rainfall records",
+    "minutes": 9,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A research group placed inexpensive rain gauges in private gardens to examine local variations in rainfall. The volunteers received instructions on siting the gauges away from walls and trees. The group was interested in differences between streets, rather than averages for the whole region."
+      ],
+      [
+        "B",
+        "Some observations were excluded because the volunteers had moved their equipment during storms. The researchers also compared a subset of readings with an official weather station, which helped identify measurement inconsistencies. Nevertheless, one reference station could not capture every local variation."
+      ],
+      [
+        "C",
+        "The study concluded that citizen measurements could complement conventional monitoring, provided that quality checks and clear procedures were retained. It did not propose replacing the official network."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The study focused on rainfall differences within the area.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "The researchers kept every observation.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "Most volunteers were over sixty.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph describes the problem of moved measuring equipment?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "What conclusion did the researchers reach?",
+        "options": [
+          "Rainfall is uniform across streets",
+          "All official stations should be replaced",
+          "Citizen records can supplement official monitoring"
+        ],
+        "answer": ["Citizen records can supplement official monitoring"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Citizen records can supplement official monitoring. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-6",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "Reading · Museum wayfinding",
+    "minutes": 9,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A city museum changed the signs in its permanent galleries. Previous signs used object categories, while the new system used a sequence of themes. Staff expected that visitors would find it easier to follow the exhibition's narrative."
+      ],
+      [
+        "B",
+        "Observers recorded how often visitors asked for directions and whether they returned to previous rooms. Requests for directions decreased, but many visitors deliberately returned to displays that had interested them. The museum therefore treated returning to a room as ambiguous evidence."
+      ],
+      [
+        "C",
+        "The designers recommended testing signs with visitors who were unfamiliar with the building rather than relying exclusively on employee opinions. They cautioned that a clear route might not suit visitors who preferred exploring independently."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Requests for directions fell after the change.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "Every return to an earlier gallery indicated confusion.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "Most visitors came from overseas.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph explains why returning to a room is ambiguous?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "Why were return visits treated cautiously?",
+        "options": [
+          "They were impossible to record",
+          "They could reflect interest rather than confusion",
+          "They happened only to staff"
+        ],
+        "answer": ["They could reflect interest rather than confusion"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: They could reflect interest rather than confusion. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-7",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "Reading · Repairable electronics",
+    "minutes": 9,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A manufacturer designed a portable speaker with a replaceable battery and standard screws. The design was intended to make common repairs possible without specialised equipment, although some internal components still required professional servicing."
+      ],
+      [
+        "B",
+        "A comparison with the previous model found that assembly took slightly longer, but the number of damaged casings during maintenance fell. The company initially expected repair costs to decline in every case; this assumption proved too broad when some replacement parts remained expensive."
+      ],
+      [
+        "C",
+        "The report identified access to reasonably priced spare parts and clear repair instructions as important conditions. Product design alone was not sufficient to guarantee that customers would choose repair over replacement."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The new model used standard screws.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "Every component could be repaired without professional assistance.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The manufacturer sold 10,000 units.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph discusses the unexpected cost of spare parts?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "What factor besides design mattered?",
+        "options": [
+          "Exclusive advertising",
+          "A shorter product name",
+          "Access to affordable spare parts"
+        ],
+        "answer": ["Access to affordable spare parts"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Access to affordable spare parts. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-8",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "Reading · Wildlife crossings",
+    "minutes": 9,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A conservation trial investigated whether small wildlife tunnels could reduce road barriers for amphibians. Researchers installed cameras near several tunnel entrances and compared activity on nights with different weather conditions."
+      ],
+      [
+        "B",
+        "Use of the tunnels increased during wet evenings, but camera records could not establish the survival of every animal after crossing. Some entrances were obstructed by fallen leaves, so maintenance schedules became part of the research design."
+      ],
+      [
+        "C",
+        "The team argued that crossings should be assessed alongside surrounding habitat quality. A tunnel connecting two degraded habitats might produce a high count of crossings without supporting a stable population."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Tunnel use was higher on wet evenings.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "The cameras established the survival of every animal.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The project cost £50,000.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph explains the limits of crossing counts as evidence?",
+        "options": ["A", "B", "C"],
+        "answer": ["C"],
+        "topic": "Matching information",
+        "explain": "Paragraph C addresses this point."
+      },
+      {
+        "prompt": "Why is habitat quality important?",
+        "options": [
+          "Tunnels work only in deserts",
+          "Crossing counts alone do not prove a stable population",
+          "Habitat quality determines camera prices"
+        ],
+        "answer": ["Crossing counts alone do not prove a stable population"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Crossing counts alone do not prove a stable population. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-9",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "Reading · Hybrid work evaluation",
+    "minutes": 9,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A software company tried different remote and office schedules among teams. Instead of recording hours online, it measured task completion and asked workers about interruptions. Managers wanted to distinguish productive collaboration from unnecessary meetings."
+      ],
+      [
+        "B",
+        "Teams that agreed in advance on communication hours reported fewer interruptions. However, the experiment took place during a product launch, so unusually high workloads could have influenced the results. It was unclear whether the same pattern would persist in quieter months."
+      ],
+      [
+        "C",
+        "The company recommended allowing teams to adapt their schedules rather than imposing one arrangement across every department. A later evaluation would examine whether the benefits were sustained."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Some teams agreed on communication hours beforehand.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "The study occurred during a quiet period.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "Annual revenue increased after the trial.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph describes how unusual workload may have influenced results?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "What did managers recommend?",
+        "options": [
+          "Measure only online hours",
+          "Require identical office days",
+          "Allow teams to adjust arrangements"
+        ],
+        "answer": ["Allow teams to adjust arrangements"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Allow teams to adjust arrangements. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-10",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "Reading · Urban cooling materials",
+    "minutes": 9,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A city tested reflective paving in three public squares to reduce heat. Instruments recorded surface temperatures as well as the thermal conditions experienced by people standing nearby. The distinction mattered because surface cooling does not necessarily produce equal changes in perceived comfort."
+      ],
+      [
+        "B",
+        "On cloudless afternoons, the new paving remained cooler than conventional surfaces. Yet at some locations, reflected sunlight increased discomfort for pedestrians without shade. The designers therefore compared combinations of reflective surfaces and trees instead of treating each technique as independent."
+      ],
+      [
+        "C",
+        "The evaluation recommended choosing materials with attention to street orientation, shade and how spaces were used. It warned that results from open squares should not automatically be transferred to narrow streets."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The researchers measured more than surface temperature.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "Reflective paving improved comfort in every location.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "Each paving material cost the same amount.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph warns against transferring results to different street shapes?",
+        "options": ["A", "B", "C"],
+        "answer": ["C"],
+        "topic": "Matching information",
+        "explain": "Paragraph C addresses this point."
+      },
+      {
+        "prompt": "Why compare trees and reflective paving together?",
+        "options": [
+          "Only trees affect surface temperature",
+          "Their effects on experienced comfort can interact",
+          "Trees prevent all reflection"
+        ],
+        "answer": ["Their effects on experienced comfort can interact"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Their effects on experienced comfort can interact. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-11",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "Reading · Digital archive choices",
+    "minutes": 9,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "An archive scanned a collection of handwritten notebooks and offered searchable transcriptions. The software performed well on clear handwriting but struggled with damaged pages and unusual abbreviations. To avoid treating uncertain text as fact, staff marked doubtful words for later review."
+      ],
+      [
+        "B",
+        "Volunteers corrected transcriptions, yet disagreement arose when multiple readings appeared plausible. The archive decided to preserve alternative interpretations alongside the image rather than automatically choosing the most common suggestion. This retained uncertainty but made search results harder to summarise."
+      ],
+      [
+        "C",
+        "The project illustrates a tension between accessibility and fidelity to historical material. A clean search result might be convenient while concealing ambiguity that is relevant to researchers."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The archive marked doubtful words for review.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "Staff always selected the most popular interpretation.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The archive paid to recruit volunteers.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph describes preservation of multiple interpretations?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "What tension is discussed?",
+        "options": [
+          "Scanned documents versus printed photographs only",
+          "Storage cost versus book colour",
+          "Convenient access versus preserving uncertainty"
+        ],
+        "answer": ["Convenient access versus preserving uncertainty"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Convenient access versus preserving uncertainty. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-12",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Reading · Measuring learning transfer",
+    "minutes": 13,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A training provider reported strong results on quizzes completed immediately after instruction. An independent evaluator questioned whether these scores indicated that participants could apply the material to different problems. The evaluator therefore proposed a delayed assessment involving unfamiliar situations."
+      ],
+      [
+        "B",
+        "The new assessment revealed that several learners could reproduce examples without adapting the underlying principles. Learners who explained why their solutions worked did better on unfamiliar tasks, although the evaluator could not establish whether explanation itself caused this difference. Prior knowledge had not been measured at the start."
+      ],
+      [
+        "C",
+        "The provider retained short quizzes for formative feedback but added a delayed transfer task to its evaluation. This was intended to broaden the evidence used to judge success, rather than replace all existing measures."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The delayed assessment included unfamiliar situations.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "The evaluator measured prior knowledge before training.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The provider increased its income after adding assessments.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph explains the lack of a prior-knowledge measure?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "Why are immediate scores insufficient on their own?",
+        "options": [
+          "They cannot be calculated",
+          "They may not demonstrate application to new situations",
+          "They always underestimate knowledge"
+        ],
+        "answer": ["They may not demonstrate application to new situations"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: They may not demonstrate application to new situations. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-13",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Reading · Predicting water demand",
+    "minutes": 13,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A utility modelled the consequences of different household water tariffs. Its original model assumed that customers responded only to the final price of water. The authors recognised that this simplified assumption ignored the difficulty of understanding complex bills."
+      ],
+      [
+        "B",
+        "A revised model separated the price incentive from the visibility of consumption. In simulations, clearer feedback sometimes produced changes even when tariffs remained constant. However, the results depended on hypothetical assumptions about how frequently households examined their usage; the simulations did not demonstrate actual behavioural change."
+      ],
+      [
+        "C",
+        "The authors recommended collecting real usage data before extending the model to other regions. They also stressed that a policy could reduce total demand while distributing costs unevenly across households."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The revised model considered visibility of consumption.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "The simulation proved real households changed behaviour.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The utility employed more than 200 people.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph describes modelling feedback separately from price?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "What is the main methodological warning?",
+        "options": [
+          "Regional differences are irrelevant",
+          "Price can never affect demand",
+          "Simulated results require real-world validation"
+        ],
+        "answer": ["Simulated results require real-world validation"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Simulated results require real-world validation. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-14",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Reading · Uncertain crop forecasts",
+    "minutes": 13,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "Agricultural planners use seasonal forecasts to prepare for rainfall shortages. A forecast often expresses a probability rather than a definite outcome. When such estimates are presented as a single predicted rainfall figure, important uncertainty can disappear from decision-making."
+      ],
+      [
+        "B",
+        "A regional cooperative experimented with a tool that displayed alternative planting scenarios. The tool compared potential results under dry, typical and wet conditions. Some farmers preferred the simpler single-number forecast because it reduced the effort required to interpret the information. Others valued seeing how the same planting choice could perform differently."
+      ],
+      [
+        "C",
+        "The researchers argued that forecast communication should be evaluated according to the decisions it supports. They also noted that a farmer with limited cash reserves might reasonably choose a lower-risk option even when a different crop offered higher average returns."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The tool displayed several rainfall scenarios.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "All farmers preferred the more detailed tool.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The participating farmers planted 40 fields.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph explains why risk tolerance might affect a choice?",
+        "options": ["A", "B", "C"],
+        "answer": ["C"],
+        "topic": "Matching information",
+        "explain": "Paragraph C addresses this point."
+      },
+      {
+        "prompt": "Why might a farmer choose a lower average return?",
+        "options": [
+          "Rainfall forecasts provide certainty",
+          "Limited reserves may make risk more important",
+          "Farmers cannot compare crops"
+        ],
+        "answer": ["Limited reserves may make risk more important"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Limited reserves may make risk more important. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-15",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Reading · Accessible public data",
+    "minutes": 13,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A public agency released datasets intended to improve transparency. Initially the files were offered as large spreadsheets containing technical codes. Although the publication was legally accessible, community groups found it difficult to identify variables relevant to their concerns."
+      ],
+      [
+        "B",
+        "The agency introduced explanatory notes, examples and a simplified dashboard. Researchers could still download the detailed files, while occasional users gained a starting point. Some critics cautioned that dashboards inevitably reflect decisions about which categories and comparisons to foreground, so simplified views should not be presented as neutral substitutes for the data."
+      ],
+      [
+        "C",
+        "The agency retained both access routes and documented the definitions behind charts. It argued that meaningful access depends on understandability as well as formal availability."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Detailed files remained downloadable.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "Critics regarded every dashboard as a neutral substitute.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The datasets received one million downloads.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph describes a possible bias in a simplified display?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "Why retain detailed files?",
+        "options": [
+          "Community groups oppose explanations",
+          "Dashboards cannot contain any information",
+          "Users need to inspect choices behind simplified views"
+        ],
+        "answer": ["Users need to inspect choices behind simplified views"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Users need to inspect choices behind simplified views. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-16",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Reading · Community energy contracts",
+    "minutes": 13,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "Residents in a housing complex explored a shared solar installation. The contract initially allocated savings in proportion to each household's annual consumption, on the assumption that this provided the clearest way to distribute benefits."
+      ],
+      [
+        "B",
+        "During consultation, lower-income residents argued that their smaller consumption partly reflected constrained budgets rather than lower interest in clean energy. A different allocation formula gave every household a fixed share before distributing additional savings according to use. The project team modelled both approaches but could not identify an objectively fair distribution from numerical results alone."
+      ],
+      [
+        "C",
+        "The final decision was made through a resident vote after publication of projected costs and benefits. The authors regarded the exercise as an example of how transparent quantitative analysis can inform, but not replace, value judgements."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "A resident vote followed publication of projections.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "The team found an objectively fair solution purely from numbers.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The panels were manufactured in Germany.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph explains the difference between distribution formulas?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "What role did quantitative analysis play?",
+        "options": [
+          "Eliminating the need for discussion",
+          "Informing a decision involving values",
+          "Guaranteeing unanimous agreement"
+        ],
+        "answer": ["Informing a decision involving values"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Informing a decision involving values. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-17",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Reading · Research replication costs",
+    "minutes": 13,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A funding organisation considered whether replication studies deserved the same support as novel research. Its review found that replication could reveal how sensitive findings were to methods, populations and settings. Yet applications for replication often looked less innovative when assessed using conventional novelty criteria."
+      ],
+      [
+        "B",
+        "The organisation trialled a separate review route for replications, rewarding clearly stated uncertainties and informative comparisons. Some reviewers worried that a dedicated category could encourage routine repetitions with little explanatory value. Consequently, applicants had to explain what would be learned from either agreement or disagreement with an earlier finding."
+      ],
+      [
+        "C",
+        "The review team concluded that replication should not be judged merely by whether results matched. A carefully designed disagreement might advance knowledge more than an uninformative confirmation."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The separate route required applicants to explain possible learning.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "The organisation judged replication solely by matching results.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The organisation funded thirty replication projects.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph describes how reviewers tried to avoid uninformative studies?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "Why could disagreement be valuable?",
+        "options": [
+          "It always requires less funding",
+          "It proves earlier work was dishonest",
+          "It may clarify limitations or conditions of findings"
+        ],
+        "answer": ["It may clarify limitations or conditions of findings"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: It may clarify limitations or conditions of findings. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-18",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Reading · Invisible maintenance work",
+    "minutes": 13,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "An engineering department tracked the number of new services delivered each quarter. Employees responsible for maintenance objected that successful maintenance often prevented incidents rather than generating visible new outputs. The existing reporting scheme therefore risked rewarding expansion while neglecting reliability."
+      ],
+      [
+        "B",
+        "A revised report included measures such as recovery time, avoided repeat failures and documentation quality. But avoided failures were difficult to estimate directly because the absence of an incident could have several causes. The team distinguished measurable indicators from counterfactual judgements, and explicitly recorded uncertainty."
+      ],
+      [
+        "C",
+        "The report was designed to make maintenance more visible, not to convert every contribution into a precise numeric score. Managers acknowledged that interpretation and professional judgement would remain necessary."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The new report included recovery time.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "Avoided failures were straightforward to measure directly.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "Maintenance staff received higher salaries.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph explains why estimating prevented incidents is difficult?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "Why is the absence of incidents difficult to interpret?",
+        "options": [
+          "Incidents are never recorded",
+          "Several factors might explain it",
+          "Maintenance guarantees no failures"
+        ],
+        "answer": ["Several factors might explain it"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Several factors might explain it. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-19",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Reading · Transport pricing and equity",
+    "minutes": 13,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A transport authority examined discounted travel passes. An early proposal targeted the cheapest fares at passengers who travelled most frequently, reasoning that this would increase total ridership efficiently. Critics argued that frequent travel did not necessarily indicate greatest need, since people with inflexible schedules or poor connections might travel less despite facing substantial costs."
+      ],
+      [
+        "B",
+        "The authority compared a usage-based discount with a means-tested scheme. The former was simpler to administer, while the latter could reach people whose limited resources restricted travel. The models assumed different rates of take-up, a factor that proved particularly uncertain because eligibility did not guarantee participation."
+      ],
+      [
+        "C",
+        "The authority decided to pilot both schemes before choosing an approach. It planned to evaluate affordability, service access and administrative cost rather than maximising a single ridership measure."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The authority considered how many eligible people might participate.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "The authority evaluated only total ridership.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The authority employed twenty ticket inspectors.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph explains uncertainty about eligibility and actual participation?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "Why did the authority pilot both schemes?",
+        "options": [
+          "Ridership was no longer relevant",
+          "Both schemes were identical",
+          "Different benefits and uncertainties needed comparison"
+        ],
+        "answer": ["Different benefits and uncertainties needed comparison"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Different benefits and uncertainties needed comparison. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-20",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Reading · Ecological restoration metrics",
+    "minutes": 13,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "A restoration project reported the number of seedlings planted as evidence of progress. Conservation scientists noted that seedling counts were easy to collect but might poorly represent long-term habitat recovery. Species diversity, survival over several seasons and interactions with surrounding ecosystems mattered as well."
+      ],
+      [
+        "B",
+        "Researchers introduced a monitoring framework with indicators measured at different intervals. Early survival rates provided rapid feedback, whereas changes in species composition required longer observation. The framework also acknowledged that unusual weather could influence outcomes independently of restoration methods, making comparisons between sites difficult."
+      ],
+      [
+        "C",
+        "The team recommended treating early indicators as provisional rather than using them as definitive evidence of success. This approach reduced the risk of declaring victory before the ecological processes of interest had occurred."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Some indicators required longer observation.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "Seedling counts alone established long-term habitat recovery.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The project employed twelve scientists.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph describes how monitoring indicators operate on different timescales?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "Paragraph B addresses this point."
+      },
+      {
+        "prompt": "What is the key recommendation?",
+        "options": [
+          "Stop monitoring early survival",
+          "Treat early evidence as provisional",
+          "Use seedling counts as final proof"
+        ],
+        "answer": ["Treat early evidence as provisional"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: Treat early evidence as provisional. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v3-r-21",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Reading · AI assessment oversight",
+    "minutes": 13,
+    "description": "Original short academic passage · evidence, matching and inference",
+    "passage": [
+      [
+        "A",
+        "An organisation introduced software to flag suspicious answers in professional assessments. The system identified patterns associated with previous cases, but a flagged response was not equivalent to proof of misconduct. Reviewers were instructed to inspect context and allow candidates to challenge findings."
+      ],
+      [
+        "B",
+        "An audit examined whether flagging rates differed across groups of candidates. Differences were observed, but investigators cautioned that the available data did not establish why they occurred. A revised process recorded reasons for human decisions and separated investigation from final judgement. It also tracked cases in which flags were reversed."
+      ],
+      [
+        "C",
+        "The audit recommended retaining human review and monitoring the consequences of decisions, rather than treating model accuracy as the only criterion. It acknowledged that oversight itself requires resources and can be inconsistently applied unless procedures are clearly defined."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Candidates could challenge findings.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage supports this statement."
+      },
+      {
+        "prompt": "A flag was equivalent to proof of misconduct.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "The passage explicitly gives information inconsistent with this statement."
+      },
+      {
+        "prompt": "The software vendor made a profit last year.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "The passage does not supply this detail."
+      },
+      {
+        "prompt": "Which paragraph recommends monitoring the consequences of decisions?",
+        "options": ["A", "B", "C"],
+        "answer": ["C"],
+        "topic": "Matching information",
+        "explain": "Paragraph C addresses this point."
+      },
+      {
+        "prompt": "Why track reversed flags?",
+        "options": [
+          "To count only confirmed misconduct",
+          "To remove human review",
+          "To examine the consequences and limits of the system"
+        ],
+        "answer": ["To examine the consequences and limits of the system"],
+        "topic": "Inference",
+        "explain": "The supported interpretation is: To examine the consequences and limits of the system. Check the relevant claim and the limits stated in the passage."
+      }
+    ]
+  },
+  {
+    "id": "v4-fresh-r-1",
+    "skill": "Reading",
+    "level": "Easy",
+    "title": "Reading · A community language exchange",
+    "minutes": 30,
+    "description": "Original Academic-style passage",
+    "passage": [
+      [
+        "A",
+        "A community centre started a language exchange in January. Meetings take place on Saturday mornings. Participants spend the first half of each meeting speaking English and the second half using another language. The event is free, but participants must register online because the room holds only twenty people."
+      ],
+      [
+        "B",
+        "Volunteers organise conversation activities. A typical meeting includes a discussion about daily routines, a short vocabulary activity and a group game. No formal test is required. Participants can ask a volunteer to suggest resources for independent study."
+      ],
+      [
+        "C",
+        "The centre collects brief feedback at the end of each month. Most participants said they felt more comfortable asking questions in English. The centre has not yet tested whether their accuracy improved, so it plans to offer an optional assessment later in the year."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The exchange began in January.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "A says it started in January."
+      },
+      {
+        "prompt": "Participants pay an entrance fee.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "A says the event is free."
+      },
+      {
+        "prompt": "There are twenty seats available.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "A describes a room capacity of twenty."
+      },
+      {
+        "prompt": "All volunteers are qualified teachers.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "No qualifications are specified."
+      },
+      {
+        "prompt": "An assessment is planned for later in the year.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "C says it plans an optional assessment."
+      },
+      {
+        "prompt": "When are meetings held?",
+        "options": ["Saturday mornings", "Sunday evenings", "Monday afternoons"],
+        "answer": ["Saturday mornings"],
+        "topic": "Evidence & paraphrase",
+        "explain": "A gives the meeting time."
+      },
+      {
+        "prompt": "Which paragraph describes activities?",
+        "options": ["A", "B", "C"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "B lists discussion, vocabulary and game."
+      },
+      {
+        "prompt": "Which paragraph discusses evaluation?",
+        "options": ["A", "B", "C"],
+        "answer": ["C"],
+        "topic": "Matching information",
+        "explain": "C discusses feedback and assessment."
+      },
+      {
+        "prompt": "Which skill has not been tested? ONE WORD.",
+        "options": null,
+        "answer": ["accuracy"],
+        "topic": "Inference",
+        "explain": "C says accuracy has not yet been tested."
+      },
+      {
+        "prompt": "Registration is required because",
+        "options": ["Seats are limited", "The event is paid", "An exam is required"],
+        "answer": ["Seats are limited"],
+        "topic": "Inference",
+        "explain": "A connects registration to twenty-person capacity."
+      }
+    ]
+  },
+  {
+    "id": "v4-fresh-r-2",
+    "skill": "Reading",
+    "level": "Medium",
+    "title": "Reading · Reducing food waste in cafeterias",
+    "minutes": 30,
+    "description": "Original Academic-style passage",
+    "passage": [
+      [
+        "A",
+        "A university evaluated whether changing the way meals were served could reduce food waste. Its cafeterias had previously offered standard portions with limited flexibility. During a pilot, students were invited to choose smaller initial portions and request more food at no extra charge."
+      ],
+      [
+        "B",
+        "Researchers weighed plate waste before and during the pilot, and counted additional servings. Waste per meal fell, although the total amount of food purchased changed relatively little because chefs continued preparing similar quantities. Staff also reported that queues occasionally became longer when many students returned for more food."
+      ],
+      [
+        "C",
+        "The researchers cautioned that plate waste alone was an incomplete measure. A policy that reduced discarded food on plates might increase waste in the kitchen if meal preparation was not adjusted. They recommended monitoring both types of waste, as well as customer satisfaction and waiting times."
+      ],
+      [
+        "D",
+        "The university decided to trial a revised system in one cafeteria before expanding it. Students could choose between two labelled portion sizes. Staff would adjust preparation using historical demand patterns. The results would be reviewed before deciding whether the approach should be used in all cafeterias."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Students could request additional food without another payment.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "A says no extra charge."
+      },
+      {
+        "prompt": "Total food purchases declined as much as plate waste.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "B notes relatively little change in purchases."
+      },
+      {
+        "prompt": "The pilot took place over six months.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "No duration is specified."
+      },
+      {
+        "prompt": "Longer queues were sometimes reported.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "B describes occasional longer queues."
+      },
+      {
+        "prompt": "The university immediately adopted the revised system at every cafeteria.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "D says one cafeteria first."
+      },
+      {
+        "prompt": "Which paragraph describes an unintended effect?",
+        "options": ["A", "B", "C", "D"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "B notes queues occasionally grew longer."
+      },
+      {
+        "prompt": "Which paragraph warns about incomplete measurement?",
+        "options": ["A", "B", "C", "D"],
+        "answer": ["C"],
+        "topic": "Matching information",
+        "explain": "C explains the limitations of plate waste."
+      },
+      {
+        "prompt": "What would staff use to adjust preparation?",
+        "options": ["Historical demand patterns", "Student ages", "Ticket prices"],
+        "answer": ["Historical demand patterns"],
+        "topic": "Evidence & paraphrase",
+        "explain": "D specifies historical demand patterns."
+      },
+      {
+        "prompt": "What is an alternative waste location? ONE WORD.",
+        "options": null,
+        "answer": ["kitchen"],
+        "topic": "Inference",
+        "explain": "C compares kitchen and plate waste."
+      },
+      {
+        "prompt": "What is the author’s main point?",
+        "options": [
+          "Evaluate multiple outcomes before scaling",
+          "A single metric is enough",
+          "Smaller meals always reduce purchases"
+        ],
+        "answer": ["Evaluate multiple outcomes before scaling"],
+        "topic": "Inference",
+        "explain": "C and D stress broader evaluation and gradual rollout."
+      }
+    ]
+  },
+  {
+    "id": "v4-fresh-r-3",
+    "skill": "Reading",
+    "level": "Hard",
+    "title": "Reading · The limits of algorithmic matching",
+    "minutes": 30,
+    "description": "Original Academic-style passage",
+    "passage": [
+      [
+        "A",
+        "A research team studied a platform designed to match jobseekers with training opportunities. The original ranking system prioritised programmes with a high completion rate among past participants. The designers assumed this measure provided useful evidence of programme quality, but acknowledged that completion rates could also reflect differences in participants’ resources and prior education."
+      ],
+      [
+        "B",
+        "The team introduced an alternative ranking that considered multiple outcomes, including accessibility, cost and alignment with a participant’s stated goals. In a small trial, some users chose programmes with lower historic completion rates because the schedules were more compatible with their responsibilities. However, the researchers did not have long-term employment data, and therefore could not determine whether these choices improved career outcomes."
+      ],
+      [
+        "C",
+        "The evaluation also revealed a feedback problem. Programmes placed near the top of a recommendation list attracted more applicants, which generated more data and potentially reinforced their historical advantage. Programmes displayed less often produced fewer observations, making comparisons difficult. The authors suggested that limited experimentation with alternative rankings might help reveal overlooked options, provided users understood that recommendations were not guarantees."
+      ],
+      [
+        "D",
+        "The team argued for an evaluation process that examined not only predictive accuracy but also the range of opportunities considered and the consequences of the ranking. They rejected the idea that a single ranking could be optimal for every user. Equally, they did not claim that all rankings were equally useful; the aim was to identify which trade-offs mattered in particular contexts."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The initial system prioritised programmes using historical completion rates.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "A states the ranking criterion."
+      },
+      {
+        "prompt": "The researchers established that users’ choices improved employment outcomes.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "B explicitly says career outcomes could not be determined."
+      },
+      {
+        "prompt": "Most users were university graduates.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["Not Given"],
+        "topic": "True/False/Not Given",
+        "explain": "No educational distribution is given."
+      },
+      {
+        "prompt": "The authors rejected the idea that one ranking suits all users.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["True"],
+        "topic": "True/False/Not Given",
+        "explain": "D explicitly rejects a universally optimal ranking."
+      },
+      {
+        "prompt": "The team concluded all rankings were equally useful.",
+        "options": ["True", "False", "Not Given"],
+        "answer": ["False"],
+        "topic": "True/False/Not Given",
+        "explain": "D explicitly denies this."
+      },
+      {
+        "prompt": "Which paragraph explains how exposure can reinforce an existing advantage?",
+        "options": ["A", "B", "C", "D"],
+        "answer": ["C"],
+        "topic": "Matching information",
+        "explain": "C explains more applicants generate additional data."
+      },
+      {
+        "prompt": "Which paragraph discusses lack of long-term employment evidence?",
+        "options": ["A", "B", "C", "D"],
+        "answer": ["B"],
+        "topic": "Matching information",
+        "explain": "B identifies the missing evidence."
+      },
+      {
+        "prompt": "Why might a lower-completion programme be chosen?",
+        "options": [
+          "A compatible schedule",
+          "Guaranteed employment",
+          "Lower historic costs in every case"
+        ],
+        "answer": ["A compatible schedule"],
+        "topic": "Evidence & paraphrase",
+        "explain": "B says schedules fitted responsibilities."
+      },
+      {
+        "prompt": "What does the author propose evaluating?",
+        "options": [
+          "Predictive accuracy and wider effects",
+          "Only completion rate",
+          "Only applicant volume"
+        ],
+        "answer": ["Predictive accuracy and wider effects"],
+        "topic": "Inference",
+        "explain": "D specifies wider opportunities and consequences."
+      },
+      {
+        "prompt": "What limitation applies to programmes displayed less often?",
+        "options": [
+          "Fewer observations make comparisons difficult",
+          "They automatically have poorer quality",
+          "They cannot attract any applicants"
+        ],
+        "answer": ["Fewer observations make comparisons difficult"],
+        "topic": "Inference",
+        "explain": "C explains the feedback problem."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1665 @@
+[
+  {
+    "id": "w1-medium",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 1 · University study spaces",
+    "minutes": 20,
+    "kind": "task1",
+    "minWords": 150,
+    "description": "Describe a table of fictional data.",
+    "table": {
+      "headers": ["Study space", "2015", "2020", "2025"],
+      "rows": [
+        ["Library", "48%", "39%", "32%"],
+        ["Home", "30%", "42%", "45%"],
+        ["Co-working room", "12%", "11%", "15%"],
+        ["Other", "10%", "8%", "8%"]
+      ]
+    },
+    "prompt": "The table shows the percentage of students at a fictional university who selected each location as their main place of study in 2015, 2020 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "I wrote an overview identifying the main changes.",
+      "I compared key figures accurately and grouped related trends.",
+      "I used appropriate tense, comparison structures and units.",
+      "I avoided personal opinions and unsupported explanations."
+    ]
+  },
+  {
+    "id": "w1-hard",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · Transport choices",
+    "minutes": 20,
+    "kind": "task1",
+    "minWords": 150,
+    "description": "Compare two fictional cities across time.",
+    "table": {
+      "headers": ["Mode", "Riverton 2010", "Riverton 2025", "Oakbridge 2010", "Oakbridge 2025"],
+      "rows": [
+        ["Private car", "56%", "41%", "39%", "34%"],
+        ["Public transport", "23%", "34%", "35%", "42%"],
+        ["Cycling", "8%", "15%", "13%", "16%"],
+        ["Walking", "13%", "10%", "13%", "8%"]
+      ]
+    },
+    "prompt": "The table compares the main modes of travel to work in two fictional cities in 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "I stated the dominant trends across both cities.",
+      "I compared cities and years rather than listing every number.",
+      "I accurately reported proportions and percentage-point changes.",
+      "I varied sentence structures without sacrificing accuracy."
+    ]
+  },
+  {
+    "id": "w2-medium",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 2 · Learning online",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "description": "Opinion essay on technology in education.",
+    "prompt": "Some people believe that online learning should replace most classroom lessons at universities, while others think face-to-face teaching remains essential. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+    "checklist": [
+      "I stated a clear position and maintained it.",
+      "Each body paragraph develops one main argument with an example.",
+      "My conclusion follows logically from the argument.",
+      "I checked articles, verb agreement, tense, punctuation and sentence boundaries."
+    ]
+  },
+  {
+    "id": "w2-hard",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · AI and the future of work",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "description": "Discuss both views, develop a nuanced opinion.",
+    "prompt": "As artificial intelligence becomes more common in the workplace, some people argue that governments should fund retraining programmes for workers whose jobs may change. Others believe that employers and individuals should be responsible for developing new skills. Discuss both views and give your own opinion. Give reasons and relevant examples. Write at least 250 words.",
+    "checklist": [
+      "I discussed both views fairly and gave my own position.",
+      "I connected each reason to a relevant example or explanation.",
+      "I addressed responsibility and trade-offs rather than merely describing technology.",
+      "I used a range of sentences and precise collocations, then checked grammar."
+    ]
+  },
+  {
+    "id": "w2-health",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 2 · Public spaces",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "In many cities, public spaces are being used for commercial events rather than free community activities. Do the advantages of this development outweigh its disadvantages? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Identify benefits and drawbacks; compare their significance.",
+    "checklist": [
+      "I addressed every part of the task.",
+      "I developed and supported a clear main idea or overview.",
+      "I used precise comparisons or relevant examples.",
+      "I checked articles, agreement, tense and clause boundaries."
+    ],
+    "review": "Identify benefits and drawbacks; compare their significance."
+  },
+  {
+    "id": "w2-transport",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Transport policy",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "Traffic congestion is increasing in many large cities. What are the main causes of this problem, and what measures could governments introduce to address it? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Explain causes and realistic solutions, linking each solution to a cause.",
+    "checklist": [
+      "I addressed every part of the task.",
+      "I developed and supported a clear main idea or overview.",
+      "I used precise comparisons or relevant examples.",
+      "I checked articles, agreement, tense and clause boundaries."
+    ],
+    "review": "Explain causes and realistic solutions, linking each solution to a cause."
+  },
+  {
+    "id": "w2-skills",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 2 · Adult education",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "More adults are returning to education after several years of employment. Why is this happening? Is this a positive or negative development? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Answer both questions explicitly; support your evaluation.",
+    "checklist": [
+      "I addressed every part of the task.",
+      "I developed and supported a clear main idea or overview.",
+      "I used precise comparisons or relevant examples.",
+      "I checked articles, agreement, tense and clause boundaries."
+    ],
+    "review": "Answer both questions explicitly; support your evaluation."
+  },
+  {
+    "id": "w2-data",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Personal data",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "Some people argue that technology companies should be allowed to use personal data to improve services. Others believe that stronger restrictions are necessary. Discuss both views and give your own opinion. Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Discuss each view fairly. Distinguish consent and public benefit.",
+    "checklist": [
+      "I addressed every part of the task.",
+      "I developed and supported a clear main idea or overview.",
+      "I used precise comparisons or relevant examples.",
+      "I checked articles, agreement, tense and clause boundaries."
+    ],
+    "review": "Discuss each view fairly. Distinguish consent and public benefit."
+  },
+  {
+    "id": "w2-research",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Research funding",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "Governments should prioritise scientific research that produces immediate practical benefits over research with uncertain long-term outcomes. To what extent do you agree or disagree? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Explain trade-offs and consider a counterargument.",
+    "checklist": [
+      "I addressed every part of the task.",
+      "I developed and supported a clear main idea or overview.",
+      "I used precise comparisons or relevant examples.",
+      "I checked articles, agreement, tense and clause boundaries."
+    ],
+    "review": "Explain trade-offs and consider a counterargument."
+  },
+  {
+    "id": "w2-culture",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 2 · Local culture",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "International media is making lifestyles in different countries more similar. Is this a positive or negative development? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Evaluate cultural access and possible loss of diversity.",
+    "checklist": [
+      "I addressed every part of the task.",
+      "I developed and supported a clear main idea or overview.",
+      "I used precise comparisons or relevant examples.",
+      "I checked articles, agreement, tense and clause boundaries."
+    ],
+    "review": "Evaluate cultural access and possible loss of diversity."
+  },
+  {
+    "id": "w2-remote",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Remote work",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "Some organisations allow employees to work from any country, while others require employees to live near their offices. Discuss both approaches and give your own opinion. Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Consider practical constraints and business outcomes.",
+    "checklist": [
+      "I addressed every part of the task.",
+      "I developed and supported a clear main idea or overview.",
+      "I used precise comparisons or relevant examples.",
+      "I checked articles, agreement, tense and clause boundaries."
+    ],
+    "review": "Consider practical constraints and business outcomes."
+  },
+  {
+    "id": "w1-energy",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 1 · Household energy",
+    "minutes": 20,
+    "kind": "task1",
+    "minWords": 150,
+    "description": "Academic data comparison · fictional figures",
+    "table": {
+      "headers": ["Source", "2000", "2010", "2020"],
+      "rows": [
+        ["Gas", "50", "44", "32"],
+        ["Electricity", "35", "40", "48"],
+        ["Other", "15", "16", "20"]
+      ]
+    },
+    "prompt": "The table presents fictional figures for household energy. Figures represent percentages. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "I identified the largest changes and wrote an overview.",
+      "I grouped and compared figures accurately.",
+      "I used appropriate units and dates.",
+      "I avoided opinions and unsupported causes."
+    ],
+    "review": "Identify two or three overall trends first; compare selected figures with accurate units."
+  },
+  {
+    "id": "w1-enrol",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · Course enrolments",
+    "minutes": 20,
+    "kind": "task1",
+    "minWords": 150,
+    "description": "Academic data comparison · fictional figures",
+    "table": {
+      "headers": ["Subject", "City A 2010", "City A 2025", "City B 2010", "City B 2025"],
+      "rows": [
+        ["Computing", "120", "390", "180", "420"],
+        ["Business", "280", "340", "310", "300"],
+        ["Arts", "200", "170", "250", "210"]
+      ]
+    },
+    "prompt": "The table presents fictional figures for course enrolments. Figures represent numbers of students. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "I identified the largest changes and wrote an overview.",
+      "I grouped and compared figures accurately.",
+      "I used appropriate units and dates.",
+      "I avoided opinions and unsupported causes."
+    ],
+    "review": "Identify two or three overall trends first; compare selected figures with accurate units."
+  },
+  {
+    "id": "w1-water",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · Water consumption",
+    "minutes": 20,
+    "kind": "task1",
+    "minWords": 150,
+    "description": "Academic data comparison · fictional figures",
+    "table": {
+      "headers": ["Use", "2010", "2015", "2020", "2025"],
+      "rows": [
+        ["Domestic", "40", "44", "48", "50"],
+        ["Manufacturing", "35", "32", "29", "26"],
+        ["Agriculture", "25", "24", "23", "24"]
+      ]
+    },
+    "prompt": "The table presents fictional figures for water consumption. Figures represent percentages. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "I identified the largest changes and wrote an overview.",
+      "I grouped and compared figures accurately.",
+      "I used appropriate units and dates.",
+      "I avoided opinions and unsupported causes."
+    ],
+    "review": "Identify two or three overall trends first; compare selected figures with accurate units."
+  },
+  {
+    "id": "v2-w-work",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Opinion · working from home",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "description": "IELTS Academic Task 2 · original",
+    "prompt": "Some people believe working from home is better than working in an office. To what extent do you agree or disagree? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "checklist": [
+      "Address every part of the question",
+      "Clear position and topic sentences",
+      "Explain and support each main idea",
+      "Check tenses, articles and agreement",
+      "Use accurate vocabulary and linking"
+    ],
+    "review": "Kerangka 4 paragraf; prioritaskan kalimat lengkap dan contoh yang spesifik."
+  },
+  {
+    "id": "v2-w-library",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Discuss both views · public libraries",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "description": "IELTS Academic Task 2 · original",
+    "prompt": "Some people think public libraries should mainly lend books, while others believe they should provide digital services. Discuss both views and give your own opinion. Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "checklist": [
+      "Address every part of the question",
+      "Clear position and topic sentences",
+      "Explain and support each main idea",
+      "Check tenses, articles and agreement",
+      "Use accurate vocabulary and linking"
+    ],
+    "review": "Bedakan dua pandangan, lalu nyatakan posisi sendiri."
+  },
+  {
+    "id": "v2-w-skills",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Advantages and disadvantages · online courses",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "description": "IELTS Academic Task 2 · original",
+    "prompt": "More adults are choosing online courses to develop professional skills. Do the advantages of this trend outweigh the disadvantages? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "checklist": [
+      "Address every part of the question",
+      "Clear position and topic sentences",
+      "Explain and support each main idea",
+      "Check tenses, articles and agreement",
+      "Use accurate vocabulary and linking"
+    ],
+    "review": "Bandingkan dampak, bukan hanya membuat daftar."
+  },
+  {
+    "id": "v2-w-transport",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Problem and solution · urban transport",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "description": "IELTS Academic Task 2 · original",
+    "prompt": "Traffic congestion is increasing in many cities. What are the main causes, and what measures could reduce the problem? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "checklist": [
+      "Address every part of the question",
+      "Clear position and topic sentences",
+      "Explain and support each main idea",
+      "Check tenses, articles and agreement",
+      "Use accurate vocabulary and linking"
+    ],
+    "review": "Jelaskan sebab dan solusi yang berhubungan langsung."
+  },
+  {
+    "id": "v2-w-ai",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Two-part question · automated decisions",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "description": "IELTS Academic Task 2 · original",
+    "prompt": "Organisations increasingly use automated systems to make decisions affecting customers and employees. Why is this happening? What safeguards should organisations introduce? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "checklist": [
+      "Address every part of the question",
+      "Clear position and topic sentences",
+      "Explain and support each main idea",
+      "Check tenses, articles and agreement",
+      "Use accurate vocabulary and linking"
+    ],
+    "review": "Uji trade-off, accountability, dan solusi realistis; hindari klaim absolut."
+  },
+  {
+    "id": "v2-w-research",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Opinion · funding research",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "description": "IELTS Academic Task 2 · original",
+    "prompt": "Some argue that public funding should prioritise research with immediate practical benefits rather than research whose benefits are uncertain. To what extent do you agree or disagree? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "checklist": [
+      "Address every part of the question",
+      "Clear position and topic sentences",
+      "Explain and support each main idea",
+      "Check tenses, articles and agreement",
+      "Use accurate vocabulary and linking"
+    ],
+    "review": "Bangun argumen bernuansa; gunakan qualifying language dan contoh terarah."
+  },
+  {
+    "id": "v2-w-commute",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Table · commuting methods",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "IELTS Academic Task 1 · data fiktif original",
+    "table": {
+      "headers": ["Method", "2015 (%)", "2025 (%)"],
+      "rows": [
+        ["Car", 55, 40],
+        ["Bus", 25, 30],
+        ["Bicycle", 10, 20],
+        ["Walking", 10, 10]
+      ]
+    },
+    "prompt": "The table shows the percentage of commuters using four transport methods in a fictional city in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the task",
+      "Clear overview covering main trends",
+      "Compare key figures accurately",
+      "Avoid opinions and unsupported causes",
+      "Check tense and comparative grammar"
+    ],
+    "review": "Pilih tren utama dan perbandingan; gunakan angka akurat, bukan opini."
+  },
+  {
+    "id": "v2-w-energy",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Table · household energy",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "IELTS Academic Task 1 · data fiktif original",
+    "table": {
+      "headers": ["Source", "2010 (%)", "2015 (%)", "2025 (%)"],
+      "rows": [
+        ["Gas", 50, 45, 33],
+        ["Electricity", 35, 38, 43],
+        ["Solar", 5, 9, 17],
+        ["Other", 10, 8, 7]
+      ]
+    },
+    "prompt": "The table shows the share of household energy consumption supplied by four sources in a fictional region. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the task",
+      "Clear overview covering main trends",
+      "Compare key figures accurately",
+      "Avoid opinions and unsupported causes",
+      "Check tense and comparative grammar"
+    ],
+    "review": "Pilih tren utama dan perbandingan; gunakan angka akurat, bukan opini."
+  },
+  {
+    "id": "v2-w-participation",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Table · course completion by age",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "IELTS Academic Task 1 · data fiktif original",
+    "table": {
+      "headers": [
+        "Age group",
+        "Online 2020 (%)",
+        "Online 2025 (%)",
+        "Classroom 2020 (%)",
+        "Classroom 2025 (%)"
+      ],
+      "rows": [
+        ["18–24", 54, 68, 78, 75],
+        ["25–34", 60, 73, 81, 77],
+        ["35–49", 65, 70, 80, 82],
+        ["50+", 48, 64, 76, 79]
+      ]
+    },
+    "prompt": "The table compares completion rates for online and classroom courses across four age groups in a fictional college. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the task",
+      "Clear overview covering main trends",
+      "Compare key figures accurately",
+      "Avoid opinions and unsupported causes",
+      "Check tense and comparative grammar"
+    ],
+    "review": "Pilih tren utama dan perbandingan; gunakan angka akurat, bukan opini."
+  },
+  {
+    "id": "v3-w2-1",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 2 · Libraries",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Some people think libraries should provide more digital services than printed books. To what extent do you agree or disagree? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-1",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 1 · library memberships",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Age group", "2015", "2025"],
+      "rows": [
+        ["18–29", 30, 42],
+        ["30–49", 45, 47],
+        ["50+", 25, 35]
+      ]
+    },
+    "prompt": "The table shows library memberships in a fictional location, measured in thousands of members. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-2",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 2 · Workplace learning",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Some employers train staff during working hours, while others expect workers to develop skills independently. Discuss both views and give your opinion. Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-2",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 1 · transport use",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Travel mode", "2010", "2020"],
+      "rows": [
+        ["Car", 60, 45],
+        ["Bus", 30, 35],
+        ["Cycle", 10, 20]
+      ]
+    },
+    "prompt": "The table shows transport use in a fictional location, measured in percentages of trips. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-3",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 2 · Public parks",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Many towns are losing public green spaces to new developments. What are the causes, and what solutions could protect these spaces? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-3",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 1 · online course enrolment",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Course", "2018", "2024"],
+      "rows": [
+        ["Design", 120, 210],
+        ["Coding", 180, 320],
+        ["Business", 160, 240]
+      ]
+    },
+    "prompt": "The table shows online course enrolment in a fictional location, measured in number of students. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-4",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 2 · Online study",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "More people are taking online courses instead of attending classes in person. Do the advantages outweigh the disadvantages? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-4",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 1 · household recycling",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Material", "2014", "2024"],
+      "rows": [
+        ["Paper", 44, 65],
+        ["Glass", 35, 52],
+        ["Plastic", 20, 39]
+      ]
+    },
+    "prompt": "The table shows household recycling in a fictional location, measured in percentage recycled. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-5",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 2 · Remote work",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Some argue remote working benefits both employers and employees, while others believe the drawbacks are too significant. Discuss both views and give your own opinion. Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-5",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 1 · work patterns",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Schedule", "2019", "2022", "2025"],
+      "rows": [
+        ["On-site", 74, 52, 48],
+        ["Hybrid", 18, 29, 34],
+        ["Remote", 8, 19, 18]
+      ]
+    },
+    "prompt": "The table shows work patterns in a fictional location, measured in percentage of employees. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-6",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 2 · Public transport",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Some cities make buses free for everyone. To what extent do you agree or disagree that this is the best way to improve transport? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-6",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 1 · museum attendance",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Gallery", "2015", "2020", "2025"],
+      "rows": [
+        ["Science", 90, 55, 110],
+        ["History", 85, 40, 95],
+        ["Art", 70, 45, 105]
+      ]
+    },
+    "prompt": "The table shows museum attendance in a fictional location, measured in thousands of visitors. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-7",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 2 · Technology in schools",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Schools increasingly use digital tools to assess students. Why is this occurring, and what challenges might it create? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-7",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 1 · water consumption",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Category", "2010", "2015", "2025"],
+      "rows": [
+        ["Homes", 40, 39, 36],
+        ["Industry", 30, 27, 24],
+        ["Agriculture", 30, 34, 40]
+      ]
+    },
+    "prompt": "The table shows water consumption in a fictional location, measured in percentage of total usage. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-8",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 2 · University education",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Some believe universities should focus on practical skills, while others favour theoretical understanding. Discuss both views and give your opinion. Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-8",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 1 · training completion",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Course mode", "2018", "2021", "2025"],
+      "rows": [
+        ["Online", 55, 64, 73],
+        ["Classroom", 78, 75, 77],
+        ["Blended", 69, 71, 80]
+      ]
+    },
+    "prompt": "The table shows training completion in a fictional location, measured in percentages of learners. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-9",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 2 · Repair and reuse",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Governments are considering measures requiring manufacturers to make products easier to repair. Do the advantages outweigh the disadvantages? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-9",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 1 · renewable electricity",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Source", "2012", "2018", "2024"],
+      "rows": [
+        ["Wind", 15, 23, 32],
+        ["Solar", 5, 14, 29],
+        ["Hydro", 45, 42, 37]
+      ]
+    },
+    "prompt": "The table shows renewable electricity in a fictional location, measured in terawatt-hours. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-10",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 2 · Community health",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Many communities are trying to encourage physical activity through changes to public spaces. What problems can limit these efforts, and what measures could address them? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-10",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 1 · travel costs",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Transport", "2016", "2020", "2025"],
+      "rows": [
+        ["Car", 80, 92, 115],
+        ["Bus", 36, 39, 43],
+        ["Train", 45, 53, 61]
+      ]
+    },
+    "prompt": "The table shows travel costs in a fictional location, measured in average monthly cost in pounds. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-11",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 2 · Scientific communication",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Researchers increasingly communicate directly with the public through online platforms. Is this a positive or negative development? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-11",
+    "skill": "Writing",
+    "level": "Medium",
+    "title": "Task 1 · workplace training",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Department", "2015", "2020", "2025"],
+      "rows": [
+        ["Operations", 12, 18, 21],
+        ["Sales", 20, 19, 23],
+        ["Engineering", 18, 24, 35]
+      ]
+    },
+    "prompt": "The table shows workplace training in a fictional location, measured in average annual training hours. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-12",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Career transitions",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "As technologies change, people may need to change careers several times. What responsibilities should employers and governments have in supporting this transition? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-12",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · household internet access",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Area", "2012", "2018", "2025"],
+      "rows": [
+        ["Urban", 76, 89, 97],
+        ["Suburban", 64, 82, 94],
+        ["Rural", 40, 63, 86]
+      ]
+    },
+    "prompt": "The table shows household internet access in a fictional location, measured in percentage of households. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-13",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Public spending",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Some believe public funding should prioritise services with measurable short-term results, rather than programmes with uncertain future benefits. To what extent do you agree or disagree? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-13",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · research grants",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Field", "2010", "2015", "2020", "2025"],
+      "rows": [
+        ["Health", 20, 25, 29, 35],
+        ["Education", 15, 18, 19, 21],
+        ["Energy", 10, 17, 24, 39]
+      ]
+    },
+    "prompt": "The table shows research grants in a fictional location, measured in millions of pounds. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-14",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Education data",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Schools use large amounts of student performance data to guide decisions. What benefits does this provide, and what risks should be managed? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-14",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · waste treatment",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Treatment", "2010", "2015", "2020", "2025"],
+      "rows": [
+        ["Landfill", 65, 55, 43, 32],
+        ["Recycling", 25, 28, 34, 39],
+        ["Composting", 10, 17, 23, 29]
+      ]
+    },
+    "prompt": "The table shows waste treatment in a fictional location, measured in percentage of waste. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-15",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Climate adaptation",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Some believe communities should invest mainly in adapting to environmental changes, while others emphasise preventing further change. Discuss both views and give your opinion. Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-15",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · electric vehicle adoption",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Region", "2015", "2018", "2021", "2025"],
+      "rows": [
+        ["Region A", 2, 5, 13, 29],
+        ["Region B", 1, 4, 10, 26],
+        ["Region C", 3, 7, 15, 24]
+      ]
+    },
+    "prompt": "The table shows electric vehicle adoption in a fictional location, measured in percentage of registrations. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-16",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · AI and professional judgement",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Automated tools are increasingly used to support professional decisions. To what extent should organisations retain human judgement in these decisions? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-16",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · postgraduate employment",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Programme", "2014", "2018", "2022", "2025"],
+      "rows": [
+        ["Engineering", 82, 86, 83, 89],
+        ["Business", 78, 80, 79, 85],
+        ["Education", 74, 75, 78, 81]
+      ]
+    },
+    "prompt": "The table shows postgraduate employment in a fictional location, measured in percentage employed within six months. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-17",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Digital access",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Governments increasingly deliver essential services online. What challenges may arise for citizens, and how can governments address them? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-17",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · public service response time",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Service", "2015", "2018", "2022", "2025"],
+      "rows": [
+        ["Licensing", 18, 14, 12, 9],
+        ["Housing", 25, 22, 24, 17],
+        ["Transport", 12, 10, 8, 7]
+      ]
+    },
+    "prompt": "The table shows public service response time in a fictional location, measured in median working days. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-18",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Research uncertainty",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Some argue scientific findings should be communicated only after uncertainties have been resolved. Others believe findings should be shared as they emerge. Discuss both views and give your opinion. Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-18",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · air quality observations",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["City", "2010", "2015", "2020", "2025"],
+      "rows": [
+        ["City A", 55, 42, 39, 31],
+        ["City B", 40, 44, 36, 29],
+        ["City C", 62, 51, 46, 41]
+      ]
+    },
+    "prompt": "The table shows air quality observations in a fictional location, measured in annual mean pollutant concentration in micrograms per cubic metre. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-19",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Global employment",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "International remote work may expand access to higher-paying jobs but also create tensions in local labour markets. Do the advantages outweigh the disadvantages? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-19",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · student course satisfaction",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Delivery mode", "2016", "2019", "2022", "2025"],
+      "rows": [
+        ["Online", 62, 67, 72, 78],
+        ["On-site", 81, 80, 74, 79],
+        ["Blended", 75, 79, 82, 85]
+      ]
+    },
+    "prompt": "The table shows student course satisfaction in a fictional location, measured in percentage satisfied. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-20",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Measuring success",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Organisations often use numerical indicators to evaluate performance. To what extent can such indicators provide a fair measure of success? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-20",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · urban tree coverage",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["District", "2010", "2015", "2020", "2025"],
+      "rows": [
+        ["North", 20, 24, 28, 33],
+        ["Centre", 13, 15, 19, 22],
+        ["South", 32, 31, 30, 29]
+      ]
+    },
+    "prompt": "The table shows urban tree coverage in a fictional location, measured in percentage of area covered by tree canopy. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v3-w2-21",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 2 · Public accountability",
+    "kind": "task2",
+    "minutes": 40,
+    "minWords": 250,
+    "prompt": "Some believe major technology companies should be required to explain how automated decisions affecting the public are made. To what extent do you agree or disagree? Give reasons for your answer and include relevant examples. Write at least 250 words.",
+    "description": "Original Academic-style Task 2 · argument and grammar accuracy",
+    "checklist": [
+      "Answer every part of the prompt",
+      "Clear position and developed ideas",
+      "Specific evidence or examples",
+      "Logical paragraph progression",
+      "Accurate grammar and vocabulary"
+    ],
+    "review": "Review task response, coherence, lexical resource, grammar; revise one paragraph using feedback."
+  },
+  {
+    "id": "v3-w1-21",
+    "skill": "Writing",
+    "level": "Hard",
+    "title": "Task 1 · household energy bills",
+    "kind": "task1",
+    "minutes": 20,
+    "minWords": 150,
+    "description": "Original Academic-style table · fictional data",
+    "table": {
+      "headers": ["Household type", "2015", "2018", "2021", "2025"],
+      "rows": [
+        ["Single person", 60, 68, 75, 95],
+        ["Two adults", 85, 92, 108, 128],
+        ["Family", 120, 131, 142, 169]
+      ]
+    },
+    "prompt": "The table shows household energy bills in a fictional location, measured in average monthly expenditure in pounds. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checklist": [
+      "Paraphrase the introduction",
+      "Clear overview of the main patterns",
+      "Accurate quantitative comparisons",
+      "Group related data",
+      "Accurate tense, articles and comparisons"
+    ],
+    "review": "Write overview first; group key trends, compare exact values without speculation."
+  },
+  {
+    "id": "v4-w2-e-1",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 2 · Public gardens",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "Some people believe city centres should have more public gardens. To what extent do you agree or disagree? Give reasons and relevant examples. Write at least 250 words.",
+    "description": "Original Academic Task 2 · foundation",
+    "checklist": [
+      "Address every part",
+      "State position clearly",
+      "Explain each main idea",
+      "Check articles and agreement",
+      "Review vocabulary and examples"
+    ],
+    "review": "Use clear topic sentences and accurate grammar. Revise one paragraph."
+  },
+  {
+    "id": "v4-w2-e-2",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 2 · School trips",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "Some schools arrange educational trips outside the classroom. Do the advantages outweigh the disadvantages? Give reasons and relevant examples. Write at least 250 words.",
+    "description": "Original Academic Task 2 · foundation",
+    "checklist": [
+      "Address every part",
+      "State position clearly",
+      "Explain each main idea",
+      "Check articles and agreement",
+      "Review vocabulary and examples"
+    ],
+    "review": "Use clear topic sentences and accurate grammar. Revise one paragraph."
+  },
+  {
+    "id": "v4-w2-e-3",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 2 · Flexible hours",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "Some workers prefer fixed working hours, whereas others prefer a flexible schedule. Discuss both views and give your opinion. Give reasons and relevant examples. Write at least 250 words.",
+    "description": "Original Academic Task 2 · foundation",
+    "checklist": [
+      "Address every part",
+      "State position clearly",
+      "Explain each main idea",
+      "Check articles and agreement",
+      "Review vocabulary and examples"
+    ],
+    "review": "Use clear topic sentences and accurate grammar. Revise one paragraph."
+  },
+  {
+    "id": "v4-w2-e-4",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 2 · Learning languages",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "Some people believe students should begin learning a foreign language in primary school. To what extent do you agree or disagree? Give reasons and relevant examples. Write at least 250 words.",
+    "description": "Original Academic Task 2 · foundation",
+    "checklist": [
+      "Address every part",
+      "State position clearly",
+      "Explain each main idea",
+      "Check articles and agreement",
+      "Review vocabulary and examples"
+    ],
+    "review": "Use clear topic sentences and accurate grammar. Revise one paragraph."
+  },
+  {
+    "id": "v4-w2-e-5",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 2 · Local shops",
+    "minutes": 40,
+    "kind": "task2",
+    "minWords": 250,
+    "prompt": "More people buy everyday products online. What are the advantages and disadvantages of this change? Give reasons and relevant examples. Write at least 250 words.",
+    "description": "Original Academic Task 2 · foundation",
+    "checklist": [
+      "Address every part",
+      "State position clearly",
+      "Explain each main idea",
+      "Check articles and agreement",
+      "Review vocabulary and examples"
+    ],
+    "review": "Use clear topic sentences and accurate grammar. Revise one paragraph."
+  },
+  {
+    "id": "v4-w1-e-1",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 1 · Library use",
+    "minutes": 20,
+    "kind": "task1",
+    "minWords": 150,
+    "prompt": "The table compares library use in a fictional area in 2015 and 2025, measured in number of uses in hundreds. Summarise the main features and make relevant comparisons. Write at least 150 words.",
+    "description": "Original Academic Task 1 · fictional values",
+    "table": {
+      "headers": ["Category", "2015", "2025"],
+      "rows": [
+        ["Books", 120, 140],
+        ["Digital resources", 50, 100],
+        ["Workshops", 30, 55]
+      ]
+    },
+    "checklist": [
+      "Paraphrase the introduction",
+      "Give overview",
+      "Compare main figures",
+      "Do not add opinions",
+      "Use accurate grammar"
+    ],
+    "review": "Choose two key changes and make accurate comparisons."
+  },
+  {
+    "id": "v4-w1-e-2",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 1 · Electricity consumption",
+    "minutes": 20,
+    "kind": "task1",
+    "minWords": 150,
+    "prompt": "The table compares electricity consumption in a fictional area in 2015 and 2025, measured in percentage of total electricity. Summarise the main features and make relevant comparisons. Write at least 150 words.",
+    "description": "Original Academic Task 1 · fictional values",
+    "table": {
+      "headers": ["Category", "2015", "2025"],
+      "rows": [
+        ["Homes", 50, 46],
+        ["Business", 35, 40],
+        ["Public services", 15, 14]
+      ]
+    },
+    "checklist": [
+      "Paraphrase the introduction",
+      "Give overview",
+      "Compare main figures",
+      "Do not add opinions",
+      "Use accurate grammar"
+    ],
+    "review": "Choose two key changes and make accurate comparisons."
+  },
+  {
+    "id": "v4-w1-e-3",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 1 · Language courses",
+    "minutes": 20,
+    "kind": "task1",
+    "minWords": 150,
+    "prompt": "The table compares language courses in a fictional area in 2015 and 2025, measured in number of enrolments. Summarise the main features and make relevant comparisons. Write at least 150 words.",
+    "description": "Original Academic Task 1 · fictional values",
+    "table": {
+      "headers": ["Category", "2015", "2025"],
+      "rows": [
+        ["English", 120, 175],
+        ["French", 65, 80],
+        ["Mandarin", 40, 95]
+      ]
+    },
+    "checklist": [
+      "Paraphrase the introduction",
+      "Give overview",
+      "Compare main figures",
+      "Do not add opinions",
+      "Use accurate grammar"
+    ],
+    "review": "Choose two key changes and make accurate comparisons."
+  },
+  {
+    "id": "v4-w1-e-4",
+    "skill": "Writing",
+    "level": "Easy",
+    "title": "Task 1 · Public travel",
+    "minutes": 20,
+    "kind": "task1",
+    "minWords": 150,
+    "prompt": "The table compares public travel in a fictional area in 2015 and 2025, measured in thousands of passenger journeys. Summarise the main features and make relevant comparisons. Write at least 150 words.",
+    "description": "Original Academic Task 1 · fictional values",
+    "table": {
+      "headers": ["Category", "2015", "2025"],
+      "rows": [
+        ["Bus", 70, 80],
+        ["Rail", 35, 55],
+        ["Ferry", 15, 12]
+      ]
+    },
+    "checklist": [
+      "Paraphrase the introduction",
+      "Give overview",
+      "Compare main figures",
+      "Do not add opinions",
+      "Use accurate grammar"
+    ],
+    "review": "Choose two key changes and make accurate comparisons."
+  }
+]

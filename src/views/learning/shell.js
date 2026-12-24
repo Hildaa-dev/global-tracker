@@ -1,0 +1,59 @@
+import { studyUI } from '../../models/core/runtime.js';
+import { savedWords, sectionNames } from '../../models/learning/store.js';
+import { renderReviews, renderSkillMap } from './review.js';
+import { learningButton } from './ui.js';
+import { renderDictation } from '../listening/dictation.js';
+import { $, app } from '../shared/dom.js';
+import { renderVocabulary } from '../vocabulary/collection.js';
+import { renderWriting } from '../writing/challenge.js';
+
+function filterSavedWords() {
+  let n = 0;
+  for (const el of app.querySelectorAll('[data-word]')) {
+    el.hidden = !el.dataset.word.includes(studyUI.collectionFilter.toLowerCase());
+    if (!el.hidden) n++;
+  }
+  if ($('#none9')) $('#none9').hidden = n > 0 || !studyUI.collectionFilter;
+}
+
+function initLearningShell() {
+  $('#nav [data-tab="practice"]').insertAdjacentHTML(
+    'afterend',
+    '<button type="button" data-tab="lab9" class="side-link"><svg aria-hidden="true" class="side-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 4q5-1 9 2 4-3 9-2v15q-5-1-9 2-4-3-9-2zM12 6v15"/></svg>Ruang IELTS</button>',
+  );
+  document.body.insertAdjacentHTML(
+    'beforeend',
+    '<button type="button" hidden class="primary" id="nCapture" data-nine="capture">Simpan kosakata</button>',
+  );
+}
+
+function renderStudyBanner(count, done) {
+  return (
+    '<div class="card nBar"><div><strong>Ruang IELTS · V10</strong><p>' +
+    count +
+    ' review jatuh tempo · ' +
+    (done ? 'Kalimat hari ini selesai' : '3 kalimat hari ini') +
+    '</p></div><div class="row">' +
+    learningButton('Vocabulary Bank', 'page', 0) +
+    learningButton(count ? 'Review sekarang' : 'Kalimat harian', 'page', count ? 1 : 4, true) +
+    '</div></div>'
+  );
+}
+
+function renderLearningWorkspace(total, rows) {
+  return (
+    '<div class="n9"><div class="nFocus"><small>IELTS ACADEMIC · V10</small><h1>Ruang IELTS</h1><p>' +
+    savedWords().length +
+    ' kata tersimpan · ' +
+    total +
+    ' review jatuh tempo</p><div class="row">' +
+    sectionNames.map((x, i) => learningButton(x, 'page', i, i === studyUI.activePane)).join('') +
+    '</div></div>' +
+    [renderVocabulary, renderReviews, renderSkillMap, renderDictation, renderWriting][
+      studyUI.activePane
+    ](rows) +
+    '</div>'
+  );
+}
+
+export { filterSavedWords, initLearningShell, renderStudyBanner, renderLearningWorkspace };

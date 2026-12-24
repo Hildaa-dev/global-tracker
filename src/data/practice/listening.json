@@ -1,0 +1,1904 @@
+[
+  {
+    "id": "l-medium",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Community learning centre orientation",
+    "minutes": 10,
+    "description": "Original spoken announcement · form and note completion.",
+    "audio": "Welcome to the Brookfield Community Learning Centre. Before we begin, I'd like to clarify a few changes to the evening course. The first meeting, which was originally advertised for Tuesday, will now take place on Thursday the fifteenth of April. Please arrive at six fifteen in the evening, because registration closes at six thirty. The course itself is free, although you will need to pay twelve pounds for the workbook. If you already own the second edition, bring it along; the earlier edition is no longer suitable. The room number is twenty-four, on the first floor, not the ground floor as stated on the old timetable. If you are coming by bus, get off at the stop called Market Square. There is limited parking behind the building, but it is reserved for staff. We ask everyone to bring a notebook and a pen. You will not need a laptop for the first session. Finally, please contact the course coordinator, Ms Henson, spelled H E N S O N, if you have any questions. You can reach her through reception before four o'clock on weekdays.",
+    "questions": [
+      {
+        "prompt": "The course begins on ___ (day of the week).",
+        "options": null,
+        "answer": ["Thursday"],
+        "topic": "Distractors & corrections",
+        "explain": "The initial Tuesday date is changed to Thursday."
+      },
+      {
+        "prompt": "Recommended arrival time: ___ (write numbers, e.g. 6:15).",
+        "options": null,
+        "answer": ["6:15", "6.15", "18:15", "6:15 pm"],
+        "topic": "Times & numbers",
+        "explain": "The requested arrival is 6:15, not the registration closing time of 6:30."
+      },
+      {
+        "prompt": "Workbook cost: £___.",
+        "options": null,
+        "answer": ["12", "twelve", "£12"],
+        "topic": "Times & numbers",
+        "explain": "The course is free, but the workbook costs twelve pounds."
+      },
+      {
+        "prompt": "Which edition can existing students bring?",
+        "options": ["First", "Second", "Third", "Any edition"],
+        "answer": ["Second"],
+        "topic": "Distractors & corrections",
+        "explain": "The second edition is acceptable; the earlier one is unsuitable."
+      },
+      {
+        "prompt": "Room number: ___.",
+        "options": null,
+        "answer": ["24", "twenty-four", "twenty four"],
+        "topic": "Times & numbers",
+        "explain": "Room twenty-four is on the first floor."
+      },
+      {
+        "prompt": "Bus stop: ___. (NO MORE THAN TWO WORDS)",
+        "options": null,
+        "answer": ["Market Square"],
+        "topic": "Spelling & names",
+        "explain": "The announcement names Market Square."
+      },
+      {
+        "prompt": "What is NOT required for the first session?",
+        "options": ["A notebook", "A pen", "A laptop", "A workbook"],
+        "answer": ["A laptop"],
+        "topic": "Specific detail",
+        "explain": "The speaker explicitly says a laptop is not required."
+      },
+      {
+        "prompt": "Coordinator's surname: ___.",
+        "options": null,
+        "answer": ["Henson"],
+        "topic": "Spelling & names",
+        "explain": "The surname is spelled H E N S O N."
+      }
+    ]
+  },
+  {
+    "id": "l-hard",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Research seminar: reusable packaging",
+    "minutes": 12,
+    "description": "Original academic talk · note completion, inference and distractors.",
+    "audio": "Today I will describe a pilot study of reusable packaging in three university cafeterias. The project was designed to investigate return behaviour, rather than consumer attitudes in general. Initially we planned to recruit two hundred people, but because several students withdrew before the trial started, the final sample consisted of one hundred and sixty. Each participant received a container and was asked to return it within seventy-two hours. Some of you may wonder why we did not simply charge a deposit. Our preliminary interviews indicated that students were concerned less about the deposit itself than about the inconvenience of returning containers to a single location. Consequently, we installed collection stations near lecture halls, the main library and the sports centre. The library station proved most popular, though this may have reflected its longer opening hours rather than its location. We recorded a return rate of eighty-four percent over the first fortnight. By the end of the trial this had fallen to seventy-six percent. We cannot attribute the decline solely to a loss of enthusiasm: the final week coincided with examinations, when students' routines changed. Another unexpected outcome concerned washing. Our original cost model assumed that containers would be washed at each cafeteria, but the university found that transporting them to a central facility reduced labour requirements. Unfortunately, this introduced additional transport emissions, which the study did not quantify. We therefore advise against judging reusable schemes exclusively by the proportion of items returned. A more comprehensive assessment should include energy, water consumption, transport and the lifespan of the container. Our next study will examine whether reminders sent to students at appropriate times improve return behaviour, without placing too much pressure on participants.",
+    "questions": [
+      {
+        "prompt": "The study was primarily designed to investigate ___ behaviour. (ONE WORD)",
+        "options": null,
+        "answer": ["return"],
+        "topic": "Main idea",
+        "explain": "Opening: return behaviour, rather than consumer attitudes in general."
+      },
+      {
+        "prompt": "Final sample size: ___ participants.",
+        "options": null,
+        "answer": ["160", "one hundred and sixty", "one hundred sixty"],
+        "topic": "Times & numbers",
+        "explain": "200 was the planned sample; 160 remained."
+      },
+      {
+        "prompt": "What was the participants' main concern in preliminary interviews?",
+        "options": [
+          "The amount of the deposit",
+          "Returning containers to a single location",
+          "The design of the container",
+          "The length of the interviews"
+        ],
+        "answer": ["Returning containers to a single location"],
+        "topic": "Distractors & corrections",
+        "explain": "They cared less about the deposit than the inconvenience of one return location."
+      },
+      {
+        "prompt": "Most popular collection station: ___ (ONE WORD).",
+        "options": null,
+        "answer": ["library"],
+        "topic": "Specific detail",
+        "explain": "The library was most popular, but the reason was uncertain."
+      },
+      {
+        "prompt": "Return rate at the end of the trial: ___%.",
+        "options": null,
+        "answer": ["76", "seventy-six", "seventy six"],
+        "topic": "Times & numbers",
+        "explain": "84% was the first fortnight; 76% was the final rate."
+      },
+      {
+        "prompt": "Why does the speaker avoid attributing the decline solely to lost enthusiasm?",
+        "options": [
+          "The survey used incorrect equipment",
+          "Examinations changed students' routines",
+          "The containers were unavailable",
+          "The library closed permanently"
+        ],
+        "answer": ["Examinations changed students' routines"],
+        "topic": "Inference & attitude",
+        "explain": "The final week coincided with exams, providing another plausible explanation."
+      },
+      {
+        "prompt": "A central washing facility reduced ___ requirements. (ONE WORD)",
+        "options": null,
+        "answer": ["labour", "labor"],
+        "topic": "Sentence completion",
+        "explain": "The facility reduced labour requirements; American spelling labor is also accepted."
+      },
+      {
+        "prompt": "Which impact was not quantified?",
+        "options": ["Return behaviour", "Opening hours", "Transport emissions", "Sample size"],
+        "answer": ["Transport emissions"],
+        "topic": "Specific detail",
+        "explain": "The talk directly states transport emissions were not quantified."
+      },
+      {
+        "prompt": "The next trial will investigate the effects of ___ sent to students. (ONE WORD)",
+        "options": null,
+        "answer": ["reminders"],
+        "topic": "Sentence completion",
+        "explain": "The last sentence proposes timing reminders to improve returns."
+      }
+    ]
+  },
+  {
+    "id": "l-foundation",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Booking a community workshop",
+    "minutes": 12,
+    "description": "Original audio script · TTS · mixed IELTS-style questions",
+    "audio": "Good morning and thank you for calling the Millbrook repair workshop. You can register online, although we advise first-time visitors to ring reception. The next workshop is on Saturday the twelfth of June. We had planned an evening session, but the tutor is only available in the morning, so we begin at nine forty-five. Please arrive ten minutes early. The fee is eighteen pounds, which covers tools and replacement materials, but not refreshments. Bring a small household object that needs attention. Electrical appliances are not permitted unless the tutor agrees in advance. Our new address is fourteen Cedar Road, spelled C E D A R, opposite the pharmacy. Some older leaflets show the library address, but we moved last month. There is free bicycle parking next to reception. Cars must be left at the public car park. For cancellation, please contact us at least forty-eight hours before the session. You may transfer your booking to another date without a fee if you notify us in time. Your tutor will be Mr Patel, P A T E L.",
+    "questions": [
+      {
+        "prompt": "Workshop day: ___",
+        "options": null,
+        "answer": ["Saturday"],
+        "topic": "Specific detail",
+        "explain": "The workshop is on Saturday."
+      },
+      {
+        "prompt": "Start time: ___.",
+        "options": null,
+        "answer": ["9:45", "09:45", "9.45"],
+        "topic": "Times & numbers",
+        "explain": "The time is nine forty-five, not the arrival time."
+      },
+      {
+        "prompt": "Fee: £___.",
+        "options": null,
+        "answer": ["18", "eighteen"],
+        "topic": "Times & numbers",
+        "explain": "The fee is eighteen pounds."
+      },
+      {
+        "prompt": "Which item is not included in the fee?",
+        "options": ["Tools", "Replacement materials", "Refreshments"],
+        "answer": ["Refreshments"],
+        "topic": "Specific detail",
+        "explain": "Refreshments are excluded."
+      },
+      {
+        "prompt": "New street name: ___ Road.",
+        "options": null,
+        "answer": ["Cedar"],
+        "topic": "Spelling & names",
+        "explain": "C E D A R."
+      },
+      {
+        "prompt": "What is opposite the venue?",
+        "options": ["Library", "Pharmacy", "Public car park"],
+        "answer": ["Pharmacy"],
+        "topic": "Distractors & corrections",
+        "explain": "The new location is opposite the pharmacy."
+      },
+      {
+        "prompt": "Free parking is provided for ___. ONE WORD.",
+        "options": null,
+        "answer": ["bicycles", "bikes"],
+        "topic": "Specific detail",
+        "explain": "Free bicycle parking is next to reception."
+      },
+      {
+        "prompt": "Minimum cancellation notice: ___ hours.",
+        "options": null,
+        "answer": ["48", "forty-eight", "forty eight"],
+        "topic": "Times & numbers",
+        "explain": "Forty-eight hours."
+      },
+      {
+        "prompt": "The tutor's surname: ___.",
+        "options": null,
+        "answer": ["Patel"],
+        "topic": "Spelling & names",
+        "explain": "P A T E L."
+      }
+    ]
+  },
+  {
+    "id": "l-research",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Seminar on evaluating online courses",
+    "minutes": 12,
+    "description": "Original audio script · TTS · mixed IELTS-style questions",
+    "audio": "For our next seminar, I'd like to report a comparison of two designs for an introductory online course. We initially intended to use examination marks as the main outcome, but the instructors felt that the assessment mainly rewarded recall. We instead measured whether participants could solve an unfamiliar problem. A hundred and eighty learners began the programme, though only a hundred and forty completed both assessments. One version gave students a detailed worked example before each problem. The other offered shorter hints, which learners could request when needed. Contrary to our expectations, the full-example group completed the immediate exercises more quickly. At a follow-up two weeks later, however, the hint group performed slightly better on unfamiliar problems. We cannot claim that the hints alone caused the effect, because learners selected their own study times and we did not track time spent outside the platform. Interviews suggested that students appreciated the examples when starting a topic, but wanted less guidance as they gained confidence. Consequently, our recommendation is to gradually reduce support, rather than select one method for every learner. The programme's completion rate was lower than expected, particularly among students with irregular working hours. Next year we will test a version with downloadable exercises that can be completed offline, and we plan to measure retention after six weeks rather than two.",
+    "questions": [
+      {
+        "prompt": "What outcome replaced examination marks?",
+        "options": [
+          "Completion rate",
+          "Solving an unfamiliar problem",
+          "Number of hints",
+          "Student enrolment"
+        ],
+        "answer": ["Solving an unfamiliar problem"],
+        "topic": "Main idea",
+        "explain": "They wanted transfer rather than recall."
+      },
+      {
+        "prompt": "Number completing both assessments: ___.",
+        "options": null,
+        "answer": ["140", "one hundred and forty", "one hundred forty"],
+        "topic": "Times & numbers",
+        "explain": "180 began; 140 completed."
+      },
+      {
+        "prompt": "Which group finished immediate exercises faster?",
+        "options": ["Hint group", "Full-example group", "Neither group"],
+        "answer": ["Full-example group"],
+        "topic": "Distractors & corrections",
+        "explain": "The example group finished more quickly despite expectations."
+      },
+      {
+        "prompt": "The follow-up occurred after ___ weeks.",
+        "options": null,
+        "answer": ["2", "two"],
+        "topic": "Times & numbers",
+        "explain": "The first follow-up took two weeks."
+      },
+      {
+        "prompt": "The researcher avoids a causal claim because:",
+        "options": [
+          "No tests were used",
+          "Outside study time was not tracked",
+          "The platform was inaccessible",
+          "No hints were offered"
+        ],
+        "answer": ["Outside study time was not tracked"],
+        "topic": "Inference & attitude",
+        "explain": "Study time outside the platform was unmeasured."
+      },
+      {
+        "prompt": "Interviewees wanted less ___ as confidence increased. ONE WORD.",
+        "options": null,
+        "answer": ["guidance"],
+        "topic": "Sentence completion",
+        "explain": "They wanted less guidance as they gained confidence."
+      },
+      {
+        "prompt": "The recommended approach is to gradually reduce ___. ONE WORD.",
+        "options": null,
+        "answer": ["support"],
+        "topic": "Summary completion",
+        "explain": "The speaker specifically recommends gradually reducing support."
+      },
+      {
+        "prompt": "Who had particularly low completion rates?",
+        "options": [
+          "Full-time tutors",
+          "Students with irregular working hours",
+          "Students without exams"
+        ],
+        "answer": ["Students with irregular working hours"],
+        "topic": "Specific detail",
+        "explain": "Irregular schedules were associated with lower completion."
+      },
+      {
+        "prompt": "The next version will offer downloadable exercises for ___ use. ONE WORD.",
+        "options": null,
+        "answer": ["offline"],
+        "topic": "Sentence completion",
+        "explain": "The exercises can be completed offline."
+      },
+      {
+        "prompt": "Future follow-up interval: ___ weeks.",
+        "options": null,
+        "answer": ["6", "six"],
+        "topic": "Times & numbers",
+        "explain": "Six weeks rather than two."
+      }
+    ]
+  },
+  {
+    "id": "l-museum",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Museum exhibition planning",
+    "minutes": 12,
+    "description": "Original audio script · TTS · mixed IELTS-style questions",
+    "audio": "Welcome to our planning meeting for the new exhibition on craftsmanship. Although we originally allocated most of our budget to interactive screens, a survey revealed that visitors were more interested in seeing how objects were actually made. We have therefore decided to fund demonstrations by local makers. These demonstrations will take place in the east gallery, not the main hall, as noise from the entrance might interfere. We will keep the digital displays in the corridor, but simplify the instructions. We considered running the demonstrations every afternoon. However, because the makers have other commitments, the provisional schedule is three sessions each week. We might add a weekend session if demand justifies it. In terms of audience evaluation, please avoid equating high attendance with successful learning. At the exit, visitors will be asked to explain one technique in their own words. We will compare these responses with answers recorded before entry. We will not collect names, although each visitor can use a random code to match the two answers. There is a particular concern about accessibility. Some of the proposed tables are too high for wheelchair users, and we are investigating adjustable work surfaces. We will also provide printed explanations in large type. We cannot yet promise interpretation in multiple languages because the funding application is pending. Finally, the launch has moved from the fourth to the eleventh of September. Volunteers should attend training on the seventh, and all equipment must arrive by the fifth.",
+    "questions": [
+      {
+        "prompt": "What did the visitor survey suggest prioritising?",
+        "options": ["Interactive screens", "Demonstrations by makers", "More ticket desks"],
+        "answer": ["Demonstrations by makers"],
+        "topic": "Distractors & corrections",
+        "explain": "The budget was redirected toward actual demonstrations."
+      },
+      {
+        "prompt": "Demonstration venue: ___ gallery.",
+        "options": null,
+        "answer": ["east"],
+        "topic": "Specific detail",
+        "explain": "East gallery instead of the main hall."
+      },
+      {
+        "prompt": "How many weekly sessions are currently planned?",
+        "options": null,
+        "answer": ["3", "three"],
+        "topic": "Times & numbers",
+        "explain": "Three sessions provisional."
+      },
+      {
+        "prompt": "What will visitors explain at the exit?",
+        "options": ["A technique", "A budget", "Their occupation"],
+        "answer": ["A technique"],
+        "topic": "Specific detail",
+        "explain": "The exit question asks visitors to explain a technique."
+      },
+      {
+        "prompt": "Responses will be matched using a random ___.",
+        "options": null,
+        "answer": ["code"],
+        "topic": "Sentence completion",
+        "explain": "No names; a random code links answers."
+      },
+      {
+        "prompt": "The tables may need adjustable work ___.",
+        "options": null,
+        "answer": ["surfaces"],
+        "topic": "Sentence completion",
+        "explain": "Adjustable work surfaces."
+      },
+      {
+        "prompt": "Printed explanations will be available in large ___.",
+        "options": null,
+        "answer": ["type"],
+        "topic": "Specific detail",
+        "explain": "Large type is planned."
+      },
+      {
+        "prompt": "Which service remains uncertain?",
+        "options": ["Printed guides", "Multilingual interpretation", "Demonstrations"],
+        "answer": ["Multilingual interpretation"],
+        "topic": "Inference & attitude",
+        "explain": "Funding for language interpretation is pending."
+      },
+      {
+        "prompt": "New launch date: ___ September.",
+        "options": null,
+        "answer": ["11", "11th", "eleven", "eleventh"],
+        "topic": "Times & numbers",
+        "explain": "Moved from 4 to 11 September."
+      },
+      {
+        "prompt": "Volunteer training date: ___ September.",
+        "options": null,
+        "answer": ["7", "7th", "seven", "seventh"],
+        "topic": "Times & numbers",
+        "explain": "Training on the seventh."
+      }
+    ]
+  },
+  {
+    "id": "v2-l-class",
+    "skill": "Listening",
+    "level": "Easy",
+    "title": "Book a language class",
+    "minutes": 7,
+    "description": "Audio sintetis original · form completion dan detail",
+    "audio": "Receptionist: Good morning. The beginner class meets on Tuesday at ten fifteen. The classroom is number twelve. Please bring a notebook. The course costs forty pounds. You can pay at reception.",
+    "questions": [
+      {
+        "prompt": "Day: ONE WORD.",
+        "options": null,
+        "answer": ["Tuesday"],
+        "topic": "Spelling & names",
+        "explain": "The class meets on Tuesday."
+      },
+      {
+        "prompt": "Time:",
+        "options": ["10:15", "10:50", "12:10"],
+        "answer": ["10:15"],
+        "topic": "Times & numbers",
+        "explain": "Ten fifteen is 10:15."
+      },
+      {
+        "prompt": "Room number: ONE NUMBER.",
+        "options": null,
+        "answer": ["12"],
+        "topic": "Times & numbers",
+        "explain": "Room twelve."
+      },
+      {
+        "prompt": "Bring a: ONE WORD.",
+        "options": null,
+        "answer": ["notebook"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The receptionist asks for a notebook."
+      },
+      {
+        "prompt": "Course fee: ONE NUMBER.",
+        "options": null,
+        "answer": ["40"],
+        "topic": "Times & numbers",
+        "explain": "Forty pounds."
+      }
+    ]
+  },
+  {
+    "id": "v2-l-clinic",
+    "skill": "Listening",
+    "level": "Easy",
+    "title": "A library appointment",
+    "minutes": 7,
+    "description": "Audio sintetis original · form completion dan detail",
+    "audio": "Hello, this is a message for Maya. Your library appointment is on Thursday at half past two. Please go to the second floor and ask for Mr Green. Bring your membership card. If you cannot come, call us before Wednesday.",
+    "questions": [
+      {
+        "prompt": "Appointment day: ONE WORD.",
+        "options": null,
+        "answer": ["Thursday"],
+        "topic": "Spelling & names",
+        "explain": "Thursday is stated."
+      },
+      {
+        "prompt": "Time:",
+        "options": ["2:30", "2:15", "3:30"],
+        "answer": ["2:30"],
+        "topic": "Times & numbers",
+        "explain": "Half past two is 2:30."
+      },
+      {
+        "prompt": "Floor:",
+        "options": ["First", "Second", "Third"],
+        "answer": ["Second"],
+        "topic": "Evidence & paraphrase",
+        "explain": "Go to the second floor."
+      },
+      {
+        "prompt": "Surname: ONE WORD.",
+        "options": null,
+        "answer": ["Green"],
+        "topic": "Spelling & names",
+        "explain": "Ask for Mr Green."
+      },
+      {
+        "prompt": "Bring your membership ___. ONE WORD.",
+        "options": null,
+        "answer": ["card"],
+        "topic": "Evidence & paraphrase",
+        "explain": "Bring your membership card."
+      }
+    ]
+  },
+  {
+    "id": "v2-l-trip",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Field trip arrangements",
+    "minutes": 7,
+    "description": "Audio sintetis original · form completion dan detail",
+    "audio": "Tutor: We originally planned to leave at eight thirty, but the bus company has changed the departure to nine fifteen. Meet at the south entrance, not the main gate. Lunch is included in the ticket, although you should bring your own water. The geology walk was planned for the afternoon; because of rain it will now come before the museum visit. Please submit your permission form by Friday.",
+    "questions": [
+      {
+        "prompt": "Confirmed departure:",
+        "options": ["8:30", "9:15", "9:50"],
+        "answer": ["9:15"],
+        "topic": "Distractors & corrections",
+        "explain": "The earlier departure was changed."
+      },
+      {
+        "prompt": "Meeting entrance: ONE WORD.",
+        "options": null,
+        "answer": ["south"],
+        "topic": "Distractors & corrections",
+        "explain": "South entrance replaces the main gate."
+      },
+      {
+        "prompt": "Bring your own ___. ONE WORD.",
+        "options": null,
+        "answer": ["water"],
+        "topic": "Evidence & paraphrase",
+        "explain": "Lunch is included but water is not."
+      },
+      {
+        "prompt": "First activity:",
+        "options": ["Museum visit", "Geology walk", "Lunch"],
+        "answer": ["Geology walk"],
+        "topic": "Distractors & corrections",
+        "explain": "Walk is moved before the museum."
+      },
+      {
+        "prompt": "Permission form deadline: ONE WORD.",
+        "options": null,
+        "answer": ["Friday"],
+        "topic": "Times & numbers",
+        "explain": "Submit by Friday."
+      }
+    ]
+  },
+  {
+    "id": "v2-l-lab",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Research volunteer briefing",
+    "minutes": 7,
+    "description": "Audio sintetis original · form completion dan detail",
+    "audio": "Coordinator: The survey itself takes about twenty minutes, but allow forty minutes for the whole visit including instructions. We used to reimburse travel in cash; this term it is paid by bank transfer. You should avoid coffee for two hours before arrival, but ordinary meals are fine. The waiting area is beside the pharmacy, opposite the lift. If you need to cancel, email research support rather than telephone the lab.",
+    "questions": [
+      {
+        "prompt": "Whole visit duration in minutes: ONE NUMBER.",
+        "options": null,
+        "answer": ["40"],
+        "topic": "Times & numbers",
+        "explain": "Twenty is survey only; forty is total."
+      },
+      {
+        "prompt": "Travel reimbursement:",
+        "options": ["Cash", "Bank transfer", "Voucher"],
+        "answer": ["Bank transfer"],
+        "topic": "Distractors & corrections",
+        "explain": "The method changed from cash."
+      },
+      {
+        "prompt": "Avoid before arrival: ONE WORD.",
+        "options": null,
+        "answer": ["coffee"],
+        "topic": "Evidence & paraphrase",
+        "explain": "Avoid coffee for two hours."
+      },
+      {
+        "prompt": "Waiting area opposite the: ONE WORD.",
+        "options": null,
+        "answer": ["lift"],
+        "topic": "Evidence & paraphrase",
+        "explain": "It is beside pharmacy, opposite lift."
+      },
+      {
+        "prompt": "How to cancel?",
+        "options": ["Email", "Telephone", "In person"],
+        "answer": ["Email"],
+        "topic": "Distractors & corrections",
+        "explain": "Email rather than telephone."
+      }
+    ]
+  },
+  {
+    "id": "v2-l-seminar",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Seminar · evaluating training",
+    "minutes": 10,
+    "description": "Audio sintetis original · form completion dan detail",
+    "audio": "Lecturer: The pilot training programme appeared effective because participants finished tasks more quickly. However, the follow-up showed that accuracy had declined, especially on unfamiliar tasks. We initially attributed this to insufficient content, but interviews suggested that learners were rushing because speed was rewarded. For the next trial, supervisors will record both time and errors, and the final assessment will include a task not covered during training. The trial will last six weeks, not four as announced in the initial schedule.",
+    "questions": [
+      {
+        "prompt": "Initial apparent improvement:",
+        "options": ["Accuracy", "Speed", "Retention"],
+        "answer": ["Speed"],
+        "topic": "Evidence & paraphrase",
+        "explain": "Tasks were completed more quickly."
+      },
+      {
+        "prompt": "What declined in the follow-up? ONE WORD.",
+        "options": null,
+        "answer": ["accuracy"],
+        "topic": "Evidence & paraphrase",
+        "explain": "Accuracy declined."
+      },
+      {
+        "prompt": "Likely explanation according to interviews:",
+        "options": ["Insufficient content", "Incentive to rush", "Lack of supervisors"],
+        "answer": ["Incentive to rush"],
+        "topic": "Distractors & corrections",
+        "explain": "The initial content explanation was replaced by speed incentives."
+      },
+      {
+        "prompt": "Final assessment includes a task not covered during ___. ONE WORD.",
+        "options": null,
+        "answer": ["training"],
+        "topic": "Evidence & paraphrase",
+        "explain": "An unfamiliar task will be included."
+      },
+      {
+        "prompt": "Revised trial length in weeks: ONE NUMBER.",
+        "options": null,
+        "answer": ["6"],
+        "topic": "Distractors & corrections",
+        "explain": "Six replaces four."
+      }
+    ]
+  },
+  {
+    "id": "v2-l-museum",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Project discussion · museum access",
+    "minutes": 10,
+    "description": "Audio sintetis original · form completion dan detail",
+    "audio": "Ellie: I thought the main barrier was the entrance fee. Ravi: That may affect some visitors, but our interviews show that opening times are a bigger issue for shift workers. Ellie: So should we extend hours every day? Ravi: The budget would not allow that. Two weekday evenings would be feasible, and we can compare attendance with weekends. Ellie: The survey form currently asks about overall satisfaction, but we ought to ask which services people actually used. Ravi: Exactly. We also need to avoid counting repeat visitors as new visitors. Ellie: Let us collect data for eight weeks before deciding whether to extend the pilot.",
+    "questions": [
+      {
+        "prompt": "Main issue for shift workers:",
+        "options": ["Entrance fee", "Opening times", "Transport"],
+        "answer": ["Opening times"],
+        "topic": "Distractors & corrections",
+        "explain": "Ravi contrasts fees and opening times."
+      },
+      {
+        "prompt": "Feasible evening openings per week: ONE NUMBER.",
+        "options": null,
+        "answer": ["2"],
+        "topic": "Times & numbers",
+        "explain": "Two weekday evenings."
+      },
+      {
+        "prompt": "The survey should ask about which ___ visitors used. ONE WORD.",
+        "options": null,
+        "answer": ["services"],
+        "topic": "Evidence & paraphrase",
+        "explain": "Ellie wants to ask which services were used."
+      },
+      {
+        "prompt": "A counting risk is treating ___ visitors as new. ONE WORD.",
+        "options": null,
+        "answer": ["repeat"],
+        "topic": "Evidence & paraphrase",
+        "explain": "Ravi explains this risk."
+      },
+      {
+        "prompt": "Pilot evaluation period in weeks: ONE NUMBER.",
+        "options": null,
+        "answer": ["8"],
+        "topic": "Times & numbers",
+        "explain": "Data collection lasts eight weeks."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-1",
+    "skill": "Listening",
+    "level": "Easy",
+    "title": "Listening · Book a room",
+    "minutes": 6,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "The meeting room is available on Wednesday at eleven. It is room fourteen. Please bring a laptop, and collect the key from reception before the meeting. The charge for the room is twenty pounds.",
+    "questions": [
+      {
+        "prompt": "Day — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["Wednesday"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: Wednesday."
+      },
+      {
+        "prompt": "Time",
+        "options": ["11:00", "11:30", "10:00"],
+        "answer": ["11:00"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 11:00."
+      },
+      {
+        "prompt": "Room number",
+        "options": ["12", "14", "40"],
+        "answer": ["14"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 14."
+      },
+      {
+        "prompt": "Collect the key from — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["reception"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: reception."
+      },
+      {
+        "prompt": "Charge in pounds",
+        "options": ["20", "40", "12"],
+        "answer": ["20"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 20."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-2",
+    "skill": "Listening",
+    "level": "Easy",
+    "title": "Listening · Community classes",
+    "minutes": 6,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "The cooking class starts on Saturday at nine thirty. It will be held in the community kitchen, not the main hall. Bring an apron. The registration deadline is Thursday, and the course fee is twelve pounds.",
+    "questions": [
+      {
+        "prompt": "Day — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["Saturday"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: Saturday."
+      },
+      {
+        "prompt": "Time",
+        "options": ["9:30", "10:30", "9:15"],
+        "answer": ["9:30"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 9:30."
+      },
+      {
+        "prompt": "Venue",
+        "options": ["library", "community kitchen", "main hall"],
+        "answer": ["community kitchen"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: community kitchen."
+      },
+      {
+        "prompt": "Bring — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["apron"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: apron."
+      },
+      {
+        "prompt": "Registration deadline",
+        "options": ["Thursday", "Monday", "Friday"],
+        "answer": ["Thursday"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: Thursday."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-3",
+    "skill": "Listening",
+    "level": "Easy",
+    "title": "Listening · Job fair",
+    "minutes": 6,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "The careers fair opens at ten on Friday. Please use the north entrance, close to the station. The interview workshop begins at eleven and lasts forty minutes. You should bring a printed CV. There is no registration fee.",
+    "questions": [
+      {
+        "prompt": "Opening day — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["Friday"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: Friday."
+      },
+      {
+        "prompt": "Entrance",
+        "options": ["north", "west", "south"],
+        "answer": ["north"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: north."
+      },
+      {
+        "prompt": "Workshop start",
+        "options": ["12:00", "11:00", "10:00"],
+        "answer": ["11:00"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: 11:00."
+      },
+      {
+        "prompt": "Workshop duration in minutes — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["40"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 40."
+      },
+      {
+        "prompt": "Bring a printed",
+        "options": ["CV", "map", "ticket"],
+        "answer": ["CV"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: CV."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-4",
+    "skill": "Listening",
+    "level": "Easy",
+    "title": "Listening · Gym induction",
+    "minutes": 6,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "Your induction is on Monday at half past four. Meet the trainer beside the reception desk. The short tour lasts fifteen minutes, then you will spend thirty minutes learning to use the equipment. Please bring a towel and a water bottle.",
+    "questions": [
+      {
+        "prompt": "Day — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["Monday"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: Monday."
+      },
+      {
+        "prompt": "Time",
+        "options": ["4:30", "5:30", "4:15"],
+        "answer": ["4:30"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 4:30."
+      },
+      {
+        "prompt": "Meeting point",
+        "options": ["cafeteria", "reception desk", "locker room"],
+        "answer": ["reception desk"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: reception desk."
+      },
+      {
+        "prompt": "Tour duration in minutes — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["15"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 15."
+      },
+      {
+        "prompt": "Bring a towel and a",
+        "options": ["water bottle", "passport", "notebook"],
+        "answer": ["water bottle"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The final information stated in the recording is: water bottle."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-5",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Listening · Conference booking",
+    "minutes": 8,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "We had initially reserved the Cedar room, but a larger group has booked it. Your session will now use the Willow room. The talk starts at half past nine rather than ten. Coffee is provided, but the lunch break is self-funded. Please email your slides by Tuesday evening. We can print twenty copies of the summary, not thirty as originally requested.",
+    "questions": [
+      {
+        "prompt": "Room — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["Willow"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: Willow."
+      },
+      {
+        "prompt": "Start time",
+        "options": ["9:30", "10:30", "10:00"],
+        "answer": ["9:30"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 9:30."
+      },
+      {
+        "prompt": "Not included",
+        "options": ["slides", "lunch", "coffee"],
+        "answer": ["lunch"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: lunch."
+      },
+      {
+        "prompt": "Slides deadline — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["Tuesday"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: Tuesday."
+      },
+      {
+        "prompt": "Copies",
+        "options": ["20", "12", "30"],
+        "answer": ["20"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 20."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-6",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Listening · Fieldwork kit",
+    "minutes": 8,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "The fieldwork originally required a camera, but students can use a phone instead. A notebook is still essential. We will meet at the eastern gate, because repairs have closed the western one. The afternoon sampling exercise will last seventy-five minutes, slightly longer than the original estimate of an hour. Please submit your observations through the portal on Monday.",
+    "questions": [
+      {
+        "prompt": "Required item — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["notebook"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: notebook."
+      },
+      {
+        "prompt": "Meeting gate",
+        "options": ["eastern", "north", "western"],
+        "answer": ["eastern"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: eastern."
+      },
+      {
+        "prompt": "Duration in minutes",
+        "options": ["45", "75", "60"],
+        "answer": ["75"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 75."
+      },
+      {
+        "prompt": "Submission medium — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["portal"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: portal."
+      },
+      {
+        "prompt": "Deadline",
+        "options": ["Monday", "Friday", "Tuesday"],
+        "answer": ["Monday"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: Monday."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-7",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Listening · Library orientation",
+    "minutes": 8,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "The induction was scheduled for the second floor, but it has moved to the ground floor due to lift maintenance. The talk begins at two fifteen. It covers the catalogue first, then the reservation system. The printing demonstration is cancelled. Students should log in using their university email address rather than their student number.",
+    "questions": [
+      {
+        "prompt": "Location",
+        "options": ["second floor", "first floor", "ground floor"],
+        "answer": ["ground floor"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: ground floor."
+      },
+      {
+        "prompt": "Start time",
+        "options": ["2:15", "2:30", "2:50"],
+        "answer": ["2:15"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 2:15."
+      },
+      {
+        "prompt": "First topic",
+        "options": ["printing", "catalogue", "reservation system"],
+        "answer": ["catalogue"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: catalogue."
+      },
+      {
+        "prompt": "Cancelled demonstration — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["printing"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: printing."
+      },
+      {
+        "prompt": "Login credential",
+        "options": ["university email address", "phone number", "student number"],
+        "answer": ["university email address"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: university email address."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-8",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Listening · Internship schedule",
+    "minutes": 8,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "The placement begins in June. Applicants used to complete a written test, but this year they will submit a short recorded presentation instead. The deadline is the twenty-third of March. Successful candidates receive a transport allowance, although accommodation is not provided. The project supervisor will contact participants two weeks before the start date.",
+    "questions": [
+      {
+        "prompt": "Start month — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["June"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: June."
+      },
+      {
+        "prompt": "Application task",
+        "options": ["recorded presentation", "group interview", "written test"],
+        "answer": ["recorded presentation"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: recorded presentation."
+      },
+      {
+        "prompt": "Deadline",
+        "options": ["23 May", "23 March", "13 March"],
+        "answer": ["23 March"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 23 March."
+      },
+      {
+        "prompt": "Provided",
+        "options": ["accommodation", "laptop", "transport allowance"],
+        "answer": ["transport allowance"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: transport allowance."
+      },
+      {
+        "prompt": "Contact lead time",
+        "options": ["two weeks", "one month", "two days"],
+        "answer": ["two weeks"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: two weeks."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-9",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Listening · Volunteer festival",
+    "minutes": 8,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "We have enough volunteers for ticket sales, but still need people to guide visitors. The information desk opens at eight forty-five, fifteen minutes earlier than the original plan. Volunteers should wear blue shirts, not green, so they are identifiable. Lunch vouchers will be available from the coordinator. The briefing has moved from Friday evening to Saturday morning.",
+    "questions": [
+      {
+        "prompt": "Needed role",
+        "options": ["sell tickets", "perform", "guide visitors"],
+        "answer": ["guide visitors"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: guide visitors."
+      },
+      {
+        "prompt": "Desk opening",
+        "options": ["8:45", "8:15", "9:00"],
+        "answer": ["8:45"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: 8:45."
+      },
+      {
+        "prompt": "Shirt colour",
+        "options": ["white", "blue", "green"],
+        "answer": ["blue"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: blue."
+      },
+      {
+        "prompt": "Vouchers from — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["coordinator"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: coordinator."
+      },
+      {
+        "prompt": "Briefing",
+        "options": ["Saturday morning", "Sunday morning", "Friday evening"],
+        "answer": ["Saturday morning"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: Saturday morning."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-10",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Listening · Survey briefing",
+    "minutes": 8,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "The digital survey was redesigned after the pilot. It now asks respondents about frequency of service use rather than satisfaction alone. The previous ten-minute estimate was too short; allow fifteen minutes. Interviewers must invite a random selection of users, not just people who appear interested. Responses are anonymised before analysis. We plan to discuss the findings in a meeting next month.",
+    "questions": [
+      {
+        "prompt": "New focus",
+        "options": ["satisfaction alone", "income", "frequency of service use"],
+        "answer": ["frequency of service use"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: frequency of service use."
+      },
+      {
+        "prompt": "Duration in minutes",
+        "options": ["15", "50", "10"],
+        "answer": ["15"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 15."
+      },
+      {
+        "prompt": "Selection",
+        "options": ["staff only", "random selection", "interested users only"],
+        "answer": ["random selection"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: random selection."
+      },
+      {
+        "prompt": "Before analysis responses are — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["anonymised"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: anonymised."
+      },
+      {
+        "prompt": "Discussion timing",
+        "options": ["next month", "tomorrow", "next week"],
+        "answer": ["next month"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: next month."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-11",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Listening · Museum tour",
+    "minutes": 8,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "The guided tour now begins at the sculpture gallery because the history room is closed. The original ninety-minute tour has been reduced to sixty minutes. Photographs are permitted without flash, but recording the guide's voice is not. The guide will explain how the objects were restored rather than give a general history of the building. The final activity is a short discussion.",
+    "questions": [
+      {
+        "prompt": "Starting gallery — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["sculpture"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: sculpture."
+      },
+      {
+        "prompt": "Duration in minutes",
+        "options": ["60", "16", "90"],
+        "answer": ["60"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 60."
+      },
+      {
+        "prompt": "Allowed",
+        "options": ["flash photographs", "photographs without flash", "recording voice"],
+        "answer": ["photographs without flash"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: photographs without flash."
+      },
+      {
+        "prompt": "Main topic — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["restoration"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: restoration."
+      },
+      {
+        "prompt": "Final activity",
+        "options": ["discussion", "film", "quiz"],
+        "answer": ["discussion"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: discussion."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-12",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Listening · Assessing a workplace trial",
+    "minutes": 10,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "Analyst: The pilot seemed to reduce response time, but we discovered that simpler requests were assigned to the new system more often. We cannot attribute the improvement solely to the software. For the next trial, requests will be allocated randomly. The new assessment will include accuracy and customer satisfaction, not speed alone. We agreed to extend the trial from three weeks to six because rare errors may not appear in a short study.",
+    "questions": [
+      {
+        "prompt": "Initial apparent improvement",
+        "options": ["accuracy", "customer satisfaction", "response time"],
+        "answer": ["response time"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: response time."
+      },
+      {
+        "prompt": "Main confounding factor",
+        "options": ["simpler requests", "higher wages", "fewer employees"],
+        "answer": ["simpler requests"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: simpler requests."
+      },
+      {
+        "prompt": "Next allocation method",
+        "options": ["by employee choice", "randomly", "by customer age"],
+        "answer": ["randomly"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: randomly."
+      },
+      {
+        "prompt": "New measure alongside accuracy",
+        "options": ["advertising cost", "office size", "customer satisfaction"],
+        "answer": ["customer satisfaction"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: customer satisfaction."
+      },
+      {
+        "prompt": "Revised trial duration in weeks",
+        "options": ["6", "8", "3"],
+        "answer": ["6"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 6."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-13",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Listening · Urban trees seminar",
+    "minutes": 10,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "Lecturer: Tree cover is often reported as a city-wide average. That figure can hide the fact that some neighbourhoods have much less shade than others. Our study therefore measures pedestrian exposure along routes, rather than using canopy area alone. Initial tests used satellite images, but we added street observations because they capture conditions at ground level. The analysis excludes rainy days, as our specific aim is to compare conditions during hot dry weather. The results are intended to inform planting priorities, not predict every health outcome.",
+    "questions": [
+      {
+        "prompt": "City-wide average hides",
+        "options": ["tree species names", "road maintenance", "unequal shade distribution"],
+        "answer": ["unequal shade distribution"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: unequal shade distribution."
+      },
+      {
+        "prompt": "New measure",
+        "options": ["pedestrian exposure", "traffic speed", "canopy area alone"],
+        "answer": ["pedestrian exposure"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: pedestrian exposure."
+      },
+      {
+        "prompt": "Added method",
+        "options": ["soil chemical tests", "street observations", "telephone polling"],
+        "answer": ["street observations"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: street observations."
+      },
+      {
+        "prompt": "Excluded days",
+        "options": ["hot days", "weekdays", "rainy days"],
+        "answer": ["rainy days"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: rainy days."
+      },
+      {
+        "prompt": "Intended use",
+        "options": ["planting priorities", "remove all trees", "predict all health outcomes"],
+        "answer": ["planting priorities"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: planting priorities."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-14",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Listening · Planning a study",
+    "minutes": 10,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "A: I thought the interviews should happen after the new course ends. B: That would miss changes during the course. Let's interview a small sample both halfway through and afterwards. A: Should we invite the highest scoring students? B: No, include learners with different outcomes. We can use the survey to identify them. A: We still need permission to quote participants. B: Yes, anonymise responses and ask for separate consent for quotations. We should finish data collection before the examination period.",
+    "questions": [
+      {
+        "prompt": "Interview timing",
+        "options": ["afterwards only", "before only", "midway and afterwards"],
+        "answer": ["midway and afterwards"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: midway and afterwards."
+      },
+      {
+        "prompt": "Sampling",
+        "options": ["different outcomes", "lowest scores only", "highest scores only"],
+        "answer": ["different outcomes"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: different outcomes."
+      },
+      {
+        "prompt": "Use survey to",
+        "options": ["publish names", "identify participants", "calculate grades"],
+        "answer": ["identify participants"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: identify participants."
+      },
+      {
+        "prompt": "Separate consent needed for — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["quotations"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: quotations."
+      },
+      {
+        "prompt": "Finish before",
+        "options": ["examination period", "registration", "summer holiday"],
+        "answer": ["examination period"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: examination period."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-15",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Listening · Public transport model",
+    "minutes": 10,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "Researcher: Our first model assumed commuters chose the cheapest travel option. Interviews revealed that reliability was often more important than price for people with fixed shifts. We added waiting-time variability to the model. This improved its ability to describe observed choices, though it did not demonstrate that changing reliability alone would alter behaviour. Next we plan a trial comparing real passenger responses on two routes, using existing tickets rather than introducing new fares.",
+    "questions": [
+      {
+        "prompt": "Initial assumption",
+        "options": ["fastest option", "most frequent option", "cheapest option"],
+        "answer": ["cheapest option"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: cheapest option."
+      },
+      {
+        "prompt": "Interview finding",
+        "options": ["reliability mattered", "everyone drives", "price irrelevant to all"],
+        "answer": ["reliability mattered"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: reliability mattered."
+      },
+      {
+        "prompt": "Added variable",
+        "options": ["ticket colour", "waiting-time variability", "driver age"],
+        "answer": ["waiting-time variability"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: waiting-time variability."
+      },
+      {
+        "prompt": "Model does not prove",
+        "options": ["observed choices", "fare exists", "causal effect"],
+        "answer": ["causal effect"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: causal effect."
+      },
+      {
+        "prompt": "Trial uses",
+        "options": ["existing tickets", "free taxis", "new fares"],
+        "answer": ["existing tickets"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: existing tickets."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-16",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Listening · Training transfer discussion",
+    "minutes": 10,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "Tutor: Many learners achieved high scores on familiar exercises. The concerning part was their performance on a task with a different layout. We first suspected that the instruction was too short, but the interviews showed that some learners had memorised steps without understanding when to use them. We are adding exercises in which learners must explain their choices. The assessment will take place one week after the course rather than immediately afterwards, and it will use previously unseen material.",
+    "questions": [
+      {
+        "prompt": "Weak performance on",
+        "options": ["familiar exercise", "attendance", "different layout"],
+        "answer": ["different layout"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: different layout."
+      },
+      {
+        "prompt": "Interview explanation",
+        "options": ["memorised steps", "device failures", "course fee"],
+        "answer": ["memorised steps"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: memorised steps."
+      },
+      {
+        "prompt": "New exercise",
+        "options": ["memorise more steps", "explain choices", "copy solutions"],
+        "answer": ["explain choices"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: explain choices."
+      },
+      {
+        "prompt": "Assessment timing",
+        "options": ["immediately after", "before course", "one week after"],
+        "answer": ["one week after"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: one week after."
+      },
+      {
+        "prompt": "Assessment material",
+        "options": ["previously unseen", "answer key", "same examples"],
+        "answer": ["previously unseen"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: previously unseen."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-17",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Listening · Evaluating a pilot library",
+    "minutes": 10,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "Librarian: At first, we counted visits as the primary measure. However, a rise in visits may simply reflect repeat users rather than greater access. The revised monitoring system distinguishes new visitors from returning visitors and asks which services were used. We will collect aggregate figures rather than personal identities. The pilot has been extended to eight weeks because the first period coincided with school holidays. The findings will guide the allocation of staff, not determine whether the library should close.",
+    "questions": [
+      {
+        "prompt": "Old primary measure — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["visits"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: visits."
+      },
+      {
+        "prompt": "Possible alternative explanation",
+        "options": ["repeat users", "fewer books", "new building"],
+        "answer": ["repeat users"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: repeat users."
+      },
+      {
+        "prompt": "New detail",
+        "options": ["family income", "services used", "personal identity"],
+        "answer": ["services used"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: services used."
+      },
+      {
+        "prompt": "Revised period in weeks — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["8"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 8."
+      },
+      {
+        "prompt": "Findings guide",
+        "options": ["staff allocation", "book prices", "library closure"],
+        "answer": ["staff allocation"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: staff allocation."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-18",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Listening · Publishing research data",
+    "minutes": 10,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "Speaker: We planned to publish a single downloadable file. Feedback from researchers suggested the format was unsuitable for people who needed only small extracts. We will build a query interface, but retain the original file so that complete analysis remains possible. The documentation will describe missing values and changes to variable definitions, rather than simply supplying column names. We have postponed release by two weeks to complete validation checks. The data describe a sample, not the entire population.",
+    "questions": [
+      {
+        "prompt": "Added access method",
+        "options": ["printed report", "video", "query interface"],
+        "answer": ["query interface"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: query interface."
+      },
+      {
+        "prompt": "Retained material",
+        "options": ["original file", "survey questions only", "personal files"],
+        "answer": ["original file"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: original file."
+      },
+      {
+        "prompt": "Documentation describes",
+        "options": ["advertising", "missing values", "names only"],
+        "answer": ["missing values"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: missing values."
+      },
+      {
+        "prompt": "Delay in weeks — ONE WORD OR NUMBER.",
+        "options": null,
+        "answer": ["2"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 2."
+      },
+      {
+        "prompt": "Data represent",
+        "options": ["a sample", "all future data", "entire population"],
+        "answer": ["a sample"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: a sample."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-19",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Listening · Designing a conservation trial",
+    "minutes": 10,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "Researcher: We first compared two sites using counts of seedlings, but seedling numbers alone do not reveal survival. The follow-up will measure survival at three intervals and species diversity at the end of the year. We will also record extreme weather because differences between sites could arise from local conditions. We abandoned the plan to use a single final score; the report will show separate indicators and their limitations. This is a preliminary trial, and its findings should not be generalised without further studies.",
+    "questions": [
+      {
+        "prompt": "Old indicator",
+        "options": ["species diversity", "temperature", "seedling counts"],
+        "answer": ["seedling counts"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: seedling counts."
+      },
+      {
+        "prompt": "Survival observations",
+        "options": ["three intervals", "eight intervals", "one interval"],
+        "answer": ["three intervals"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: three intervals."
+      },
+      {
+        "prompt": "Also record",
+        "options": ["land price", "extreme weather", "tourist numbers"],
+        "answer": ["extreme weather"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: extreme weather."
+      },
+      {
+        "prompt": "Report approach",
+        "options": ["single final score", "no indicators", "separate indicators"],
+        "answer": ["separate indicators"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: separate indicators."
+      },
+      {
+        "prompt": "Findings are",
+        "options": ["preliminary", "definitive", "universally valid"],
+        "answer": ["preliminary"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: preliminary."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-20",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Listening · Digital assessment review",
+    "minutes": 10,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "Reviewer: The system flags unusual answers, but a flag is not evidence of misconduct by itself. We initially reviewed only confirmed flags, overlooking cases in which the human reviewer disagreed. The revised audit includes reversed flags and records the reason for each decision. We are not introducing automatic penalties. Candidates will be able to appeal, and the audit will compare outcomes across groups with caution because differences alone do not establish the cause.",
+    "questions": [
+      {
+        "prompt": "Flag alone is not",
+        "options": ["a pattern", "a signal", "proof of misconduct"],
+        "answer": ["proof of misconduct"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: proof of misconduct."
+      },
+      {
+        "prompt": "Previously overlooked",
+        "options": ["reversed flags", "all answers", "confirmed flags"],
+        "answer": ["reversed flags"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: reversed flags."
+      },
+      {
+        "prompt": "Audit records",
+        "options": ["payment history", "reason for decision", "home address"],
+        "answer": ["reason for decision"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: reason for decision."
+      },
+      {
+        "prompt": "Not introduced",
+        "options": ["appeals", "human review", "automatic penalties"],
+        "answer": ["automatic penalties"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: automatic penalties."
+      },
+      {
+        "prompt": "Group differences do not establish",
+        "options": ["cause", "outcomes", "differences"],
+        "answer": ["cause"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: cause."
+      }
+    ]
+  },
+  {
+    "id": "v3-l-21",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Listening · Evaluating flexible work",
+    "minutes": 10,
+    "description": "Original audio via TTS · detail, paraphrase, correction",
+    "audio": "Manager: We initially defined success as a lower number of office days. That did not tell us whether collaboration was effective. Interviews revealed that teams with agreed communication windows reported fewer interruptions. We therefore added task completion and perceived interruptions to the evaluation. The rollout will use a staggered schedule rather than asking all teams to switch at once. We will compare outcomes after eight weeks, while noting that project deadlines may influence the figures.",
+    "questions": [
+      {
+        "prompt": "Initial success measure",
+        "options": ["task completion", "team satisfaction", "fewer office days"],
+        "answer": ["fewer office days"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: fewer office days."
+      },
+      {
+        "prompt": "Helpful practice",
+        "options": ["agreed communication windows", "more meetings", "constant availability"],
+        "answer": ["agreed communication windows"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: agreed communication windows."
+      },
+      {
+        "prompt": "New evaluation measure",
+        "options": ["employee age", "perceived interruptions", "office rent"],
+        "answer": ["perceived interruptions"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: perceived interruptions."
+      },
+      {
+        "prompt": "Rollout approach",
+        "options": ["all teams at once", "no changes", "staggered schedule"],
+        "answer": ["staggered schedule"],
+        "topic": "Distractors & corrections",
+        "explain": "The final information stated in the recording is: staggered schedule."
+      },
+      {
+        "prompt": "Review period in weeks",
+        "options": ["8", "16", "4"],
+        "answer": ["8"],
+        "topic": "Times & numbers",
+        "explain": "The final information stated in the recording is: 8."
+      }
+    ]
+  },
+  {
+    "id": "v4-fresh-l-1",
+    "skill": "Listening",
+    "level": "Easy",
+    "title": "Listening · A community learning centre",
+    "minutes": 25,
+    "description": "Original audio script for device TTS",
+    "audio": "Receptionist: Hello, Riverside Learning Centre. The beginner English course begins on Monday the sixth of April. Classes are on Mondays and Thursdays at half past six in the evening. You will use room sixteen, on the first floor. Each class lasts ninety minutes. The course fee is forty pounds. Students should bring a notebook and a pen, but the course book is included. Please register at reception by Friday. You can contact the centre by email if you have a question.",
+    "questions": [
+      {
+        "prompt": "Starting date",
+        "options": ["16 April", "6 April", "6 May"],
+        "answer": ["6 April"],
+        "topic": "Times & numbers",
+        "explain": "The recording states: 6 April."
+      },
+      {
+        "prompt": "Class days",
+        "options": ["Tuesday and Thursday", "Monday and Tuesday", "Monday and Thursday"],
+        "answer": ["Monday and Thursday"],
+        "topic": "Times & numbers",
+        "explain": "The recording states: Monday and Thursday."
+      },
+      {
+        "prompt": "Time",
+        "options": ["6:00 pm", "6:30 pm", "7:30 pm"],
+        "answer": ["6:30 pm"],
+        "topic": "Times & numbers",
+        "explain": "The recording states: 6:30 pm."
+      },
+      {
+        "prompt": "Room number",
+        "options": ["6", "60", "16"],
+        "answer": ["16"],
+        "topic": "Times & numbers",
+        "explain": "The recording states: 16."
+      },
+      {
+        "prompt": "Floor",
+        "options": ["second", "first", "ground"],
+        "answer": ["first"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The recording states: first."
+      },
+      {
+        "prompt": "Class duration in minutes",
+        "options": ["60", "19", "90"],
+        "answer": ["90"],
+        "topic": "Times & numbers",
+        "explain": "The recording states: 90."
+      },
+      {
+        "prompt": "Fee in pounds",
+        "options": ["14", "40", "30"],
+        "answer": ["40"],
+        "topic": "Times & numbers",
+        "explain": "The recording states: 40."
+      },
+      {
+        "prompt": "Included item",
+        "options": ["pen", "notebook", "course book"],
+        "answer": ["course book"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The recording states: course book."
+      },
+      {
+        "prompt": "Registration deadline",
+        "options": ["Monday", "Friday", "Thursday"],
+        "answer": ["Friday"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The recording states: Friday."
+      },
+      {
+        "prompt": "Contact method for a question",
+        "options": ["text message", "post", "email"],
+        "answer": ["email"],
+        "topic": "Evidence & paraphrase",
+        "explain": "The recording states: email."
+      }
+    ]
+  },
+  {
+    "id": "v4-fresh-l-2",
+    "skill": "Listening",
+    "level": "Medium",
+    "title": "Listening · Arranging a research workshop",
+    "minutes": 25,
+    "description": "Original audio script for device TTS",
+    "audio": "Coordinator: The workshop was originally booked for Tuesday morning, but we have moved it to Wednesday afternoon at two fifteen. Because the usual training room is being refurbished, please meet in Seminar Room B, opposite the reception desk. We originally advertised a three-hour session; allow two and a half hours instead. Bring your own laptop, but you do not need printed materials because participants will receive a digital workbook. A guest researcher will introduce the topic, and then students will work in pairs. The second activity, a presentation, has been replaced by a short peer-review exercise. Please send your project outline by Monday evening, and if you cannot attend, contact the coordinator by email. We will distribute the recordings the following week.",
+    "questions": [
+      {
+        "prompt": "New day",
+        "options": ["Tuesday", "Wednesday", "Thursday"],
+        "answer": ["Wednesday"],
+        "topic": "Times & numbers",
+        "explain": "The recording states: Wednesday."
+      },
+      {
+        "prompt": "Start time",
+        "options": ["10:15 am", "2:50 pm", "2:15 pm"],
+        "answer": ["2:15 pm"],
+        "topic": "Times & numbers",
+        "explain": "The recording states: 2:15 pm."
+      },
+      {
+        "prompt": "Venue",
+        "options": ["training room", "Seminar Room B", "Seminar Room A"],
+        "answer": ["Seminar Room B"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: Seminar Room B."
+      },
+      {
+        "prompt": "Revised duration",
+        "options": ["2 hours", "3 hours", "2.5 hours"],
+        "answer": ["2.5 hours"],
+        "topic": "Times & numbers",
+        "explain": "The recording states: 2.5 hours."
+      },
+      {
+        "prompt": "Bring your own",
+        "options": ["printed workbook", "laptop", "projector"],
+        "answer": ["laptop"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: laptop."
+      },
+      {
+        "prompt": "Workbook format",
+        "options": ["audio only", "printed", "digital"],
+        "answer": ["digital"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: digital."
+      },
+      {
+        "prompt": "Students work",
+        "options": ["individually", "in pairs", "in groups of five"],
+        "answer": ["in pairs"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: in pairs."
+      },
+      {
+        "prompt": "Replacement for presentation",
+        "options": ["long lecture", "written exam", "peer review"],
+        "answer": ["peer review"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: peer review."
+      },
+      {
+        "prompt": "Outline deadline",
+        "options": ["Tuesday morning", "Monday evening", "Wednesday afternoon"],
+        "answer": ["Monday evening"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: Monday evening."
+      },
+      {
+        "prompt": "Recordings available",
+        "options": ["following month", "same day", "following week"],
+        "answer": ["following week"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: following week."
+      }
+    ]
+  },
+  {
+    "id": "v4-fresh-l-3",
+    "skill": "Listening",
+    "level": "Hard",
+    "title": "Listening · Assessing a workplace mentoring programme",
+    "minutes": 25,
+    "description": "Original audio script for device TTS",
+    "audio": "Research supervisor: At the start, the organisation evaluated mentoring through the number of meetings attended. That gave us useful administrative information, but it did not establish whether participants learned skills they could use independently. We added a practical task, initially identical to one covered in the programme. Scores were high, yet a few participants explained that they had memorised the procedure rather than understood the reasoning. The next assessment will therefore use an unfamiliar task and ask participants to explain their choices. We initially planned interviews with volunteers, but the new sample will include participants who did not complete the programme. That is important because restricting interviews to those who finished could exaggerate positive outcomes. We will measure results after six weeks, rather than immediately after the final session. A separate evaluator, who did not deliver the mentoring, will review responses. Findings will be presented alongside limitations, and the report will not rank mentors individually. Its aim is to improve programme design.",
+    "questions": [
+      {
+        "prompt": "Original metric",
+        "options": ["independent skill scores", "meeting attendance", "employment outcomes"],
+        "answer": ["meeting attendance"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: meeting attendance."
+      },
+      {
+        "prompt": "Issue with original metric",
+        "options": [
+          "required interviews with mentors",
+          "could not count meetings",
+          "did not establish independent learning"
+        ],
+        "answer": ["did not establish independent learning"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: did not establish independent learning."
+      },
+      {
+        "prompt": "First practical task was",
+        "options": ["unfamiliar", "identical to a training example", "a group interview"],
+        "answer": ["identical to a training example"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: identical to a training example."
+      },
+      {
+        "prompt": "Possible reason for high scores",
+        "options": ["higher pay", "independent transfer proven", "memorised procedure"],
+        "answer": ["memorised procedure"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: memorised procedure."
+      },
+      {
+        "prompt": "New task requires",
+        "options": ["repeating the same model", "explanation of choices", "fewer questions"],
+        "answer": ["explanation of choices"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: explanation of choices."
+      },
+      {
+        "prompt": "New interview sample includes",
+        "options": ["mentors only", "only high achievers", "non-completers"],
+        "answer": ["non-completers"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: non-completers."
+      },
+      {
+        "prompt": "Why include non-completers?",
+        "options": [
+          "reduce meeting attendance",
+          "avoid exaggerating positive outcomes",
+          "remove all survey bias"
+        ],
+        "answer": ["avoid exaggerating positive outcomes"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: avoid exaggerating positive outcomes."
+      },
+      {
+        "prompt": "Follow-up timing",
+        "options": ["six months later", "immediately", "six weeks later"],
+        "answer": ["six weeks later"],
+        "topic": "Times & numbers",
+        "explain": "The recording states: six weeks later."
+      },
+      {
+        "prompt": "Response evaluator",
+        "options": [
+          "programme mentor",
+          "someone who did not deliver mentoring",
+          "participants themselves"
+        ],
+        "answer": ["someone who did not deliver mentoring"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: someone who did not deliver mentoring."
+      },
+      {
+        "prompt": "Report purpose",
+        "options": [
+          "prove increased employment",
+          "rank individual mentors",
+          "improve programme design"
+        ],
+        "answer": ["improve programme design"],
+        "topic": "Distractors & corrections",
+        "explain": "The recording states: improve programme design."
+      }
+    ]
+  }
+]

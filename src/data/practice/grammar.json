@@ -1,0 +1,2189 @@
+[
+  {
+    "id": "g-medium",
+    "skill": "Grammar",
+    "level": "Medium",
+    "title": "Accuracy for academic sentences",
+    "minutes": 12,
+    "description": "Tenses, agreement, articles, clauses and punctuation.",
+    "questions": [
+      {
+        "prompt": "The number of students taking online courses ___ steadily since 2020.",
+        "options": ["has increased", "have increased", "increased since", "are increasing"],
+        "answer": ["has increased"],
+        "topic": "Tenses & agreement",
+        "explain": "The subject is singular (the number); since 2020 requires a duration leading up to now."
+      },
+      {
+        "prompt": "Each of the participants ___ a separate questionnaire.",
+        "options": ["receive", "receives", "are receiving", "have received"],
+        "answer": ["receives"],
+        "topic": "Subject–verb agreement",
+        "explain": "Each is singular, so use receives."
+      },
+      {
+        "prompt": "The survey provides ___ useful information about learner motivation.",
+        "options": ["a", "an", "the one", "— (no article)"],
+        "answer": ["— (no article)"],
+        "topic": "Articles & nouns",
+        "explain": "Information is an uncountable noun; no indefinite article is possible."
+      },
+      {
+        "prompt": "Choose the correctly punctuated sentence.",
+        "options": [
+          "Although the project was costly, it was successful.",
+          "Although the project was costly it, was successful.",
+          "Although the project was costly. It was successful.",
+          "Although the project was costly, but it was successful."
+        ],
+        "answer": ["Although the project was costly, it was successful."],
+        "topic": "Sentence structure",
+        "explain": "Use a dependent although-clause followed by an independent clause, without but."
+      },
+      {
+        "prompt": "The library, ___ opened in 2015, now attracts thousands of visitors.",
+        "options": ["that", "which", "where", "who"],
+        "answer": ["which"],
+        "topic": "Relative clauses",
+        "explain": "Which introduces a non-defining relative clause referring to the library."
+      },
+      {
+        "prompt": "If students ___ regular feedback, they tend to improve more quickly.",
+        "options": ["receive", "received", "will receive", "receiving"],
+        "answer": ["receive"],
+        "topic": "Conditionals",
+        "explain": "Present simple in both clauses expresses a general tendency."
+      },
+      {
+        "prompt": "The results ___ by two researchers before publication.",
+        "options": ["reviewed", "were reviewed", "have reviewing", "are review"],
+        "answer": ["were reviewed"],
+        "topic": "Passive voice",
+        "explain": "The past passive uses were + past participle."
+      },
+      {
+        "prompt": "Young people are increasingly interested ___ environmental issues.",
+        "options": ["on", "at", "in", "for"],
+        "answer": ["in"],
+        "topic": "Prepositions",
+        "explain": "The fixed adjective–preposition combination is interested in."
+      },
+      {
+        "prompt": "Many students prefer remote learning because it allows ___ to manage their time.",
+        "options": ["they", "their", "themselves", "them"],
+        "answer": ["them"],
+        "topic": "Pronouns",
+        "explain": "Allows needs an object pronoun followed by to-infinitive."
+      },
+      {
+        "prompt": "Choose the most accurate sentence.",
+        "options": [
+          "There are several reasons why attendance has declined.",
+          "There is several reasons why attendance have declined.",
+          "There are several reason why attendance decline.",
+          "There were several reasons why attendances has declined."
+        ],
+        "answer": ["There are several reasons why attendance has declined."],
+        "topic": "Subject–verb agreement",
+        "explain": "Several reasons is plural; attendance is uncountable singular."
+      }
+    ]
+  },
+  {
+    "id": "g-hard",
+    "skill": "Grammar",
+    "level": "Hard",
+    "title": "Complex grammar and precise meaning",
+    "minutes": 14,
+    "description": "Subordination, inversion, modifiers, parallelism and noun clauses.",
+    "questions": [
+      {
+        "prompt": "Had the council consulted residents earlier, the disagreement ___ avoided.",
+        "options": ["could have been", "could be being", "will have been", "had been always"],
+        "answer": ["could have been"],
+        "topic": "Conditionals",
+        "explain": "Inverted third conditional: had consulted = if it had consulted; could have been avoided."
+      },
+      {
+        "prompt": "Not only ___ energy consumption, but the new design also reduced maintenance costs.",
+        "options": [
+          "the building reduced",
+          "did the building reduce",
+          "the building did reduce",
+          "reduced the building"
+        ],
+        "answer": ["did the building reduce"],
+        "topic": "Inversion",
+        "explain": "Not only at the beginning triggers auxiliary–subject inversion."
+      },
+      {
+        "prompt": "The researchers recommended that every participant ___ given the same instructions.",
+        "options": ["is", "was", "be", "has been"],
+        "answer": ["be"],
+        "topic": "Subjunctive",
+        "explain": "The mandative subjunctive uses the base form be."
+      },
+      {
+        "prompt": "Choose the sentence with a clear modifier.",
+        "options": [
+          "After analysing the data, the researchers revised their hypothesis.",
+          "After analysing the data, the hypothesis was revised.",
+          "Having analysed the data, the report was published.",
+          "While conducting the survey, the results changed."
+        ],
+        "answer": ["After analysing the data, the researchers revised their hypothesis."],
+        "topic": "Modifiers",
+        "explain": "The subject of the main clause must be the person doing the analysing."
+      },
+      {
+        "prompt": "The extent to ___ public transport can replace private cars varies considerably.",
+        "options": ["that", "whom", "which", "what"],
+        "answer": ["which"],
+        "topic": "Relative clauses",
+        "explain": "The formal phrase is the extent to which."
+      },
+      {
+        "prompt": "The programme aims to expand access, reduce costs and ___ learning outcomes.",
+        "options": ["improving", "improvement of", "improved", "improve"],
+        "answer": ["improve"],
+        "topic": "Parallelism",
+        "explain": "All three goals should have parallel base verbs."
+      },
+      {
+        "prompt": "Despite ___ sufficient funding, the pilot did not reach its intended audience.",
+        "options": ["it received", "receiving", "to receive", "received"],
+        "answer": ["receiving"],
+        "topic": "Subordination",
+        "explain": "Despite takes a noun phrase or gerund, not a finite clause."
+      },
+      {
+        "prompt": "Little ___ about the long-term impact of the intervention at the time.",
+        "options": ["was known", "were knowing", "had known", "did known"],
+        "answer": ["was known"],
+        "topic": "Passive voice",
+        "explain": "Little is an indefinite quantity here; was known is the past passive."
+      },
+      {
+        "prompt": "Neither the initial report nor the subsequent studies ___ conclusive evidence.",
+        "options": ["provides", "has provided", "provide", "is providing"],
+        "answer": ["provide"],
+        "topic": "Subject–verb agreement",
+        "explain": "With neither/nor, agreement is commonly with the nearer subject, studies (plural)."
+      },
+      {
+        "prompt": "What concerns many employers ___ whether graduates can apply theoretical knowledge.",
+        "options": ["are", "is", "being", "were"],
+        "answer": ["is"],
+        "topic": "Noun clauses",
+        "explain": "The what-clause denotes one concern and takes singular is."
+      },
+      {
+        "prompt": "The findings should be interpreted cautiously, ___ the small sample size.",
+        "options": ["given", "giving that", "although of", "therefore of"],
+        "answer": ["given"],
+        "topic": "Subordination",
+        "explain": "Given introduces the relevant circumstance (considering)."
+      },
+      {
+        "prompt": "Choose the most idiomatic combination.",
+        "options": [
+          "make a significant contribution to",
+          "do a significant contribution for",
+          "make a significant contribution on",
+          "give a significant contributing to"
+        ],
+        "answer": ["make a significant contribution to"],
+        "topic": "Collocations",
+        "explain": "Make a contribution to is the standard collocation."
+      }
+    ]
+  },
+  {
+    "id": "g-core-1",
+    "skill": "Grammar",
+    "level": "Medium",
+    "title": "Grammar clinic · Tenses & agreement",
+    "minutes": 15,
+    "description": "Targeted academic sentence accuracy · original practice",
+    "questions": [
+      {
+        "prompt": "The percentage of households with internet access ___ from 40% to 80% between 2005 and 2020.",
+        "options": ["rose", "has risen", "rises", "is rising"],
+        "answer": ["rose"],
+        "topic": "Tenses & agreement",
+        "explain": "A finished period in the past calls for past simple."
+      },
+      {
+        "prompt": "Since the new policy was introduced, several schools ___ their assessment methods.",
+        "options": ["changed", "have changed", "will change", "changes"],
+        "answer": ["have changed"],
+        "topic": "Tenses & agreement",
+        "explain": "Since plus a past event connects change to the present."
+      },
+      {
+        "prompt": "A series of experiments ___ carried out last year.",
+        "options": ["were", "was", "have been", "are"],
+        "answer": ["was"],
+        "topic": "Subject–verb agreement",
+        "explain": "The head noun is singular: a series."
+      },
+      {
+        "prompt": "Select the conventional formal singular agreement: Neither of the two explanations ___ convincing.",
+        "options": ["seem", "seems", "are seeming", "have seemed"],
+        "answer": ["seems"],
+        "topic": "Subject–verb agreement",
+        "explain": "Neither of takes a singular verb in formal usage."
+      },
+      {
+        "prompt": "By the time the survey ended, the team ___ more than 500 responses.",
+        "options": ["collected", "collects", "had collected", "has collected"],
+        "answer": ["had collected"],
+        "topic": "Tenses & agreement",
+        "explain": "Past perfect marks completion before another past event."
+      },
+      {
+        "prompt": "Many employees ___ from home at the moment.",
+        "options": ["work yesterday", "are working", "have worked yesterday", "works"],
+        "answer": ["are working"],
+        "topic": "Tenses & agreement",
+        "explain": "At the moment signals an action in progress."
+      },
+      {
+        "prompt": "The findings ___ a consistent pattern across all three regions.",
+        "options": ["reveals", "reveal", "is reveal", "revealing"],
+        "answer": ["reveal"],
+        "topic": "Subject–verb agreement",
+        "explain": "Findings is plural, so it takes reveal."
+      },
+      {
+        "prompt": "If the sample size increases, the estimates ___ more reliable.",
+        "options": ["became", "become yesterday", "will become", "had become"],
+        "answer": ["will become"],
+        "topic": "Conditionals",
+        "explain": "First conditional: present condition, future result."
+      },
+      {
+        "prompt": "Every student and teacher ___ access to the portal.",
+        "options": ["have", "has", "having", "are having"],
+        "answer": ["has"],
+        "topic": "Subject–verb agreement",
+        "explain": "Every applies to each member individually."
+      },
+      {
+        "prompt": "The city ___ a new bus service in 2018 and expanded it in 2021.",
+        "options": ["launches", "has launched", "launched", "had launching"],
+        "answer": ["launched"],
+        "topic": "Tenses & agreement",
+        "explain": "A specific completed past year requires past simple."
+      }
+    ]
+  },
+  {
+    "id": "g-core-2",
+    "skill": "Grammar",
+    "level": "Medium",
+    "title": "Grammar clinic · Articles, nouns & prepositions",
+    "minutes": 15,
+    "description": "Targeted academic sentence accuracy · original practice",
+    "questions": [
+      {
+        "prompt": "The report contains ___ evidence of a decline.",
+        "options": ["an", "a", "some", "many"],
+        "answer": ["some"],
+        "topic": "Articles & nouns",
+        "explain": "Evidence is an uncountable noun."
+      },
+      {
+        "prompt": "___ Netherlands has invested in cycling infrastructure.",
+        "options": ["A", "An", "The", "No article"],
+        "answer": ["The"],
+        "topic": "Articles & nouns",
+        "explain": "Use the with the Netherlands."
+      },
+      {
+        "prompt": "The number of complaints fell ___ 15% to 10%.",
+        "options": ["by", "from", "at", "for"],
+        "answer": ["from"],
+        "topic": "Prepositions",
+        "explain": "From introduces the starting value; to the endpoint."
+      },
+      {
+        "prompt": "The government spent less ___ public transport than expected.",
+        "options": ["at", "on", "in", "to"],
+        "answer": ["on"],
+        "topic": "Prepositions",
+        "explain": "The idiom is spend money on something."
+      },
+      {
+        "prompt": "Students need ___ reliable internet connection to join the lesson.",
+        "options": ["the one", "an", "a", "many"],
+        "answer": ["a"],
+        "topic": "Articles & nouns",
+        "explain": "Connection is singular countable; reliable starts with a consonant sound."
+      },
+      {
+        "prompt": "There is little ___ about the long-term impact.",
+        "options": ["informations", "information", "inform", "an information"],
+        "answer": ["information"],
+        "topic": "Articles & nouns",
+        "explain": "Information is uncountable."
+      },
+      {
+        "prompt": "The university is responsible ___ maintaining the equipment.",
+        "options": ["for", "of", "from", "with"],
+        "answer": ["for"],
+        "topic": "Prepositions",
+        "explain": "Responsible for is the collocation."
+      },
+      {
+        "prompt": "The study provides insight ___ how adults acquire new skills.",
+        "options": ["on", "into", "at", "from"],
+        "answer": ["into"],
+        "topic": "Prepositions",
+        "explain": "Insight into is a common academic collocation."
+      },
+      {
+        "prompt": "The proportion increased ___ five percentage points.",
+        "options": ["with", "at", "by", "for"],
+        "answer": ["by"],
+        "topic": "Prepositions",
+        "explain": "By expresses the size of a change."
+      },
+      {
+        "prompt": "A lack of ___ affordable housing is a major concern.",
+        "options": ["the every", "an", "a", "no article"],
+        "answer": ["no article"],
+        "topic": "Articles & nouns",
+        "explain": "Housing is uncountable in this general sense."
+      }
+    ]
+  },
+  {
+    "id": "g-core-3",
+    "skill": "Grammar",
+    "level": "Hard",
+    "title": "Grammar clinic · Clauses & punctuation",
+    "minutes": 15,
+    "description": "Targeted academic sentence accuracy · original practice",
+    "questions": [
+      {
+        "prompt": "The researchers, ___ findings were published last month, received an award.",
+        "options": ["who", "whose", "which", "whom"],
+        "answer": ["whose"],
+        "topic": "Relative clauses",
+        "explain": "Whose indicates possession: their findings."
+      },
+      {
+        "prompt": "Choose the complete sentence.",
+        "options": [
+          "While costs fell, demand increased.",
+          "Although costs fell.",
+          "Demand increased, costs fell.",
+          "Because demand increased but costs fell."
+        ],
+        "answer": ["While costs fell, demand increased."],
+        "topic": "Sentence structure",
+        "explain": "An independent clause completes the subordinate while-clause."
+      },
+      {
+        "prompt": "The policy was unpopular; ___, it achieved its main aim.",
+        "options": ["although", "however", "despite", "whereas"],
+        "answer": ["however"],
+        "topic": "Subordination",
+        "explain": "However is a conjunctive adverb after a semicolon."
+      },
+      {
+        "prompt": "The extent ___ the results can be generalised is uncertain.",
+        "options": ["which", "that", "to which", "to that"],
+        "answer": ["to which"],
+        "topic": "Relative clauses",
+        "explain": "The fixed construction is the extent to which."
+      },
+      {
+        "prompt": "___ the sample was small, the researchers avoided broad claims.",
+        "options": ["Because", "Despite", "Due to", "In spite of"],
+        "answer": ["Because"],
+        "topic": "Subordination",
+        "explain": "Because introduces a finite clause."
+      },
+      {
+        "prompt": "The report explains ___ the gap has widened.",
+        "options": ["what", "why", "whose", "whereby the"],
+        "answer": ["why"],
+        "topic": "Noun clauses",
+        "explain": "Why introduces an indirect question without inversion."
+      },
+      {
+        "prompt": "Choose the sentence without a comma splice.",
+        "options": [
+          "The project ended, its effects remain.",
+          "The project ended its effects remain.",
+          "The project ended; its effects remain.",
+          "The project ended, and, its effects remain."
+        ],
+        "answer": ["The project ended; its effects remain."],
+        "topic": "Sentence structure",
+        "explain": "A semicolon can connect two complete related clauses."
+      },
+      {
+        "prompt": "The platform, ___ in 2022, has gained many users.",
+        "options": ["which launched it", "launching was", "launched", "was launched it"],
+        "answer": ["launched"],
+        "topic": "Modifiers",
+        "explain": "The reduced passive relative clause modifies platform."
+      },
+      {
+        "prompt": "___ a clear overview is important, listing every figure is unnecessary.",
+        "options": ["Whereas", "Despite of", "In spite", "Because of"],
+        "answer": ["Whereas"],
+        "topic": "Subordination",
+        "explain": "Whereas introduces a contrasting finite clause."
+      },
+      {
+        "prompt": "The question is whether the benefits ___ the costs.",
+        "options": ["outweigh", "outweighs", "outweighing", "to outweigh"],
+        "answer": ["outweigh"],
+        "topic": "Subject–verb agreement",
+        "explain": "The plural subject benefits takes outweigh."
+      }
+    ]
+  },
+  {
+    "id": "g-core-4",
+    "skill": "Grammar",
+    "level": "Hard",
+    "title": "Grammar clinic · Precision and argument",
+    "minutes": 15,
+    "description": "Targeted academic sentence accuracy · original practice",
+    "questions": [
+      {
+        "prompt": "If the grant had been approved, the team ___ the trial last year.",
+        "options": [
+          "would complete",
+          "would have completed",
+          "will have completed",
+          "had complete"
+        ],
+        "answer": ["would have completed"],
+        "topic": "Conditionals",
+        "explain": "Third conditional describes an unreal past."
+      },
+      {
+        "prompt": "Only after the results were checked ___ the report.",
+        "options": [
+          "the team published",
+          "did the team publish",
+          "published the team",
+          "the team had publish"
+        ],
+        "answer": ["did the team publish"],
+        "topic": "Inversion",
+        "explain": "Only after introduces inversion in the main clause."
+      },
+      {
+        "prompt": "The committee suggested that the assessment ___ redesigned.",
+        "options": ["is", "be", "was being", "has been"],
+        "answer": ["be"],
+        "topic": "Subjunctive",
+        "explain": "The formal mandative subjunctive takes base-form be."
+      },
+      {
+        "prompt": "The aim is to improve quality, expand access and ___ costs.",
+        "options": ["reducing", "reduce", "reduction", "reduced"],
+        "answer": ["reduce"],
+        "topic": "Parallelism",
+        "explain": "Parallel infinitives share to."
+      },
+      {
+        "prompt": "Choose the clearest sentence.",
+        "options": [
+          "Having reviewed the evidence, the policy changed.",
+          "Having reviewed the evidence, officials changed the policy.",
+          "Reviewing the evidence, the policy was updated.",
+          "Having reviewed evidence, the decision was made."
+        ],
+        "answer": ["Having reviewed the evidence, officials changed the policy."],
+        "topic": "Modifiers",
+        "explain": "Officials are the people who reviewed the evidence."
+      },
+      {
+        "prompt": "The findings should not ___ as proof of causation.",
+        "options": ["interpret", "be interpreted", "be interpreting", "have interpret"],
+        "answer": ["be interpreted"],
+        "topic": "Passive voice",
+        "explain": "Modal passive: should + be + past participle."
+      },
+      {
+        "prompt": "Few participants reported difficulties, ___ does not mean none occurred.",
+        "options": ["which", "that", "what", "whose"],
+        "answer": ["which"],
+        "topic": "Relative clauses",
+        "explain": "Which can refer to the whole preceding clause."
+      },
+      {
+        "prompt": "The method is less expensive than ___ in the previous study.",
+        "options": ["the one used", "the one using", "used that", "the using one"],
+        "answer": ["the one used"],
+        "topic": "Modifiers",
+        "explain": "The one used substitutes for the method used."
+      },
+      {
+        "prompt": "Were funding available, the university ___ more staff.",
+        "options": ["hires", "would hire", "had hired", "will have hired"],
+        "answer": ["would hire"],
+        "topic": "Conditionals",
+        "explain": "Were funding available is an inverted hypothetical condition."
+      },
+      {
+        "prompt": "The benefits of the scheme depend on how effectively it ___ implemented.",
+        "options": ["is", "are", "have", "be"],
+        "answer": ["is"],
+        "topic": "Passive voice",
+        "explain": "It is singular; the passive is is implemented."
+      }
+    ]
+  },
+  {
+    "id": "v2-g-basic-verbs",
+    "skill": "Grammar",
+    "level": "Easy",
+    "title": "Fondasi · subject, verb & tense",
+    "minutes": 12,
+    "description": "Grammar drill · pilihan ganda dan pembahasan",
+    "questions": [
+      {
+        "prompt": "My students ___ Python every Friday.",
+        "options": ["learn", "learns", "learning"],
+        "answer": ["learn"],
+        "topic": "Subject–verb agreement",
+        "explain": "Students is plural; use the base verb."
+      },
+      {
+        "prompt": "She ___ an online class at 7 a.m. every day.",
+        "options": ["teach", "teaches", "teaching"],
+        "answer": ["teaches"],
+        "topic": "Subject–verb agreement",
+        "explain": "Third-person singular takes -es."
+      },
+      {
+        "prompt": "Yesterday we ___ a new lesson.",
+        "options": ["start", "started", "have start"],
+        "answer": ["started"],
+        "topic": "Tenses & agreement",
+        "explain": "Yesterday signals completed past time."
+      },
+      {
+        "prompt": "I ___ my homework now.",
+        "options": ["do", "am doing", "did"],
+        "answer": ["am doing"],
+        "topic": "Tenses & agreement",
+        "explain": "Now signals an ongoing action."
+      },
+      {
+        "prompt": "The teacher ___ the file last night.",
+        "options": ["sent", "send", "has send"],
+        "answer": ["sent"],
+        "topic": "Tenses & agreement",
+        "explain": "Sent is the past form of send."
+      },
+      {
+        "prompt": "There ___ two reasons for the change.",
+        "options": ["is", "are", "was"],
+        "answer": ["are"],
+        "topic": "Subject–verb agreement",
+        "explain": "Two reasons is plural."
+      },
+      {
+        "prompt": "She ___ not work on Sundays.",
+        "options": ["do", "does", "is"],
+        "answer": ["does"],
+        "topic": "Subject–verb agreement",
+        "explain": "Does forms present simple negatives with she."
+      },
+      {
+        "prompt": "They ___ at home yesterday.",
+        "options": ["are", "was", "were"],
+        "answer": ["were"],
+        "topic": "Tenses & agreement",
+        "explain": "They takes were in the past."
+      }
+    ]
+  },
+  {
+    "id": "v2-g-basic-nouns",
+    "skill": "Grammar",
+    "level": "Easy",
+    "title": "Fondasi · articles & nouns",
+    "minutes": 12,
+    "description": "Grammar drill · pilihan ganda dan pembahasan",
+    "questions": [
+      {
+        "prompt": "I need ___ umbrella.",
+        "options": ["a", "an", "the one"],
+        "answer": ["an"],
+        "topic": "Articles & nouns",
+        "explain": "Umbrella begins with a vowel sound."
+      },
+      {
+        "prompt": "She bought ___ new laptop.",
+        "options": ["a", "an", "many"],
+        "answer": ["a"],
+        "topic": "Articles & nouns",
+        "explain": "A precedes a consonant sound."
+      },
+      {
+        "prompt": "We need some ___.",
+        "options": ["information", "informations", "an information"],
+        "answer": ["information"],
+        "topic": "Articles & nouns",
+        "explain": "Information is uncountable."
+      },
+      {
+        "prompt": "There are three ___ in the room.",
+        "options": ["child", "childs", "children"],
+        "answer": ["children"],
+        "topic": "Articles & nouns",
+        "explain": "Children is the irregular plural."
+      },
+      {
+        "prompt": "How ___ water do you drink?",
+        "options": ["many", "much", "few"],
+        "answer": ["much"],
+        "topic": "Articles & nouns",
+        "explain": "Water is uncountable."
+      },
+      {
+        "prompt": "I sent ___ email yesterday. The email was short.",
+        "options": ["a", "an", "some"],
+        "answer": ["an"],
+        "topic": "Articles & nouns",
+        "explain": "An introduces a singular countable noun beginning with a vowel sound."
+      },
+      {
+        "prompt": "She gave me useful ___.",
+        "options": ["advices", "advice", "an advice"],
+        "answer": ["advice"],
+        "topic": "Articles & nouns",
+        "explain": "Advice is uncountable."
+      },
+      {
+        "prompt": "The students finished ___ projects.",
+        "options": ["their", "they", "them"],
+        "answer": ["their"],
+        "topic": "Pronouns",
+        "explain": "Their is the possessive determiner."
+      }
+    ]
+  },
+  {
+    "id": "v2-g-basic-links",
+    "skill": "Grammar",
+    "level": "Easy",
+    "title": "Fondasi · prepositions & sentence building",
+    "minutes": 12,
+    "description": "Grammar drill · pilihan ganda dan pembahasan",
+    "questions": [
+      {
+        "prompt": "The meeting starts ___ Monday.",
+        "options": ["on", "at", "in"],
+        "answer": ["on"],
+        "topic": "Prepositions",
+        "explain": "Use on with days."
+      },
+      {
+        "prompt": "We arrived ___ 9 o’clock.",
+        "options": ["in", "on", "at"],
+        "answer": ["at"],
+        "topic": "Prepositions",
+        "explain": "Use at for clock times."
+      },
+      {
+        "prompt": "She is interested ___ design.",
+        "options": ["in", "on", "at"],
+        "answer": ["in"],
+        "topic": "Prepositions",
+        "explain": "Interested in is the fixed phrase."
+      },
+      {
+        "prompt": "I stayed home ___ it was raining.",
+        "options": ["but", "because", "so"],
+        "answer": ["because"],
+        "topic": "Sentence structure",
+        "explain": "Because introduces the reason."
+      },
+      {
+        "prompt": "It was raining, ___ I took an umbrella.",
+        "options": ["so", "because", "although"],
+        "answer": ["so"],
+        "topic": "Sentence structure",
+        "explain": "So introduces the result."
+      },
+      {
+        "prompt": "Choose the complete sentence.",
+        "options": ["Because it was cold.", "The room was cold.", "In the room."],
+        "answer": ["The room was cold."],
+        "topic": "Sentence structure",
+        "explain": "A complete independent clause has a subject and verb."
+      },
+      {
+        "prompt": "The man ___ teaches me English is from Canada.",
+        "options": ["which", "who", "where"],
+        "answer": ["who"],
+        "topic": "Relative clauses",
+        "explain": "Who refers to a person."
+      },
+      {
+        "prompt": "If it rains tomorrow, we ___ indoors.",
+        "options": ["will stay", "stayed", "staying"],
+        "answer": ["will stay"],
+        "topic": "Conditionals",
+        "explain": "First conditional: if + present, will + base form."
+      }
+    ]
+  },
+  {
+    "id": "v2-g-basic-edit",
+    "skill": "Grammar",
+    "level": "Easy",
+    "title": "Sentence repair · writing essentials",
+    "minutes": 12,
+    "description": "Grammar drill · pilihan ganda dan pembahasan",
+    "questions": [
+      {
+        "prompt": "Choose the correct sentence.",
+        "options": ["I am agree.", "I agree.", "I agreeing."],
+        "answer": ["I agree."],
+        "topic": "Sentence structure",
+        "explain": "Agree is a main verb; do not add am."
+      },
+      {
+        "prompt": "Choose the correct sentence.",
+        "options": ["People are busy.", "People is busy.", "People busy."],
+        "answer": ["People are busy."],
+        "topic": "Subject–verb agreement",
+        "explain": "People is plural in this meaning."
+      },
+      {
+        "prompt": "She is good ___ explaining ideas.",
+        "options": ["at", "in", "on"],
+        "answer": ["at"],
+        "topic": "Prepositions",
+        "explain": "Good at + gerund."
+      },
+      {
+        "prompt": "He enjoys ___ books.",
+        "options": ["read", "reading", "to reading"],
+        "answer": ["reading"],
+        "topic": "Verb patterns",
+        "explain": "Enjoy takes a gerund."
+      },
+      {
+        "prompt": "The test was ___.",
+        "options": ["difficulty", "difficult", "difficultly"],
+        "answer": ["difficult"],
+        "topic": "Word forms",
+        "explain": "An adjective follows was to describe the test."
+      },
+      {
+        "prompt": "I have lived here ___ 2024.",
+        "options": ["for", "since", "during"],
+        "answer": ["since"],
+        "topic": "Tenses & agreement",
+        "explain": "Since identifies the start point."
+      },
+      {
+        "prompt": "My course is ___ than his.",
+        "options": ["more long", "longer", "longest"],
+        "answer": ["longer"],
+        "topic": "Comparisons",
+        "explain": "Long takes the comparative -er."
+      },
+      {
+        "prompt": "We ___ finish the work today.",
+        "options": ["must to", "must", "musting"],
+        "answer": ["must"],
+        "topic": "Verb patterns",
+        "explain": "A modal is followed by a base verb."
+      }
+    ]
+  },
+  {
+    "id": "v2-g-time",
+    "skill": "Grammar",
+    "level": "Medium",
+    "title": "Writing Task 1 · time and trends",
+    "minutes": 12,
+    "description": "Grammar drill · pilihan ganda dan pembahasan",
+    "questions": [
+      {
+        "prompt": "Between 2012 and 2018, revenue ___ by 30%.",
+        "options": ["has increased", "increased", "increases", "had increase"],
+        "answer": ["increased"],
+        "topic": "Tenses & agreement",
+        "explain": "A finished historical period requires past simple."
+      },
+      {
+        "prompt": "Since 2018, the rate ___ steadily.",
+        "options": ["has fallen", "fell", "fall", "is fall"],
+        "answer": ["has fallen"],
+        "topic": "Tenses & agreement",
+        "explain": "Since links a past start to now."
+      },
+      {
+        "prompt": "The figure fell ___ 15% to 10%.",
+        "options": ["by", "from", "on", "with"],
+        "answer": ["from"],
+        "topic": "Prepositions",
+        "explain": "From and to identify endpoint values."
+      },
+      {
+        "prompt": "The figure dropped from 15% to 10%, a decline of five ___.",
+        "options": ["percentages points", "percentage points", "percent point", "percentages"],
+        "answer": ["percentage points"],
+        "topic": "Word forms",
+        "explain": "Difference between percentages is expressed in percentage points."
+      },
+      {
+        "prompt": "The proportion of households ___ remained stable.",
+        "options": ["have", "has", "are", "were"],
+        "answer": ["has"],
+        "topic": "Subject–verb agreement",
+        "explain": "The head noun proportion is singular."
+      },
+      {
+        "prompt": "In 2030, demand is projected ___ sharply.",
+        "options": ["rise", "rising", "to rise", "rose"],
+        "answer": ["to rise"],
+        "topic": "Verb patterns",
+        "explain": "Be projected to + infinitive."
+      },
+      {
+        "prompt": "The highest figure was recorded ___ France.",
+        "options": ["in", "on", "to", "with"],
+        "answer": ["in"],
+        "topic": "Prepositions",
+        "explain": "In is used with countries."
+      },
+      {
+        "prompt": "The figures for 2020 and 2021 were 30 and 45, ___.",
+        "options": ["respectful", "respectively", "respective", "respect"],
+        "answer": ["respectively"],
+        "topic": "Word forms",
+        "explain": "Respectively links listed values in the same order."
+      }
+    ]
+  },
+  {
+    "id": "v2-g-argument",
+    "skill": "Grammar",
+    "level": "Medium",
+    "title": "Writing Task 2 · argument accuracy",
+    "minutes": 12,
+    "description": "Grammar drill · pilihan ganda dan pembahasan",
+    "questions": [
+      {
+        "prompt": "Although the proposal is costly, ___ may be worthwhile.",
+        "options": ["but it", "it", "so it", "because it"],
+        "answer": ["it"],
+        "topic": "Subordination",
+        "explain": "Although already marks contrast; do not add but."
+      },
+      {
+        "prompt": "A policy ___ reduces emissions should be considered.",
+        "options": ["who", "that", "where", "what"],
+        "answer": ["that"],
+        "topic": "Relative clauses",
+        "explain": "That introduces a defining relative clause for a thing."
+      },
+      {
+        "prompt": "The company has invested in ___ employee skills.",
+        "options": ["improve", "improving", "improved to", "improves"],
+        "answer": ["improving"],
+        "topic": "Verb patterns",
+        "explain": "A preposition takes a gerund."
+      },
+      {
+        "prompt": "There is little ___ to support this claim.",
+        "options": ["evidences", "evidence", "an evidence", "many evidence"],
+        "answer": ["evidence"],
+        "topic": "Articles & nouns",
+        "explain": "Evidence is uncountable."
+      },
+      {
+        "prompt": "If cities invested in buses, congestion ___ decrease.",
+        "options": ["will", "would", "is", "has"],
+        "answer": ["would"],
+        "topic": "Conditionals",
+        "explain": "Second conditional uses would for hypothetical consequences."
+      },
+      {
+        "prompt": "The reforms are intended to reduce costs and ___ access.",
+        "options": ["improving", "improve", "improved", "improvement"],
+        "answer": ["improve"],
+        "topic": "Parallelism",
+        "explain": "Parallel verbs after to: reduce and improve."
+      },
+      {
+        "prompt": "The effects of the policy ___ difficult to measure.",
+        "options": ["is", "are", "has", "was"],
+        "answer": ["are"],
+        "topic": "Subject–verb agreement",
+        "explain": "Effects is plural."
+      },
+      {
+        "prompt": "Many workers depend ___ reliable internet.",
+        "options": ["of", "on", "at", "for"],
+        "answer": ["on"],
+        "topic": "Prepositions",
+        "explain": "Depend on is the standard combination."
+      }
+    ]
+  },
+  {
+    "id": "v2-g-complex",
+    "skill": "Grammar",
+    "level": "Hard",
+    "title": "Academic editing · precision & complex clauses",
+    "minutes": 12,
+    "description": "Grammar drill · pilihan ganda dan pembahasan",
+    "questions": [
+      {
+        "prompt": "Were the funding to be withdrawn, the project ___ suspended.",
+        "options": ["would be", "will have", "had been", "is being"],
+        "answer": ["would be"],
+        "topic": "Conditionals",
+        "explain": "Were ... to is an inverted hypothetical condition."
+      },
+      {
+        "prompt": "Only after the audit ___ the mistake become apparent.",
+        "options": ["has", "did", "was", "had been"],
+        "answer": ["did"],
+        "topic": "Inversion",
+        "explain": "Only after at sentence start requires auxiliary inversion."
+      },
+      {
+        "prompt": "The report calls for each department ___ its spending.",
+        "options": ["reviews", "to review", "reviewed", "reviewing"],
+        "answer": ["to review"],
+        "topic": "Verb patterns",
+        "explain": "Call for + noun + to-infinitive."
+      },
+      {
+        "prompt": "Choose the clear sentence.",
+        "options": [
+          "Having reviewed the figures, the analyst revised the forecast.",
+          "Having reviewed the figures, the forecast was revised.",
+          "Having reviewed the figures, the market declined."
+        ],
+        "answer": ["Having reviewed the figures, the analyst revised the forecast."],
+        "topic": "Modifiers",
+        "explain": "The main subject must perform the participial action."
+      },
+      {
+        "prompt": "The extent to ___ the result can be generalised remains uncertain.",
+        "options": ["what", "which", "that", "where"],
+        "answer": ["which"],
+        "topic": "Relative clauses",
+        "explain": "To which follows a formal prepositional relative."
+      },
+      {
+        "prompt": "The committee proposed that the deadline ___ extended.",
+        "options": ["be", "is", "has", "was always"],
+        "answer": ["be"],
+        "topic": "Subjunctive",
+        "explain": "The mandative subjunctive uses the base form."
+      },
+      {
+        "prompt": "Not one of the estimates ___ supported by independent data.",
+        "options": ["are", "were", "is", "have"],
+        "answer": ["is"],
+        "topic": "Subject–verb agreement",
+        "explain": "Not one has singular agreement."
+      },
+      {
+        "prompt": "The study neither established causality nor ___ alternative explanations.",
+        "options": ["ruling out", "ruled out", "rules out to", "rule out"],
+        "answer": ["ruled out"],
+        "topic": "Parallelism",
+        "explain": "Parallel past verbs: established and ruled out."
+      }
+    ]
+  },
+  {
+    "id": "v2-g-nuance",
+    "skill": "Grammar",
+    "level": "Hard",
+    "title": "Academic editing · hedging & cohesion",
+    "minutes": 12,
+    "description": "Grammar drill · pilihan ganda dan pembahasan",
+    "questions": [
+      {
+        "prompt": "The findings ___ suggest a link, but do not establish causality.",
+        "options": ["might", "must to", "ought", "need to be"],
+        "answer": ["might"],
+        "topic": "Modality",
+        "explain": "Might expresses cautious possibility."
+      },
+      {
+        "prompt": "Much of the evidence ___ drawn from small samples.",
+        "options": ["were", "are", "was", "have been"],
+        "answer": ["was"],
+        "topic": "Subject–verb agreement",
+        "explain": "Evidence is uncountable and singular."
+      },
+      {
+        "prompt": "Despite ___ a larger sample, the second study reached a similar conclusion.",
+        "options": ["it used", "using", "to use", "used"],
+        "answer": ["using"],
+        "topic": "Subordination",
+        "explain": "Despite takes a noun or gerund."
+      },
+      {
+        "prompt": "The policy, ___ benefits remain uncertain, will be reviewed next year.",
+        "options": ["which", "whose", "that", "whom"],
+        "answer": ["whose"],
+        "topic": "Relative clauses",
+        "explain": "Whose marks possession, including for things."
+      },
+      {
+        "prompt": "Had demand been lower, fewer staff ___ needed.",
+        "options": ["would have been", "would be being", "will have been", "had been always"],
+        "answer": ["would have been"],
+        "topic": "Conditionals",
+        "explain": "Counterfactual past: would have been."
+      },
+      {
+        "prompt": "The estimates are subject ___ revision.",
+        "options": ["for", "to", "with", "by"],
+        "answer": ["to"],
+        "topic": "Collocations",
+        "explain": "Subject to revision is a fixed phrase."
+      },
+      {
+        "prompt": "What the experiment demonstrates ___ that context matters.",
+        "options": ["are", "were", "is", "have"],
+        "answer": ["is"],
+        "topic": "Noun clauses",
+        "explain": "The nominal clause expresses one proposition."
+      },
+      {
+        "prompt": "Choose the most precise expression.",
+        "options": [
+          "The results prove beyond doubt that all learners improve.",
+          "The results suggest improvement in this sample.",
+          "The results always show everybody improves."
+        ],
+        "answer": ["The results suggest improvement in this sample."],
+        "topic": "Modality",
+        "explain": "Suggest and in this sample avoid overgeneralising."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-1",
+    "skill": "Grammar",
+    "level": "Easy",
+    "title": "Grammar clinic · Present simple",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "My colleague ___ the weekly report.",
+        "options": ["write", "writes", "writing"],
+        "answer": ["writes"],
+        "topic": "Subject–verb agreement",
+        "explain": "Colleague is singular."
+      },
+      {
+        "prompt": "These courses ___ beginners.",
+        "options": ["help", "helps", "helping"],
+        "answer": ["help"],
+        "topic": "Subject–verb agreement",
+        "explain": "Courses is plural."
+      },
+      {
+        "prompt": "Each student ___ a password.",
+        "options": ["need", "needs", "needing"],
+        "answer": ["needs"],
+        "topic": "Subject–verb agreement",
+        "explain": "Each student is singular."
+      },
+      {
+        "prompt": "The equipment ___ expensive.",
+        "options": ["is", "are", "were"],
+        "answer": ["is"],
+        "topic": "Subject–verb agreement",
+        "explain": "Equipment is uncountable singular."
+      },
+      {
+        "prompt": "Neither answer ___ correct.",
+        "options": ["are", "is", "be"],
+        "answer": ["is"],
+        "topic": "Subject–verb agreement",
+        "explain": "Neither answer is singular."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-2",
+    "skill": "Grammar",
+    "level": "Easy",
+    "title": "Grammar clinic · Past and present",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "Yesterday I ___ a seminar.",
+        "options": ["attend", "attended", "have attend"],
+        "answer": ["attended"],
+        "topic": "Tenses & agreement",
+        "explain": "Yesterday marks finished past."
+      },
+      {
+        "prompt": "She ___ here since 2022.",
+        "options": ["worked", "has worked", "work"],
+        "answer": ["has worked"],
+        "topic": "Tenses & agreement",
+        "explain": "Since links a start time to the present."
+      },
+      {
+        "prompt": "Listen! Someone ___ the piano.",
+        "options": ["plays", "played", "is playing"],
+        "answer": ["is playing"],
+        "topic": "Tenses & agreement",
+        "explain": "Listen signals an action happening now."
+      },
+      {
+        "prompt": "The research team ___ its report last week.",
+        "options": ["published", "has publish", "publishes now"],
+        "answer": ["published"],
+        "topic": "Tenses & agreement",
+        "explain": "Last week is completed past."
+      },
+      {
+        "prompt": "We ___ the lesson yet.",
+        "options": ["haven’t finished", "did not finished", "not have finish"],
+        "answer": ["haven’t finished"],
+        "topic": "Tenses & agreement",
+        "explain": "Yet in a negative uses present perfect."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-3",
+    "skill": "Grammar",
+    "level": "Easy",
+    "title": "Grammar clinic · Articles and countability",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "The course provides useful ___.",
+        "options": ["advice", "advices", "an advice"],
+        "answer": ["advice"],
+        "topic": "Articles & nouns",
+        "explain": "Advice is uncountable."
+      },
+      {
+        "prompt": "He bought ___ English dictionary.",
+        "options": ["a", "an", "many"],
+        "answer": ["an"],
+        "topic": "Articles & nouns",
+        "explain": "English begins with a vowel sound."
+      },
+      {
+        "prompt": "There is not much ___ in this room.",
+        "options": ["chairs", "furniture", "desks"],
+        "answer": ["furniture"],
+        "topic": "Articles & nouns",
+        "explain": "Much modifies uncountable furniture."
+      },
+      {
+        "prompt": "We need ___ examples.",
+        "options": ["a few", "a little", "much"],
+        "answer": ["a few"],
+        "topic": "Articles & nouns",
+        "explain": "Examples are countable plural."
+      },
+      {
+        "prompt": "She sent me ___ file. The file was large.",
+        "options": ["a", "an", "some"],
+        "answer": ["a"],
+        "topic": "Articles & nouns",
+        "explain": "A introduces singular unspecified file."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-4",
+    "skill": "Grammar",
+    "level": "Easy",
+    "title": "Grammar clinic · Linking sentences",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "I missed the bus ___ I left late.",
+        "options": ["because", "although", "but"],
+        "answer": ["because"],
+        "topic": "Sentence structure",
+        "explain": "Because explains the reason."
+      },
+      {
+        "prompt": "___ the room was small, the meeting went well.",
+        "options": ["Although", "Because of", "Despite of"],
+        "answer": ["Although"],
+        "topic": "Sentence structure",
+        "explain": "Although introduces a finite clause."
+      },
+      {
+        "prompt": "Choose a complete sentence.",
+        "options": ["When the class ended.", "The class ended at five.", "After the class."],
+        "answer": ["The class ended at five."],
+        "topic": "Sentence structure",
+        "explain": "An independent clause has a subject and finite verb."
+      },
+      {
+        "prompt": "She studied carefully, ___ she passed.",
+        "options": ["because", "so", "although"],
+        "answer": ["so"],
+        "topic": "Sentence structure",
+        "explain": "So introduces the result."
+      },
+      {
+        "prompt": "The article was short ___ useful.",
+        "options": ["but", "because of", "so that"],
+        "answer": ["but"],
+        "topic": "Sentence structure",
+        "explain": "But contrasts short and useful."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-5",
+    "skill": "Grammar",
+    "level": "Medium",
+    "title": "Grammar clinic · Agreement with complex subjects",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "The results of the experiment ___ significant.",
+        "options": ["is", "are", "has been"],
+        "answer": ["are"],
+        "topic": "Subject–verb agreement",
+        "explain": "Results is the plural head noun."
+      },
+      {
+        "prompt": "A number of participants ___ withdrawn.",
+        "options": ["has", "have", "is"],
+        "answer": ["have"],
+        "topic": "Subject–verb agreement",
+        "explain": "A number of means several."
+      },
+      {
+        "prompt": "The number of participants ___ decreased.",
+        "options": ["have", "has", "are"],
+        "answer": ["has"],
+        "topic": "Subject–verb agreement",
+        "explain": "The number is singular."
+      },
+      {
+        "prompt": "One of the proposed measures ___ expensive.",
+        "options": ["are", "is", "have"],
+        "answer": ["is"],
+        "topic": "Subject–verb agreement",
+        "explain": "One is singular."
+      },
+      {
+        "prompt": "The equipment used in the laboratories ___ outdated.",
+        "options": ["were", "are", "is"],
+        "answer": ["is"],
+        "topic": "Subject–verb agreement",
+        "explain": "Equipment is uncountable singular."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-6",
+    "skill": "Grammar",
+    "level": "Medium",
+    "title": "Grammar clinic · Task 1 prepositions",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "Sales rose ___ 20% to 32%.",
+        "options": ["from", "by", "at"],
+        "answer": ["from"],
+        "topic": "Prepositions",
+        "explain": "From introduces the start value."
+      },
+      {
+        "prompt": "Output increased ___ twelve units.",
+        "options": ["to from", "by", "at"],
+        "answer": ["by"],
+        "topic": "Prepositions",
+        "explain": "By marks amount of change."
+      },
+      {
+        "prompt": "The figure peaked ___ 95.",
+        "options": ["at", "by", "from"],
+        "answer": ["at"],
+        "topic": "Prepositions",
+        "explain": "Peak at gives the value."
+      },
+      {
+        "prompt": "The trend remained stable ___ 2015 and 2020.",
+        "options": ["between", "among", "since"],
+        "answer": ["between"],
+        "topic": "Prepositions",
+        "explain": "Between pairs with and."
+      },
+      {
+        "prompt": "The two groups differed ___ age and income.",
+        "options": ["in", "on", "from to"],
+        "answer": ["in"],
+        "topic": "Prepositions",
+        "explain": "Differ in specifies the aspect."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-7",
+    "skill": "Grammar",
+    "level": "Medium",
+    "title": "Grammar clinic · Passives",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "The applicants ___ yesterday.",
+        "options": ["were interviewed", "interviewed by", "are interviewing"],
+        "answer": ["were interviewed"],
+        "topic": "Passive voice",
+        "explain": "Past passive."
+      },
+      {
+        "prompt": "The materials must ___ safely.",
+        "options": ["store", "be stored", "be storing"],
+        "answer": ["be stored"],
+        "topic": "Passive voice",
+        "explain": "Modal passive is modal + be + past participle."
+      },
+      {
+        "prompt": "The results ___ published next month.",
+        "options": ["will be", "will have", "will"],
+        "answer": ["will be"],
+        "topic": "Passive voice",
+        "explain": "Future passive: will be published."
+      },
+      {
+        "prompt": "The town centre ___ redesigned since 2020.",
+        "options": ["has been", "have been", "was being always"],
+        "answer": ["has been"],
+        "topic": "Passive voice",
+        "explain": "Present perfect passive."
+      },
+      {
+        "prompt": "The forms need to ___ before Friday.",
+        "options": ["submit", "be submitted", "submitted"],
+        "answer": ["be submitted"],
+        "topic": "Passive voice",
+        "explain": "To-infinitive passive uses be."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-8",
+    "skill": "Grammar",
+    "level": "Medium",
+    "title": "Grammar clinic · Relative clauses",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "The researcher ___ wrote the report is here.",
+        "options": ["which", "who", "where"],
+        "answer": ["who"],
+        "topic": "Relative clauses",
+        "explain": "Who refers to a person."
+      },
+      {
+        "prompt": "The study, ___ began in 2019, continues today.",
+        "options": ["that", "which", "what"],
+        "answer": ["which"],
+        "topic": "Relative clauses",
+        "explain": "Use which for non-defining thing clauses."
+      },
+      {
+        "prompt": "The building ___ the meetings take place is old.",
+        "options": ["where", "who", "whose"],
+        "answer": ["where"],
+        "topic": "Relative clauses",
+        "explain": "Where refers to a location."
+      },
+      {
+        "prompt": "The company ___ policy changed received criticism.",
+        "options": ["whose", "who", "which is"],
+        "answer": ["whose"],
+        "topic": "Relative clauses",
+        "explain": "Whose denotes possession."
+      },
+      {
+        "prompt": "The data on ___ the model depends are limited.",
+        "options": ["which", "that", "where"],
+        "answer": ["which"],
+        "topic": "Relative clauses",
+        "explain": "After a preposition, use which."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-9",
+    "skill": "Grammar",
+    "level": "Medium",
+    "title": "Grammar clinic · Verb patterns",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "The organisation aims ___ costs.",
+        "options": ["reduce", "to reduce", "reducing"],
+        "answer": ["to reduce"],
+        "topic": "Verb patterns",
+        "explain": "Aim takes a to-infinitive."
+      },
+      {
+        "prompt": "They suggested ___ the timetable.",
+        "options": ["change to", "changing", "to changing"],
+        "answer": ["changing"],
+        "topic": "Verb patterns",
+        "explain": "Suggest takes a gerund."
+      },
+      {
+        "prompt": "Students benefit from ___ feedback.",
+        "options": ["receive", "receiving", "to receive"],
+        "answer": ["receiving"],
+        "topic": "Verb patterns",
+        "explain": "Preposition + gerund."
+      },
+      {
+        "prompt": "We decided ___ an additional survey.",
+        "options": ["conducting", "to conduct", "conduct"],
+        "answer": ["to conduct"],
+        "topic": "Verb patterns",
+        "explain": "Decide takes to-infinitive."
+      },
+      {
+        "prompt": "The update enables users ___ results.",
+        "options": ["to save", "saving", "save to"],
+        "answer": ["to save"],
+        "topic": "Verb patterns",
+        "explain": "Enable + object + to-infinitive."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-10",
+    "skill": "Grammar",
+    "level": "Hard",
+    "title": "Grammar clinic · Conditional argument",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "If the sample had been larger, the estimates ___ more reliable.",
+        "options": ["might have been", "might be being", "will be"],
+        "answer": ["might have been"],
+        "topic": "Conditionals",
+        "explain": "Third conditional describes a counterfactual past."
+      },
+      {
+        "prompt": "Were the scheme to expand, demand ___ increase.",
+        "options": ["would", "had", "has"],
+        "answer": ["would"],
+        "topic": "Conditionals",
+        "explain": "Inverted hypothetical condition."
+      },
+      {
+        "prompt": "Unless funding improves, the team ___ proceed.",
+        "options": ["would not have", "will not", "had not"],
+        "answer": ["will not"],
+        "topic": "Conditionals",
+        "explain": "Unless + present with future result."
+      },
+      {
+        "prompt": "Had the error been noticed, the report ___ revised.",
+        "options": ["would have been", "was being", "will be"],
+        "answer": ["would have been"],
+        "topic": "Conditionals",
+        "explain": "Inverted third conditional."
+      },
+      {
+        "prompt": "If the data were complete, we ___ draw a firmer conclusion.",
+        "options": ["can to", "could", "had"],
+        "answer": ["could"],
+        "topic": "Conditionals",
+        "explain": "Hypothetical present uses could."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-11",
+    "skill": "Grammar",
+    "level": "Hard",
+    "title": "Grammar clinic · Precision and hedging",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "The association ___ indicate a causal relationship, but more evidence is needed.",
+        "options": ["might", "must always", "will definitely"],
+        "answer": ["might"],
+        "topic": "Modality",
+        "explain": "Might conveys possibility."
+      },
+      {
+        "prompt": "The findings ___ be generalised without further research.",
+        "options": ["should not", "must to", "do not must"],
+        "answer": ["should not"],
+        "topic": "Modality",
+        "explain": "Should not expresses caution."
+      },
+      {
+        "prompt": "The apparent effect ___ reflect differences in selection.",
+        "options": ["could", "will surely", "ought be"],
+        "answer": ["could"],
+        "topic": "Modality",
+        "explain": "Could marks a plausible explanation."
+      },
+      {
+        "prompt": "It is ___ that the change contributed to the outcome.",
+        "options": ["possible", "certainty", "possibly of"],
+        "answer": ["possible"],
+        "topic": "Modality",
+        "explain": "Possible follows is as an adjective."
+      },
+      {
+        "prompt": "The figure ___ be interpreted as a precise forecast.",
+        "options": ["cannot", "must to not", "doesn't can"],
+        "answer": ["cannot"],
+        "topic": "Modality",
+        "explain": "Cannot + base verb."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-12",
+    "skill": "Grammar",
+    "level": "Hard",
+    "title": "Grammar clinic · Parallel structures",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "The policy aims to cut costs, increase access and ___ outcomes.",
+        "options": ["improve", "improvement", "improving"],
+        "answer": ["improve"],
+        "topic": "Parallelism",
+        "explain": "Parallel base verbs."
+      },
+      {
+        "prompt": "The process involves collecting, cleaning and ___ data.",
+        "options": ["analyse", "analysing", "analysis of"],
+        "answer": ["analysing"],
+        "topic": "Parallelism",
+        "explain": "Parallel gerunds."
+      },
+      {
+        "prompt": "The tool is designed not only to record results but also to ___ them.",
+        "options": ["visualise", "visualising", "visualisation"],
+        "answer": ["visualise"],
+        "topic": "Parallelism",
+        "explain": "Match the infinitive structure."
+      },
+      {
+        "prompt": "The team neither supported nor ___ the proposal.",
+        "options": ["rejected", "rejecting", "rejection"],
+        "answer": ["rejected"],
+        "topic": "Parallelism",
+        "explain": "Parallel past-tense verbs."
+      },
+      {
+        "prompt": "Choose the parallel phrase.",
+        "options": [
+          "Reliable, accessible and affordable.",
+          "Reliability, accessible and affordable.",
+          "Reliable, access and afford."
+        ],
+        "answer": ["Reliable, accessible and affordable."],
+        "topic": "Parallelism",
+        "explain": "Three adjectives match."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-13",
+    "skill": "Grammar",
+    "level": "Hard",
+    "title": "Grammar clinic · Complex sentence editing",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "Choose the clear sentence.",
+        "options": [
+          "After reviewing the application, the panel made a decision.",
+          "After reviewing the application, the decision was made.",
+          "After reviewing the application, the deadline passed."
+        ],
+        "answer": ["After reviewing the application, the panel made a decision."],
+        "topic": "Modifiers",
+        "explain": "The panel performs the reviewing."
+      },
+      {
+        "prompt": "Choose the complete sentence.",
+        "options": [
+          "Although the pilot was small, its findings were useful.",
+          "Although the pilot was small.",
+          "Although the pilot was small, but useful."
+        ],
+        "answer": ["Although the pilot was small, its findings were useful."],
+        "topic": "Modifiers",
+        "explain": "A dependent clause needs an independent clause."
+      },
+      {
+        "prompt": "Choose the correctly punctuated sentence.",
+        "options": [
+          "The model, which uses historic data, is limited.",
+          "The model which, uses historic data, is limited.",
+          "The model, which uses historic data is limited."
+        ],
+        "answer": ["The model, which uses historic data, is limited."],
+        "topic": "Modifiers",
+        "explain": "Non-defining clause is bounded by commas."
+      },
+      {
+        "prompt": "Choose the clear sentence.",
+        "options": [
+          "Using the new method, the researchers reduced errors.",
+          "Using the new method, errors decreased.",
+          "Using the new method, the figures changed by themselves."
+        ],
+        "answer": ["Using the new method, the researchers reduced errors."],
+        "topic": "Modifiers",
+        "explain": "The researchers used the method."
+      },
+      {
+        "prompt": "The evidence, ___ incomplete, provides a starting point.",
+        "options": ["although", "despite of", "however that"],
+        "answer": ["although"],
+        "topic": "Modifiers",
+        "explain": "Although incomplete is a reduced concessive clause."
+      }
+    ]
+  },
+  {
+    "id": "v3-g-14",
+    "skill": "Grammar",
+    "level": "Hard",
+    "title": "Grammar clinic · Advanced academic collocations",
+    "minutes": 8,
+    "description": "Original focused grammar drill · revise and write five new examples",
+    "questions": [
+      {
+        "prompt": "The authors draw attention ___ the sampling bias.",
+        "options": ["to", "for", "on"],
+        "answer": ["to"],
+        "topic": "Collocations",
+        "explain": "Draw attention to."
+      },
+      {
+        "prompt": "The figures are consistent ___ earlier results.",
+        "options": ["with", "on", "from"],
+        "answer": ["with"],
+        "topic": "Collocations",
+        "explain": "Consistent with."
+      },
+      {
+        "prompt": "The decision was based ___ limited evidence.",
+        "options": ["on", "at", "by with"],
+        "answer": ["on"],
+        "topic": "Collocations",
+        "explain": "Based on."
+      },
+      {
+        "prompt": "The study casts doubt ___ the original hypothesis.",
+        "options": ["on", "to", "at"],
+        "answer": ["on"],
+        "topic": "Collocations",
+        "explain": "Cast doubt on."
+      },
+      {
+        "prompt": "The outcome depends ___ a range of factors.",
+        "options": ["on", "of", "for"],
+        "answer": ["on"],
+        "topic": "Collocations",
+        "explain": "Depends on."
+      }
+    ]
+  },
+  {
+    "id": "v4-fresh-g-1",
+    "skill": "Grammar",
+    "level": "Easy",
+    "title": "Grammar · Foundation check",
+    "minutes": 25,
+    "description": "20 original targeted grammar questions",
+    "questions": [
+      {
+        "prompt": "My sister ___ in a hospital.",
+        "options": ["work", "works", "working"],
+        "answer": ["works"],
+        "topic": "Subject–verb agreement",
+        "explain": "Third-person singular needs -s."
+      },
+      {
+        "prompt": "The children ___ lunch now.",
+        "options": ["eat", "are eating", "ate"],
+        "answer": ["are eating"],
+        "topic": "Tenses & agreement",
+        "explain": "Now signals present continuous."
+      },
+      {
+        "prompt": "I ___ a new book yesterday.",
+        "options": ["buy", "bought", "have buy"],
+        "answer": ["bought"],
+        "topic": "Tenses & agreement",
+        "explain": "Bought is simple past."
+      },
+      {
+        "prompt": "She has lived here ___ five years.",
+        "options": ["since", "for", "at"],
+        "answer": ["for"],
+        "topic": "Prepositions",
+        "explain": "For introduces a duration."
+      },
+      {
+        "prompt": "The office closes ___ six.",
+        "options": ["on", "at", "in"],
+        "answer": ["at"],
+        "topic": "Prepositions",
+        "explain": "At introduces a clock time."
+      },
+      {
+        "prompt": "We need ___ additional chair.",
+        "options": ["a", "an", "many"],
+        "answer": ["an"],
+        "topic": "Articles & nouns",
+        "explain": "Additional starts with a vowel sound."
+      },
+      {
+        "prompt": "There is too much ___ on the desk.",
+        "options": ["papers", "equipment", "chairs"],
+        "answer": ["equipment"],
+        "topic": "Articles & nouns",
+        "explain": "Equipment is uncountable."
+      },
+      {
+        "prompt": "I have two ___.",
+        "options": ["sister", "sisters", "sisteres"],
+        "answer": ["sisters"],
+        "topic": "Articles & nouns",
+        "explain": "Two requires a plural countable noun."
+      },
+      {
+        "prompt": "The building ___ beside the station.",
+        "options": ["are", "is", "be"],
+        "answer": ["is"],
+        "topic": "Subject–verb agreement",
+        "explain": "Building is singular."
+      },
+      {
+        "prompt": "Choose the complete clause.",
+        "options": ["Because the room was full.", "The room was full.", "Before the meeting."],
+        "answer": ["The room was full."],
+        "topic": "Sentence structure",
+        "explain": "The independent clause contains a subject and verb."
+      },
+      {
+        "prompt": "He bought a map ___ he was lost.",
+        "options": ["but", "because", "although"],
+        "answer": ["because"],
+        "topic": "Sentence structure",
+        "explain": "Because expresses a reason."
+      },
+      {
+        "prompt": "The bus is ___ than the train.",
+        "options": ["slow", "slower", "slowest"],
+        "answer": ["slower"],
+        "topic": "Comparisons",
+        "explain": "Than signals comparative."
+      },
+      {
+        "prompt": "That was the ___ lesson this week.",
+        "options": ["easy", "easier", "easiest"],
+        "answer": ["easiest"],
+        "topic": "Comparisons",
+        "explain": "The superlative is easiest."
+      },
+      {
+        "prompt": "I gave ___ a copy of the form.",
+        "options": ["she", "her", "hers"],
+        "answer": ["her"],
+        "topic": "Pronouns",
+        "explain": "Use object pronoun after gave."
+      },
+      {
+        "prompt": "The students forgot ___ books.",
+        "options": ["them", "they", "their"],
+        "answer": ["their"],
+        "topic": "Pronouns",
+        "explain": "Their is the possessive determiner."
+      },
+      {
+        "prompt": "They can ___ the problem.",
+        "options": ["solve", "to solve", "solving"],
+        "answer": ["solve"],
+        "topic": "Verb patterns",
+        "explain": "Modal can takes the base form."
+      },
+      {
+        "prompt": "We enjoy ___ new places.",
+        "options": ["visit", "visiting", "visited"],
+        "answer": ["visiting"],
+        "topic": "Verb patterns",
+        "explain": "Enjoy takes a gerund."
+      },
+      {
+        "prompt": "The teacher is responsible ___ the class.",
+        "options": ["to", "for", "in"],
+        "answer": ["for"],
+        "topic": "Prepositions",
+        "explain": "Responsible for is the standard phrase."
+      },
+      {
+        "prompt": "If it rains, the match ___ indoors.",
+        "options": ["will take place", "took place", "taking place"],
+        "answer": ["will take place"],
+        "topic": "Conditionals",
+        "explain": "First conditional uses will for a likely future."
+      },
+      {
+        "prompt": "The person ___ called left a message.",
+        "options": ["which", "who", "where"],
+        "answer": ["who"],
+        "topic": "Relative clauses",
+        "explain": "Who refers to a person."
+      }
+    ]
+  },
+  {
+    "id": "v4-fresh-g-2",
+    "skill": "Grammar",
+    "level": "Medium",
+    "title": "Grammar · Writing accuracy check",
+    "minutes": 25,
+    "description": "20 original targeted grammar questions",
+    "questions": [
+      {
+        "prompt": "The proportion of households ___ risen.",
+        "options": ["have", "has", "are"],
+        "answer": ["has"],
+        "topic": "Subject–verb agreement",
+        "explain": "Proportion is singular."
+      },
+      {
+        "prompt": "The majority of responses ___ positive.",
+        "options": ["was always", "were", "is being"],
+        "answer": ["were"],
+        "topic": "Subject–verb agreement",
+        "explain": "Responses is plural here."
+      },
+      {
+        "prompt": "Every participant ___ a unique code.",
+        "options": ["receive", "receives", "have received"],
+        "answer": ["receives"],
+        "topic": "Subject–verb agreement",
+        "explain": "Every participant is singular."
+      },
+      {
+        "prompt": "The survey ___ in 2016.",
+        "options": ["was conducted", "conducted itself", "is conduct"],
+        "answer": ["was conducted"],
+        "topic": "Passive voice",
+        "explain": "Past passive."
+      },
+      {
+        "prompt": "The form must ___ online.",
+        "options": ["be completed", "complete", "completing"],
+        "answer": ["be completed"],
+        "topic": "Passive voice",
+        "explain": "Modal + be + participle."
+      },
+      {
+        "prompt": "Since 2021, the rate ___ steadily.",
+        "options": ["has declined", "decline", "had decline"],
+        "answer": ["has declined"],
+        "topic": "Tenses & agreement",
+        "explain": "Since links past and present."
+      },
+      {
+        "prompt": "By the time the meeting started, we ___ the figures.",
+        "options": ["had checked", "check", "have checking"],
+        "answer": ["had checked"],
+        "topic": "Tenses & agreement",
+        "explain": "Past perfect marks earlier completion."
+      },
+      {
+        "prompt": "The figure increased ___ eight percentage points.",
+        "options": ["to", "by", "at from"],
+        "answer": ["by"],
+        "topic": "Prepositions",
+        "explain": "By marks the amount of change."
+      },
+      {
+        "prompt": "The decline occurred ___ 2010 and 2014.",
+        "options": ["between", "among", "since to"],
+        "answer": ["between"],
+        "topic": "Between pairs with and."
+      },
+      {
+        "prompt": "The proposal is based ___ recent evidence.",
+        "options": ["of", "on", "for"],
+        "answer": ["on"],
+        "topic": "Prepositions",
+        "explain": "Based on."
+      },
+      {
+        "prompt": "The report provides ___ useful evidence.",
+        "options": ["a", "some", "many"],
+        "answer": ["some"],
+        "topic": "Articles & nouns",
+        "explain": "Evidence is uncountable."
+      },
+      {
+        "prompt": "The university offers a range of ___.",
+        "options": ["course", "courses", "coursing"],
+        "answer": ["courses"],
+        "topic": "Articles & nouns",
+        "explain": "A range of + plural countable noun."
+      },
+      {
+        "prompt": "Although the sample was small, the result ___ useful.",
+        "options": ["was", "but was", "was because"],
+        "answer": ["was"],
+        "topic": "Subordination",
+        "explain": "Although already signals contrast."
+      },
+      {
+        "prompt": "The organisation wants ___ its costs.",
+        "options": ["reduce", "to reduce", "reducing to"],
+        "answer": ["to reduce"],
+        "topic": "Verb patterns",
+        "explain": "Want + to-infinitive."
+      },
+      {
+        "prompt": "They discussed ___ a new system.",
+        "options": ["introduce", "introducing", "to introduction"],
+        "answer": ["introducing"],
+        "topic": "Verb patterns",
+        "explain": "Discuss takes a noun or gerund."
+      },
+      {
+        "prompt": "The building, ___ was renovated last year, reopened.",
+        "options": ["that", "which", "what"],
+        "answer": ["which"],
+        "topic": "Relative clauses",
+        "explain": "Non-defining thing clause uses which."
+      },
+      {
+        "prompt": "The people ___ applications were accepted received emails.",
+        "options": ["whose", "who", "which"],
+        "answer": ["whose"],
+        "topic": "Relative clauses",
+        "explain": "Whose marks possession."
+      },
+      {
+        "prompt": "If the plan were funded, the team ___ expand.",
+        "options": ["will", "could", "had"],
+        "answer": ["could"],
+        "topic": "Conditionals",
+        "explain": "Hypothetical present condition."
+      },
+      {
+        "prompt": "The policy aims to reduce costs and ___ access.",
+        "options": ["improve", "improving", "improvement"],
+        "answer": ["improve"],
+        "topic": "Parallelism",
+        "explain": "Parallel base verbs."
+      },
+      {
+        "prompt": "Participants completed the survey ___, without assistance.",
+        "options": ["independent", "independently", "independence"],
+        "answer": ["independently"],
+        "topic": "Word forms",
+        "explain": "An adverb modifies completed."
+      }
+    ]
+  },
+  {
+    "id": "v4-fresh-g-3",
+    "skill": "Grammar",
+    "level": "Hard",
+    "title": "Grammar · Band-target academic editing",
+    "minutes": 25,
+    "description": "20 original targeted grammar questions",
+    "questions": [
+      {
+        "prompt": "Only when the data were published ___ the discrepancy become apparent.",
+        "options": ["did", "had been", "was"],
+        "answer": ["did"],
+        "topic": "Inversion",
+        "explain": "Fronted only when triggers auxiliary inversion."
+      },
+      {
+        "prompt": "Had the policy been implemented earlier, the delay ___ avoided.",
+        "options": ["could have been", "could be being", "will have"],
+        "answer": ["could have been"],
+        "topic": "Conditionals",
+        "explain": "Third conditional inversion."
+      },
+      {
+        "prompt": "Were the estimates to change, we ___ revisit the decision.",
+        "options": ["would", "had", "have"],
+        "answer": ["would"],
+        "topic": "Conditionals",
+        "explain": "Inverted hypothetical."
+      },
+      {
+        "prompt": "Not until the second phase ___ the team identify the cause.",
+        "options": ["was", "did", "had been"],
+        "answer": ["did"],
+        "topic": "Inversion",
+        "explain": "Fronted not until requires auxiliary did."
+      },
+      {
+        "prompt": "The panel recommended that the document ___ revised.",
+        "options": ["be", "has", "is always"],
+        "answer": ["be"],
+        "topic": "Subjunctive",
+        "explain": "Mandative subjunctive."
+      },
+      {
+        "prompt": "The report proposes that each department ___ its procedures.",
+        "options": ["review", "reviews always", "reviewing"],
+        "answer": ["review"],
+        "topic": "Subjunctive",
+        "explain": "Mandative base verb in formal English."
+      },
+      {
+        "prompt": "The extent to ___ the findings apply elsewhere is unclear.",
+        "options": ["that", "which", "what"],
+        "answer": ["which"],
+        "topic": "Relative clauses",
+        "explain": "Preposition + which."
+      },
+      {
+        "prompt": "The study, the limitations of ___ are discussed below, is preliminary.",
+        "options": ["that", "which", "what"],
+        "answer": ["which"],
+        "topic": "Relative clauses",
+        "explain": "Formal prepositional relative."
+      },
+      {
+        "prompt": "Much of the evidence ___ collected before 2020.",
+        "options": ["were", "was", "have been"],
+        "answer": ["was"],
+        "topic": "Subject–verb agreement",
+        "explain": "Evidence is uncountable singular."
+      },
+      {
+        "prompt": "A series of observations ___ revealed a pattern.",
+        "options": ["have", "has", "are"],
+        "answer": ["has"],
+        "topic": "Subject–verb agreement",
+        "explain": "A series is singular."
+      },
+      {
+        "prompt": "What the authors propose ___ a more flexible framework.",
+        "options": ["are", "is", "be"],
+        "answer": ["is"],
+        "topic": "Noun clauses",
+        "explain": "The what-clause refers to one proposal."
+      },
+      {
+        "prompt": "The researchers remain cautious, ___ the incomplete records.",
+        "options": ["given", "although of", "because that"],
+        "answer": ["given"],
+        "topic": "Subordination",
+        "explain": "Given introduces a circumstance."
+      },
+      {
+        "prompt": "Despite ___ extensive data, the authors could not determine causality.",
+        "options": ["collecting", "they collected", "collect to"],
+        "answer": ["collecting"],
+        "topic": "Subordination",
+        "explain": "Despite takes a gerund."
+      },
+      {
+        "prompt": "Choose the clear modifier.",
+        "options": [
+          "After completing the audit, the team revised its plan.",
+          "After completing the audit, the plan was revised.",
+          "After completing the audit, the deadline changed."
+        ],
+        "answer": ["After completing the audit, the team revised its plan."],
+        "topic": "Modifiers",
+        "explain": "Team performs the audit."
+      },
+      {
+        "prompt": "Choose the clear modifier.",
+        "options": [
+          "Using multiple sources, the researcher checked the estimate.",
+          "Using multiple sources, the estimate was checked.",
+          "Using multiple sources, the results varied."
+        ],
+        "answer": ["Using multiple sources, the researcher checked the estimate."],
+        "topic": "Modifiers",
+        "explain": "The researcher used the sources."
+      },
+      {
+        "prompt": "The framework seeks to identify risks, estimate costs and ___ benefits.",
+        "options": ["compare", "comparison", "comparing"],
+        "answer": ["compare"],
+        "topic": "Parallelism",
+        "explain": "Parallel infinitive series."
+      },
+      {
+        "prompt": "The changes may ___ reflect seasonal effects.",
+        "options": ["partly", "partial", "part"],
+        "answer": ["partly"],
+        "topic": "Word forms",
+        "explain": "Partly modifies reflect."
+      },
+      {
+        "prompt": "The authors caution that the findings ___ not establish causality.",
+        "options": ["do", "does", "are"],
+        "answer": ["do"],
+        "topic": "Subject–verb agreement",
+        "explain": "Findings is plural."
+      },
+      {
+        "prompt": "The evidence lends support ___ the revised interpretation.",
+        "options": ["to", "for with", "on"],
+        "answer": ["to"],
+        "topic": "Collocations",
+        "explain": "Lend support to."
+      },
+      {
+        "prompt": "The results are subject ___ considerable uncertainty.",
+        "options": ["with", "to", "on"],
+        "answer": ["to"],
+        "topic": "Collocations",
+        "explain": "Subject to uncertainty."
+      }
+    ]
+  }
+]

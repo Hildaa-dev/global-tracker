@@ -1,0 +1,37 @@
+import { renderBase } from '../core/router.js';
+import { practiceUI, studyUI, workspace } from '../../models/core/runtime.js';
+import { dueWords, learningState } from '../../models/learning/store.js';
+import { skillProgress } from '../../models/practice/adaptive.js';
+import { today } from '../../models/shared/date.js';
+import { syncNavigation } from '../../views/core/navigation.js';
+import {
+  filterSavedWords,
+  renderStudyBanner,
+  renderLearningWorkspace,
+} from '../../views/learning/shell.js';
+import { $, app } from '../../views/shared/dom.js';
+
+function renderWorkspace() {
+  $('#nCapture').hidden = true;
+  if (workspace.tab !== 'lab9') {
+    studyUI.revealedWordId = false;
+    const out = renderBase();
+    if (
+      workspace.tab === 'home' ||
+      (workspace.tab === 'practice' && practiceUI.practiceView === 'bank')
+    ) {
+      const count = dueWords().length + skillProgress().filter((r) => r.due).length,
+        done = learningState().days[today()]?.versions.length;
+      app.insertAdjacentHTML('afterbegin', renderStudyBanner(count, done));
+    }
+    return out;
+  }
+  syncNavigation();
+  $('#crumb').textContent = 'Ruang IELTS';
+  const rows = skillProgress(),
+    total = dueWords().length + rows.filter((r) => r.due).length;
+  app.innerHTML = renderLearningWorkspace(total, rows);
+  if (studyUI.activePane === 0) filterSavedWords();
+}
+
+export { renderWorkspace };

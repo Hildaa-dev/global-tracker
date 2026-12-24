@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Global Track | IELTS & Karier</title>
+    <meta
+      name="description"
+      content="Workspace mingguan untuk IELTS dan persiapan karier internasional."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="glass.css" />
+    <link rel="stylesheet" href="practice-upgrade.css" />
+    <link rel="stylesheet" href="navigation.css" />
+    <meta name="theme-color" content="#e9f4f4" />
+    <link rel="stylesheet" href="learning.css" />
+  </head>
+  <body>
+    <!-- GLOBAL_TRACK_COLLAPSIBLE_NAV_V1 -->
+    <button
+      type="button"
+      id="gt-sidebar-backdrop"
+      class="gt-sidebar-backdrop"
+      aria-label="Tutup navigasi"
+      tabindex="-1"
+      hidden
+    ></button>
+    <aside class="sidebar" id="gt-sidebar" aria-label="Navigasi utama">
+      <button
+        type="button"
+        class="gt-sidebar-close"
+        id="gt-sidebar-close"
+        aria-label="Tutup navigasi"
+      >
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+        >
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+      </button>
+      <div class="brand">
+        <div class="logo">g<span>.</span></div>
+        <div><strong>global track</strong><small>Ruang tumbuh pribadi</small></div>
+      </div>
+      <nav id="nav" aria-label="Menu utama">
+        <div class="side-section-caption">WORKSPACE</div>
+        <button type="button" data-tab="home" class="side-link active" aria-current="page">
+          <svg
+            aria-hidden="true"
+            class="side-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="3.5" y="3.5" width="7" height="7" rx="2" />
+            <rect x="13.5" y="3.5" width="7" height="7" rx="2" />
+            <rect x="3.5" y="13.5" width="7" height="7" rx="2" />
+            <rect x="13.5" y="13.5" width="7" height="7" rx="2" /></svg
+          ><span>Minggu ini</span>
+        </button>
+        <button type="button" data-tab="practice" class="side-link">
+          <svg
+            aria-hidden="true"
+            class="side-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="5" y="3.5" width="14" height="17" rx="3" />
+            <path d="M9 8h6M9 12h6M9 16h3" /></svg
+          ><span>Latihan IELTS</span>
+        </button>
+        <button type="button" data-tab="scholar" class="side-link">
+          <svg
+            aria-hidden="true"
+            class="side-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7" /></svg
+          ><span>Beasiswa</span>
+        </button>
+        <button type="button" data-tab="career" class="side-link">
+          <svg
+            aria-hidden="true"
+            class="side-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="3" y="8" width="18" height="12" rx="3" />
+            <path d="M8 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18M10 13v2h4v-2" /></svg
+          ><span>Karier</span>
+        </button>
+        <button type="button" data-tab="daily" class="side-link">
+          <svg
+            aria-hidden="true"
+            class="side-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="8.5" />
+            <path d="M12 7.5v5l3 2M5 3l2 2M19 3l-2 2" /></svg
+          ><span>Daily Log</span>
+        </button>
+        <button
+          type="button"
+          class="side-link side-launcher"
+          id="toolsOpen"
+          aria-haspopup="dialog"
+          aria-controls="toolsMenu"
+          aria-expanded="false"
+        >
+          <svg
+            aria-hidden="true"
+            class="side-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="6" cy="6" r="2.2" />
+            <circle cx="18" cy="6" r="2.2" />
+            <circle cx="6" cy="18" r="2.2" />
+            <circle cx="18" cy="18" r="2.2" />
+            <path d="M12 9v6M9 12h6" /></svg
+          ><span class="launcher-copy"
+            ><span>Semua alat</span><small id="toolsCurrent" hidden></small></span
+          ><span class="launcher-extra" aria-hidden="true">6</span>
+        </button>
+      </nav>
+      <form method="post" action="/logout" style="margin-top:12px"><button type="submit" class="plain side-backup"><svg aria-hidden="true" class="side-icon" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5M9 12h12m-5-5 5 5-5 5"/></svg>Keluar</button></form>
+      <div class="sidebar-bottom">
+        <div class="goal-side">
+          <small>GOAL 2027</small><strong>IELTS 8.0</strong><span>Karier remote global</span>
+        </div>
+        <button type="button" class="plain side-backup" id="backup">
+          <svg
+            aria-hidden="true"
+            class="side-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 3v12M8 11l4 4 4-4" /></svg
+          ><span>Kelola data</span>
+        </button>
+      </div>
+    </aside>
+    <dialog id="toolsMenu" class="tools-menu" aria-labelledby="toolsTitle">
+      <div class="tools-shell">
+        <div class="tools-heading">
+          <div>
+            <h2 id="toolsTitle">Semua alat</h2>
+            <p>Pilih ruang yang ingin lo buka.</p>
+          </div>
+          <button type="button" id="toolsClose" class="tool-close" aria-label="Tutup menu">
+            <svg
+              aria-hidden="true"
+              class="side-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m6 6 12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+        <section class="tool-section">
+          <h3>Rencana &amp; refleksi</h3>
+          <div class="tool-grid">
+            <button type="button" class="tool-tile mint" data-tab="overview">
+              <span class="tool-symbol"
+                ><svg
+                  aria-hidden="true"
+                  class="side-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="5" width="18" height="16" rx="3" />
+                  <path d="M7 3v4M17 3v4M3 10h18M7 16h3M14 16h3" /></svg></span
+              ><span class="tool-copy"
+                ><strong>Jadwal &amp; progres</strong><small>Jam belajar dan checklist</small></span
+              ><span class="tool-active-dot" aria-hidden="true"></span></button
+            ><button type="button" class="tool-tile slate" data-tab="history">
+              <span class="tool-symbol"
+                ><svg
+                  aria-hidden="true"
+                  class="side-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="8.5" />
+                  <path d="M12 7v5l3 2" /></svg></span
+              ><span class="tool-copy"
+                ><strong>Riwayat &amp; refleksi</strong><small>Review perjalanan lo</small></span
+              ><span class="tool-active-dot" aria-hidden="true"></span>
+            </button>
+          </div>
+        </section>
+        <section class="tool-section">
+          <h3>IELTS Academic</h3>
+          <div class="tool-grid">
+            <button type="button" class="tool-tile mint" data-tab="roadmap">
+              <span class="tool-symbol"
+                ><svg
+                  aria-hidden="true"
+                  class="side-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="5" cy="6" r="2" />
+                  <circle cx="19" cy="18" r="2" />
+                  <path d="M7 6h8a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h8" /></svg></span
+              ><span class="tool-copy"
+                ><strong>Roadmap IELTS</strong><small>Target dan milestone</small></span
+              ><span class="tool-active-dot" aria-hidden="true"></span></button
+            ><button type="button" class="tool-tile blue" data-tab="ielts">
+              <span class="tool-symbol"
+                ><svg
+                  aria-hidden="true"
+                  class="side-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19l6-14 6 14M7 14h8M17 7h4M19 7v6" /></svg></span
+              ><span class="tool-copy"
+                ><strong>IELTS &amp; English</strong><small>Skor, latihan, feedback</small></span
+              ><span class="tool-active-dot" aria-hidden="true"></span></button
+            ><button type="button" class="tool-tile violet" data-tab="resources">
+              <span class="tool-symbol"
+                ><svg
+                  aria-hidden="true"
+                  class="side-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M12 5v15M3.5 5.5C6 4 9 4 12 6c3-2 6-2 8.5-.5v13C18 17 15 17 12 19c-3-2-6-2-8.5-.5z"
+                  /></svg></span
+              ><span class="tool-copy"
+                ><strong>Referensi belajar</strong><small>Buku, website, video</small></span
+              ><span class="tool-active-dot" aria-hidden="true"></span>
+            </button>
+          </div>
+        </section>
+        <section class="tool-section">
+          <h3>Karier global</h3>
+          <div class="tool-grid">
+            <button type="button" class="tool-tile amber" data-tab="careerlab">
+              <span class="tool-symbol"
+                ><svg
+                  aria-hidden="true"
+                  class="side-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="10.5" cy="10.5" r="5.5" />
+                  <path d="M14.5 14.5 20 20M10.5 7.5v6M7.5 10.5h6" /></svg></span
+              ><span class="tool-copy"
+                ><strong>Career Lab &amp; radar</strong
+                ><small>Proyek, lowongan, interview</small></span
+              ><span class="tool-active-dot" aria-hidden="true"></span>
+            </button>
+          </div>
+        </section>
+        <div class="tools-footer">
+          <button type="button" id="toolsBackup" class="tool-backup">
+            <svg
+              aria-hidden="true"
+              class="side-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 3v12M8 11l4 4 4-4" /></svg
+            ><span>Kelola data &amp; cadangan</span>
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <main>
+      <header class="topbar">
+        <div class="gt-topbar-start">
+          <button
+            type="button"
+            id="gt-sidebar-toggle"
+            class="gt-sidebar-toggle"
+            aria-controls="gt-sidebar"
+            aria-expanded="true"
+            aria-label="Tutup navigasi"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="4" width="18" height="16" rx="3" />
+              <path d="M9 4v16M5.5 8h1M5.5 11h1" />
+            </svg>
+          </button>
+          <div class="breadcrumb">
+            Workspace <span>/</span> <strong id="crumb">Minggu ini</strong>
+          </div>
+        </div>
+        <button
+          class="secondary"
+          data-action="daily-open"
+          id="gt-daily-active"
+          type="button"
+          hidden
+        >
+          ⏱ 00:00:00
+        </button>
+        <div class="saved" id="saved"><b></b> Tersimpan di perangkat</div>
+      </header>
+      <div class="page">
+        <div id="app"></div>
+        <footer>Global Track · Data tersimpan di browser ini. Buat cadangan secara rutin.</footer>
+      </div>
+    </main>
+    <dialog id="modal">
+      <form id="modalForm">
+        <div class="modal-head">
+          <h2 id="modalTitle"></h2>
+          <button type="button" class="icon" id="closeModal" aria-label="Tutup">×</button>
+        </div>
+        <div id="modalBody"></div>
+        <div class="modal-actions">
+          <button type="button" class="secondary" id="cancelModal">Batal</button
+          ><button class="primary" id="submitModal">Simpan</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <input type="file" hidden id="importFile" accept=".json,application/json" />
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
