@@ -1,8 +1,9 @@
+import { sample } from './sample.js';
 import original from '../../data/practice/reading.json' with { type: 'json' };
 import { studio, screen } from './state.js';
 import { isCorrect } from '../practice/scoring.js';
 // Some early packs stored the explanation in the topic field, which would reveal the answer.
-export const passages = original.map((p) => ({
+export const passages = [sample, ...original].map((p) => ({
   ...p,
   questions: p.questions.map((q) =>
     q.explain

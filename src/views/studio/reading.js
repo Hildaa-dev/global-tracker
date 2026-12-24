@@ -26,7 +26,7 @@ export function readingView() {
      passages.map((x, i) => [i, x.level + ' · ' + x.title]),
      screen.reading,
    )}</select>`,
-   button('Tes dengan timer & pena', 'timed', p.id),
+   p.id === 'studio12-study' ? '' : button('Tes dengan timer & pena', 'timed', p.id),
  )}
  <div class="s-split"><div><h3>${esc(p.title)}</h3><small>Blok kata atau kalimat dalam satu paragraf, lalu pilih tindakan.</small>
  ${row(button('Tandai', 'highlight'), button('Simpan kata', 'capture'), button('Hapus tanda terakhir', 'undo'))}

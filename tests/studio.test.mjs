@@ -140,8 +140,8 @@ test('Provider quota failures block further use. Maximum six requests per minute
 test('Lesson variants, writing alternatives, reading, and vocabulary content', () => {
   for (const l of lessons)
     for (const level of levels.keys()) {
-      const items = Array.from({ length: 20 }, (_, i) => exercise(l, i, level));
-      assert.equal(new Set(items.map((q) => q.sentence)).size, 20, l.name);
+      const items = Array.from({ length: 15 }, (_, i) => exercise(l, i, level));
+      assert.equal(new Set(items.map((q) => q.sentence)).size, 15, l.name);
       for (const q of items) {
         assert.ok(q.choices.includes(q.key));
         assert.doesNotMatch(q.sentence, /[#@~]/);

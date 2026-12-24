@@ -1,3 +1,4 @@
+import { materials } from '../studio/resources.js';
 import { studioHeader, home, logView } from '../studio/hub.js';
 import { grammar } from '../studio/grammar.js';
 import { writingView } from '../studio/writing.js';
@@ -36,7 +37,7 @@ function initLearningShell() {
 
 function renderStudyBanner(count, done) {
   return (
-    '<div class="card nBar"><div><strong>Ruang IELTS · V11</strong><p>' +
+    '<div class="card nBar"><div><strong>Ruang IELTS · V12</strong><p>' +
     count +
     ' review jatuh tempo · ' +
     (done ? 'Kalimat hari ini selesai' : '3 kalimat hari ini') +
@@ -70,6 +71,7 @@ function renderLearningWorkspace(total, rows) {
   return (
     '<div class="n9 studio">' +
     studioHeader() +
+    materials(id) +
     pages[id]() +
     '<div class="s-row s-tools">' +
     tools +

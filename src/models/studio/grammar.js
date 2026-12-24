@@ -1,3 +1,5 @@
+import guide from '../../data/studio/guide.json' with { type: 'json' };
+export { guide };
 import variations from '../../data/studio/contrasts.json' with { type: 'json' };
 import { screen, studio, mark } from './state.js';
 import { today, shift } from '../shared/date.js';
@@ -28,6 +30,41 @@ const contexts = [
 ];
 // Each contrast tests two valid forms in different syntactic contexts.
 export const lessons = [
+  ...[
+    [
+      'pronouns',
+      'A1',
+      'Object pronouns',
+      'Pilih kata ganti sesuai posisinya sebagai subjek atau objek.',
+      'They helped us. We thanked them.',
+      'The # @ said ~ ___ ~.',
+      'us',
+      'we',
+      'they saw|',
+    ],
+    [
+      'infinitive',
+      'A2',
+      'Verb + to-infinitive',
+      'Gunakan to dan kata kerja dasar sesudah want, decide atau plan.',
+      'We hope to visit again.',
+      'The # @ ~ ___ in June.',
+      'to travel',
+      'travel',
+      'hopes|can',
+    ],
+    [
+      'object',
+      'B1',
+      'Verb + object + to-infinitive',
+      'Gunakan objek untuk menunjukkan siapa yang diminta melakukan tindakan berikutnya.',
+      'We asked her to explain.',
+      'The # @ ~ ___ a short talk.',
+      'me to give',
+      'me give',
+      'asked|let',
+    ],
+  ],
   [
     'agreement',
     'A1',
@@ -192,12 +229,29 @@ export const lessons = [
   b,
   pair,
 }));
+lessons.sort((a, b) => Object.keys(guide).indexOf(a.id) - Object.keys(guide).indexOf(b.id));
 export const levels = ['Easy', 'Medium', 'Hard'];
 export function activeLesson() {
   return lessons.find((l) => l.id === screen.grammar) || lessons[0];
 }
 export function progress(id) {
-  return (studio().lessons[id] ??= { stage: 0, round: 0, answers: [], history: [], own: '' });
+  const p = (studio().lessons[id] ??= {
+    stage: 0,
+    round: 0,
+    answers: [],
+    history: [],
+    own: '',
+    size: 15,
+  });
+  if (!p.size) {
+    if (p.answers.length) {
+      p.v11Answers = p.answers;
+      p.answers = [];
+      p.round++;
+    }
+    p.size = 15;
+  }
+  return p;
 }
 export function exercise(lesson, index, stage = 0, round = 0) {
   const variant = (index + stage * 2 + round) % 5;
@@ -222,6 +276,11 @@ export function exercise(lesson, index, stage = 0, round = 0) {
   ];
   const context = contexts[(indexA * 3 + stage + round) % 10];
   const subject = subjects[indexA] + (!lesson.pair && alt ? 's' : '');
+  if (lesson.id === 'pronouns') {
+    lesson.template = alt
+      ? 'The # @ said ___ arrived early.'
+      : 'The # @ thanked ___ for the report.';
+  }
   let sentence = lesson.template
     .replace('~', lesson.pair?.split('|')[Number(alt)] ?? '')
     .replace('new computer', objects[indexA])
@@ -239,7 +298,7 @@ export function exercise(lesson, index, stage = 0, round = 0) {
 export function submitGrammar(lesson, value) {
   const p = progress(lesson.id),
     q = exercise(lesson, p.answers.length, p.stage, p.round);
-  if (!value.trim() || p.answers.length >= 20) return;
+  if (!value.trim() || p.answers.length >= 15) return;
   const correct = value.toLowerCase().trim() === q.key;
   p.answers.push({ ...q, correct, value });
   if (p.answers.length % 5 === 0)
@@ -248,8 +307,8 @@ export function submitGrammar(lesson, value) {
       (p.answers.filter((a) => a.correct).length * 100) / p.answers.length,
       lesson.name + ' · ' + p.answers.length + ' soal',
     );
-  if (p.answers.length === 20) {
-    const score = p.answers.filter((a) => a.correct).length * 5;
+  if (p.answers.length === 15) {
+    const score = Math.round((p.answers.filter((a) => a.correct).length * 100) / 15);
     p.history.unshift({ day: today(), score, stage: p.stage });
     p.history.length = Math.min(p.history.length, 30);
     p.due = shift(today(), score >= 85 ? 7 : 1);

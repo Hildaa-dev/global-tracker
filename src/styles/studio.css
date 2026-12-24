@@ -533,3 +533,348 @@
     display: none;
   }
 }
+.g-theme {
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+.g-theme select {
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--border);
+  padding: 9px;
+  border-radius: 12px;
+  font-size: 13px;
+  width: auto;
+  min-height: 40px;
+}
+.g-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(256px, 29%);
+  gap: 20px;
+  align-items: start;
+}
+.studio .g-guide {
+  position: sticky;
+  top: 85px;
+  max-height: calc(100dvh - 110px);
+  overflow: auto;
+  padding: 20px;
+  gap: 13px;
+}
+.studio .g-guide .s-btn {
+  width: 100%;
+  text-align: left;
+  min-height: 44px;
+}
+.g-guide details button {
+  margin: 4px 0;
+}
+.g-form,
+.g-fix {
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.g-form div,
+.g-fix {
+  padding: 16px 19px;
+  line-height: 1.55;
+}
+.g-form div:nth-child(odd) {
+  background: #38b9aa14;
+}
+.g-fix {
+  display: grid;
+  gap: 8px;
+}
+.g-fix del {
+  color: #a03141;
+}
+.g-fix strong {
+  color: var(--teal);
+}
+#drills {
+  scroll-margin-top: 100px;
+}
+.g-video {
+  display: flex;
+  align-items: center;
+  border-radius: 15px;
+  border: 1px solid var(--border);
+  padding: 9px;
+  gap: 14px;
+  text-decoration: none;
+  color: var(--teal);
+  line-height: 1.5;
+  font-size: 13px;
+}
+.g-video img {
+  width: 35%;
+  aspect-ratio: 16/9;
+  border-radius: 10px;
+  background: #234755;
+}
+.g-videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 14px;
+}
+.g-res table {
+  min-width: 0;
+  width: 100%;
+  font-size: 14px;
+}
+.g-res :is(th, td) {
+  white-space: normal;
+  padding: 7px;
+}
+.g-res[open] {
+  gap: 5px;
+}
+@media (max-width: 740px) {
+  .g-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .studio .g-guide {
+    position: static;
+    grid-row: 1;
+    display: flex;
+    flex-wrap: wrap;
+    max-height: none;
+    align-items: center;
+    gap: 9px;
+  }
+  .studio .g-guide > .s-btn {
+    width: auto;
+  }
+  .studio .g-guide details {
+    width: 100%;
+  }
+}
+@media (max-width: 650px) {
+  .topbar .saved#saved {
+    display: none;
+  }
+  .topbar {
+    gap: 5px;
+  }
+  .topbar .gt-topbar-start {
+    flex-shrink: 1;
+  }
+  .topbar #gt-daily-active {
+    font-size: 11px;
+    min-width: 0;
+    padding: 7px;
+  }
+  .g-res table {
+    font-size: 12px;
+  }
+  .g-res :is(th, td) {
+    padding: 4px;
+  }
+}
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --ink: #ecf1fb;
+  --muted: #b0c1d7;
+  --paper: #1e263a;
+  --bg: #111725;
+  --border: #394561;
+  --teal: #73e1cd;
+  --teal-dark: #83e5d2;
+  --glass-shadow: 0 8px 20px #0002;
+  --glass-edge: #38475d;
+  --mint: #1a403e;
+  --blue-bg: #243c59;
+  --blue: #9bc7ff;
+  --amber: #ffd698;
+  --amber-bg: #493523;
+}
+html[data-theme='dark'] body {
+  background: radial-gradient(ellipse at top left, #162d38, transparent 56%), #111523 !important;
+  color: #eff5fa;
+}
+html[data-theme='dark'] body:before,
+html[data-theme='dark'] body:after {
+  display: none;
+}
+html[data-theme='dark']
+  body
+  :is(
+    header,
+    .sidebar,
+    .topbar,
+    dialog,
+    .card,
+    .section,
+    .s-paper,
+    .s-option,
+    .s-side,
+    .s-tile,
+    .s-tabs,
+    .s-plan,
+    .s-reply,
+    .g-video,
+    .s-info,
+    .nFocus,
+    .nBar,
+    .fc9,
+    .s-budget,
+    .s-btn,
+    .g-form,
+    .g-fix,
+    .secondary,
+    .tools-launcher,
+    details,
+    article,
+    textarea,
+    select,
+    input,
+    th,
+    td,
+    blockquote,
+    [class*='panel'],
+    [class*='Panel'],
+    [class*='card'],
+    [class*='Card'],
+    [class*='hero'],
+    [class*='Hero'],
+    .gt-sidebar-toggle,
+    .gt-sidebar-close,
+    .side-link,
+    .goal,
+    .modal,
+    [style*='background:']
+  ) {
+  background: #1d2538 !important;
+  color: #e8f1ff !important;
+  border-color: #38455d !important;
+  box-shadow: none !important;
+}
+html[data-theme='dark']
+  body
+  :is(.s-hero, .nFocus, .fc9, .s-info, .s-reply, .g-guide, .s-side, .g-video) {
+  background: linear-gradient(128deg, #18353e, #212c48) !important;
+}
+html[data-theme='dark']
+  body
+  :is(h1, h2, h3, h4, h5, strong, label, b, summary, .studio, .s-plan button, .breadcrumb, legend) {
+  color: #f1f6ff !important;
+}
+html[data-theme='dark'] body :is(p, small, span, li, .muted, .saved, .s-tile span, .s-option span) {
+  color: #c3d1e5 !important;
+}
+html[data-theme='dark'] body :is(a, .s-kicker, .g-fix strong, .side-link.active, .s-budget) {
+  color: #80e1d1 !important;
+}
+html[data-theme='dark']
+  body
+  :is(.s-btn.main, .primary, .s-btn.active, .side-link.active, button:hover) {
+  background: #166960 !important;
+  color: white !important;
+  border-color: #43bfa9 !important;
+}
+html[data-theme='dark'] body :is(.retry, .warn, .stop, #sFeedback) {
+  background: #50332a !important;
+  color: #ffe2ae !important;
+}
+html[data-theme='dark'] .g-fix del {
+  color: #ff9eaf;
+}
+html[data-theme='dark'] .s-hero:before,
+html[data-theme='dark'] .s-hero:after {
+  opacity: 0.13;
+}
+html[data-theme='dark'] body :is(input, select, textarea, .s-btn:not(.main, .active)) {
+  background: #121b2e !important;
+}
+html[data-theme='dark'] .studio .s-tile i {
+  background: #2e4160;
+  color: #92dede;
+}
+html[data-theme='dark'] .studio progress::-webkit-progress-bar {
+  background: #44516a;
+}
+.g-extra b {
+  display: block;
+  margin: 12px 0;
+}
+.studio .g-guide details {
+  padding: 12px;
+}
+.studio .g-guide summary {
+  font-size: 14px;
+}
+@media (min-width: 741px) and (max-width: 1024px) {
+  .g-layout {
+    grid-template-columns: minmax(0, 1fr) 235px;
+    gap: 14px;
+  }
+  .studio .g-guide {
+    padding: 14px;
+    gap: 10px;
+  }
+  .studio .g-guide .s-btn {
+    font-size: 13px;
+  }
+}
+html[data-theme='dark']
+  body
+  :is(
+    .goal-side,
+    .guide-step,
+    .guide-focus,
+    .guide-mode,
+    .guide-resource,
+    .g7stats > *,
+    .gt-daily-metrics > *,
+    .metric,
+    .tools-menu,
+    .tools-grid > *,
+    .passage,
+    .practice-summary,
+    .practice-timer,
+    .practice-score-strip > *,
+    .q-options > *,
+    .question,
+    .question-result,
+    .history-item,
+    .quick-review,
+    .project,
+    .resource-link,
+    .cl-job,
+    .gt-coach-item,
+    .cl-sprint,
+    .cl-project,
+    .note,
+    .gt5-detail-body,
+    .gt5-example,
+    .gt6-example,
+    .gt6-lesson,
+    .badge,
+    .tag,
+    .pill,
+    .stat,
+    .road-week,
+    .road-baseline,
+    .gt-daily-today,
+    .gt-daily-timer,
+    .guide-circle,
+    .g7choice,
+    .practice-prompt,
+    .g7home,
+    .gt5-evidence,
+    .cl-nav button,
+    .g7task,
+    .check
+  ) {
+  background: #212e44 !important;
+  color: #e3edfb !important;
+  border-color: #394863 !important;
+}
+html[data-theme='dark'] body :is(.side-link.active, .side-link.active svg, .side-link.active span) {
+  color: #fff !important;
+}
+html[data-theme='dark'] body .g-guide a.s-btn {
+  color: #9befe1 !important;
+}

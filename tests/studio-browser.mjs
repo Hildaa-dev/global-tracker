@@ -21,7 +21,7 @@ try {
     calls = 0;
   await page.route('**/*', async (route) => {
     const url = new URL(route.request().url());
-    if (url.hostname !== 'testing.local') return route.abort();
+    if (url.hostname !== 'testing.local') return route.fulfill({ status: 200, body: '' });
     if (url.pathname.startsWith('/api/studio/')) {
       const body = route.request().postDataJSON();
       if (url.pathname.endsWith('switch')) enabled = body.enabled;
@@ -62,10 +62,28 @@ try {
       await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1),
       key + ' overflows',
     );
+  await page.selectOption('.g-theme select', 'dark');
+  await screenshot('weekly12');
   await page.click('[data-tab="lab9"]');
   await screenshot('home');
   await fit('home');
   await pane(10);
+  await click('lesson', 'object');
+  await screenshot('guide12');
+  await click('scheduleG');
+  for (const [width, height] of [
+    [1180, 820],
+    [820, 1180],
+    [390, 844],
+    [360, 800],
+  ]) {
+    await page.setViewportSize({ width, height });
+    await fit('grammar ' + width);
+    await screenshot('lesson' + width);
+  }
+  await page.setViewportSize({ width: 1440, height: 950 });
+  for (let i = 0; i < 15; i++) await click('answerG');
+  assert.match(await text(), /15 \/ 15 dijawab/);
   await click('lesson', 'gerund');
   await click('answerG', 'explaining');
   assert.match(await text(), /Coba perhatikan/);
@@ -124,6 +142,7 @@ try {
     if (id === 5) await screenshot('phone');
   }
   await page.reload();
+  assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
   const state = await page.evaluate(() => JSON.parse(localStorage.getItem('global-track-v1')));
   assert.equal(state.studio11.writing[0].versions.length, 1);
   assert.equal(state.studio11.spoken[0].turns.length, 2);

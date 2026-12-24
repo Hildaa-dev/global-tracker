@@ -42,7 +42,7 @@ function icon(path) {
 }
 export function studioHeader() {
   const id = studyUI.activePane;
-  return `<div class="s-top">${id === 5 ? '<span class="s-kicker">IELTS ACADEMIC · V11</span>' : goButton('Ruang IELTS', 5)}<div data-studio-status>${usageControl()}</div></div>
+  return `<div class="s-top">${id === 5 ? '<span class="s-kicker">IELTS ACADEMIC · V12</span>' : goButton('Ruang IELTS', 5)}<div data-studio-status>${usageControl()}</div></div>
  <div role="status" id="sFeedback" hidden></div>
  ${id === 5 ? '' : `<nav class="s-row s-tabs" aria-label="Pilih keterampilan">${skills.map(([n]) => goButton(n === 0 ? 'Vocabulary Bank' : skillNames[n], n, id === n ? 'main' : '')).join('')}</nav>`}`;
 }

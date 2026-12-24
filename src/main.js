@@ -1,3 +1,4 @@
+import { initTheme } from './controllers/studio/theme.js';
 import { initStudio } from './controllers/studio/events.js';
 import { initCoreBackup } from './controllers/core/backup.js';
 import { connect } from './controllers/core/controller.js';
@@ -80,6 +81,7 @@ function startApp() {
   initLearningShell();
   initLearningEvents();
   initStudio();
+  initTheme();
   startDailyTracking();
   save(false);
   drawWorkspace();

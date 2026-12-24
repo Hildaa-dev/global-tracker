@@ -1,3 +1,4 @@
+import { today } from '../../models/shared/date.js';
 import {
   activeLesson,
   progress,
@@ -93,6 +94,10 @@ export async function grammarAction(action, key) {
   const l = activeLesson(),
     p = progress(l.id);
   switch (action) {
+    case 'scheduleG':
+      p.due = today();
+      toast('Masuk daftar Perlu diulang.');
+      break;
     case 'lesson':
       screen.grammar = key;
       choosePage(10);
@@ -102,7 +107,7 @@ export async function grammarAction(action, key) {
       if (action === 'level' && p.stage === +key) return false;
       if (
         p.answers.length &&
-        p.answers.length < 20 &&
+        p.answers.length < 15 &&
         !confirm('Mulai set baru? Jawaban set yang sedang berjalan akan dihapus.')
       )
         return false;

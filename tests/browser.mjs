@@ -24,7 +24,7 @@ try {
   page.setDefaultTimeout(3000);
   await page.route('**/*', async (route) => {
     const url = new URL(route.request().url());
-    if (url.hostname !== 'local.test') return route.abort();
+    if (url.hostname !== 'local.test') return route.fulfill({status:200,body:''});
     if (url.pathname === '/api/studio/usage')
       return route.fulfill({ json: { state: { enabled: false, used: 0 } } });
     const name = url.pathname === '/' ? 'index.html' : url.pathname.slice(1);

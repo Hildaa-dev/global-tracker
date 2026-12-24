@@ -14,7 +14,7 @@ import { mediaAction, clearMedia } from './media.js';
 import { batchAction, readAction, grammarAction, writeAction, step } from './study.js';
 const groups = [
   ['step topic stage line revision askW hint example rewrite essay', writeAction],
-  ['lesson level restart answerG own askG', grammarAction],
+  ['scheduleG lesson level restart answerG own askG', grammarAction],
   ['question read timed readAgain highlight capture undo', readAction],
   ['batch wordNext skip guess askV', batchAction],
 ];
@@ -47,6 +47,8 @@ async function dispatch(action, key) {
   )
     return;
   render();
+  if (['answerG', 'level', 'restart'].includes(action))
+    document.querySelector('#drills')?.scrollIntoView({ block: 'start' });
   if (action === 'lesson' || action === 'topic') window.scrollTo(0, 0);
   if (action === 'essay') $('#sEssay').closest('details').open = true;
 }
@@ -119,6 +121,13 @@ function onChange({ target: { id, value } }) {
   render();
 }
 export function initStudio() {
+  const mobile = matchMedia('(max-width:740px)');
+  screen.narrow = mobile.matches;
+  mobile.addEventListener('change', () => {
+    screen.narrow = mobile.matches;
+    const el = document.querySelector('.g-extra');
+    if (el) el.open = !mobile.matches;
+  });
   watchUsage();
   document.addEventListener('click', (event) => {
     const b = event.target.closest('[data-studio]');
