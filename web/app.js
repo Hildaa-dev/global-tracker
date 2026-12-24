@@ -179,3 +179,221 @@ render();
 })();
 
 ;gtDailyBoot();
+
+
+// GLOBAL_TRACK_LEARNING_9
+;(()=>{
+const names=['Vocabulary Bank','Review','Peta kemampuan','Dikte','Kalimat harian']
+let pane=0,filter='',level='',pick='',selected='',revealed=false
+const store=()=>state.learning9??={words:[],days:{},dict:[],drafts:{}}
+const D=()=>store(),words=()=>D().words,due=()=>words().filter(w=>w.due&&w.due<=today()).sort((a,b)=>a.due.localeCompare(b.due))
+const B=(label,cmd,id='',main=false)=>`<button type="button" class="${main?'primary':'secondary'}" data-nine="${cmd}" data-key="${esc(id)}">${esc(label)}</button>`
+const box=(title,html)=>`<section class="card section"><h2>${esc(title)}</h2>${html}</section>`
+const field9=(label,key,val='',req=false)=>`<label>${label}<input name="${key}" value="${esc(val)}" maxlength="400" ${req?'required':''}></label>`
+const packs=[
+['access to','akses terhadap','Equal access to education can narrow the skills gap.'],
+['tackle','menangani','Governments need to tackle digital exclusion.'],
+['outweigh','lebih besar daripada','The benefits outweigh the risks.'],
+['a steady decline','penurunan stabil','The chart shows a steady decline in sales.'],
+['account for','menyumbang bagian dari total','Renewables account for a third of output.'],
+['a sharp rise','kenaikan tajam','There was a sharp rise in enrolment.'],
+['despite','meskipun','Despite higher fees, demand remained stable.'],
+['whereas','sedangkan','Sales rose in June, whereas costs fell.'],
+['in contrast to','berbeda dengan','In contrast to cities, villages have limited public transport.'],
+['be good at','mahir dalam','She is good at explaining complex ideas.'],
+['rely on','bergantung pada','Rural schools often rely on public funding.'],
+['contribute to','berkontribusi pada','Feedback can contribute to better learning outcomes.'],
+['affordable','terjangkau','Affordable housing is scarce in large cities.'],
+['evidence suggests','bukti menunjukkan','The evidence suggests that smaller classes can help.'],
+['retain','mempertahankan','Short quizzes help students retain information.'],
+['address a concern','menanggapi kekhawatiran','Schools should address a concern raised by parents.'],
+['long-term impact','dampak jangka panjang','The long-term impact remains unclear.'],
+['allocate resources','mengalokasikan sumber daya','Schools must allocate resources carefully.'],
+['granted that','meski diakui bahwa','Granted that travel is costly, the experience may still be worthwhile.'],
+['take into account','mempertimbangkan','The study takes age into account.'],
+['a prerequisite for','prasyarat untuk','Literacy is a prerequisite for this course.'],
+['postpone','menunda','We had to postpone the workshop until Friday.'],
+['be eligible for','memenuhi syarat untuk','Applicants may be eligible for a grant.'],
+['a refundable deposit','uang jaminan yang dapat dikembalikan','The library requires a refundable deposit.']]
+const canon=x=>x.trim().toLowerCase().replace(/\s+/g,' ')
+function edit(w,term='',source=''){
+ modal(w?'Edit kosakata':'Simpan kata atau frasa','<div class="form-stack">'+field9('Kata atau frasa','term',w?.term||term,true)+field9('Arti dalam konteks ini','meaning',w?.meaning,true)+field9('Contoh kalimat','example',w?.example)+field9('Collocation atau pola grammar','pattern',w?.pattern)+field9('Sinonim atau pembeda','syn',w?.syn)+field9('Topik / sumber','source',w?.source||source)+'</div>',v=>{
+ for(const k in v)v[k]=v[k].trim()
+ if(!v.term||!v.meaning){toast('Isi kata dan artinya.');return false}
+ if(words().some(x=>x!==w&&canon(x.term)===canon(v.term)&&canon(x.meaning)===canon(v.meaning))){toast('Kata dengan arti ini sudah ada.');return false}
+ if(!w){w={id:uid(),history:[]};words().unshift(w)}
+ if(w.term!==v.term||w.meaning!==v.meaning)Object.assign(w,{due:today(),step:0,start:today()})
+ Object.assign(w,v);filter='';revealed=false
+ },{del:w?()=>{D().words=words().filter(x=>x!==w)}:null})
+}
+function wordBody(w){
+ return '<p>'+esc(w.meaning)+'</p>'+(w.example?'<blockquote>'+esc(w.example)+'</blockquote>':'')+[w.pattern,w.syn,w.source].map((x,i)=>x?'<small>'+['Pola','Sinonim','Sumber'][i]+' · '+esc(x)+'</small>':'').join('')
+}
+function bank(){
+ const available=packs.map((p,i)=>[p,i]).filter(([p])=>!words().some(w=>canon(w.term)===canon(p[0])))
+ return box('Koleksi lo · '+words().length,`<div class="row"><input id="nineSearch" aria-label="Cari kosakata" placeholder="Cari kata, arti, atau topik" value="${esc(filter)}">${B('Tambah kata','add','',true)}</div>
+ <p>Blok kata di bacaan atau pembahasan IELTS, lalu pilih “Simpan kosakata”.</p>
+ <div class="nGrid">${words().map(w=>`<article data-word="${esc([w.term,w.meaning,w.example,w.source,w.pattern,w.syn].join(' ').toLowerCase())}"><h3>${esc(w.term)}</h3>${wordBody(w)}<small>${w.due?'Review · '+esc(w.due):'Siklus selesai'} · ${w.history.length} sesi</small><div class="row">${B('Pakai di kalimat','use',w.id)}${B('Edit','edit',w.id)}</div></article>`).join('')}</div><p id="none9" hidden>Belum ada yang cocok.</p>`)+
+ (available.length?box('Pilihan awal','<p>Ambil tiga frasa dulu. Klik untuk melihat contoh dan menyesuaikan artinya sebelum disimpan.</p><div class="row">'+available.map(([p,i])=>B(p[0],'seed',i)).join('')+'</div>'):'')
+}
+function review(rows){
+ const w=due()[0],up=words().filter(x=>x.due>today()).sort((a,b)=>a.due.localeCompare(b.due))[0]
+ return box('Ingat tanpa melihat · '+due().length+' kartu',w?`<div class="nFocus"><small>TAHAP ${w.step+1} / 6</small><h2>${esc(w.term)}</h2><p>Sebutkan arti dan buat satu kalimat tanpa membuka catatan.</p>${revealed===w.id?wordBody(w)+'<div class="row">'+B('Lupa · ulang besok','forget',w.id)+B('Ingat','remember',w.id,true)+'</div>':B('Buka jawaban','flip',w.id,true)}</div>`:
+ '<p>'+(up?'Review berikutnya · '+esc(up.due):'Belum ada kartu jatuh tempo.')+'</p>'+B('Buka koleksi','page',0))+
+ box('Tes ulang skill',rows.filter(r=>r.due).map(row).join('')||'<p>Belum ada tes jatuh tempo. Jadwalkan dari Materi di peta kemampuan.</p>'+B('Peta kemampuan','page',2))+
+ box('Ritme review','<p>Hari pertama, lalu H+1, 3, 7, 14, dan 30. Kalau lupa, mulai lagi besok. Hasil kartu dinilai sendiri.</p>'+words().filter(w=>w.history.length).map(w=>'<details><summary>'+esc(w.term)+' · '+w.history.filter(z=>z.ok).length+'/'+w.history.length+' ingat</summary>'+w.history.map(x=>'<p>'+esc(x.date)+' · '+(x.ok?'Ingat':'Lupa')+'</p>').join('')+'</details>').join(''))
+}
+function row(r){
+ const total=r.all.reduce((s,z)=>s+z.n,0),hit=r.all.reduce((s,z)=>s+z.hits,0)
+ const late=r.all.filter(z=>z.retention).at(-1)
+ return '<article>'+g7Compare(r)+'<details><summary>Riwayat · '+hit+'/'+total+' soal baru</summary><p>Retensi · '+(late?late.hits+'/'+late.n+' benar pada '+esc(late.date):'belum diuji setelah 7 hari')+'</p>'+r.all.map(x=>'<p>'+esc(x.date)+' · '+x.hits+'/'+x.n+' benar'+(x.retention?' · retensi':'')+'</p>').join('')+'<p>Contoh soal · '+esc(r.q.prompt)+'</p></details></article>'
+}
+function map(rows){
+ return box('Personal Knowledge Map','<p>Per topik dan tingkat kesulitan. Persentase menunjukkan hasil terbaru pada soal baru. Sampel kecil belum cukup untuk menilai penguasaan.</p><div class="row">'+['','Grammar','Reading','Listening'].map(s=>B(s||'Semua','filter',s,s===level)).join('')+'</div><div class="nGrid">'+(rows.filter(r=>!level||r.s.skill===level).map(row).join('')||'<p>Belum ada hasil untuk bagian ini.</p>')+'</div>'+action('Buka latihan','g7skill','secondary',level||'Grammar'))
+}
+const clips=[...new Map(BANK.filter(s=>s.audio&&typeof s.audio==='string'&&!s.recordings).map(s=>[s.audio,s])).values()].sort((a,b)=>a.audio.length-b.audio.length)
+const tokens=t=>t.toLowerCase().replace(/[’]/g,"'").match(/[a-z0-9]+(?:'[a-z]+)?/g)||[]
+function compare(a,b){
+ const x=tokens(a),y=tokens(b),m=x.length,n=y.length
+ const dp=Array.from({length:m+1},()=>new Uint16Array(n+1))
+ for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)dp[i][j]=x[i-1]===y[j-1]?dp[i-1][j-1]+1:Math.max(dp[i-1][j],dp[i][j-1])
+ let i=m,j=n,miss=[],extra=[]
+ while(i||j){
+ if(i&&j&&x[i-1]===y[j-1]){i--;j--}
+ else if(i&&(!j||dp[i-1][j]>=dp[i][j-1]))miss.unshift(--i)
+ else extra.unshift(y[--j])
+ }
+ return {hits:dp[m][n],n:m,miss,extra}
+}
+function dict(){
+ const s=clips.find(s=>s.id===pick)||clips[0];pick=s.id
+ const d=D().drafts[pick]||'',z=D().dict.find(z=>z.id===pick&&z.text===d)
+ return box('Listening Dictation',`<label>Rekaman V8 · ${clips.length} pilihan<select id="nClip">${clips.map((c,i)=>option(c.id,pick,(i+1)+' · '+c.level+' · '+tokens(c.audio).length+' kata · '+c.title)).join('')}</select></label><p>Putar rekaman, lalu ketik yang lo dengar. Jeda saat perlu. Suara mengikuti pilihan perangkat di Latihan IELTS.</p>
+ <div class="row">${action('Putar ulang','g7audio','primary',pick)}${B('Jeda','pause')}${B('Lanjut','resume')}${B('Stop','stop')}</div>
+ <label>Transkripsi lo<textarea id="nText" rows="6" maxlength="3800" placeholder="Ketik dalam bahasa Inggris…">${esc(d)}</textarea></label>
+ <div class="row">${B('Cek transkrip','check','',true)}${B('Coba lagi','clear')}</div><div id="nResult">${z?feedback(s,z):''}</div>`)+
+ box('Riwayat dikte',D().dict.slice(0,20).map(v=>'<details><summary>'+esc(v.date+' · '+v.title)+' · '+v.hits+'/'+v.n+' kata</summary><p>'+esc(v.text)+'</p></details>').join('')||'<p>Hasil pertama lo akan muncul di sini.</p>')
+}
+function feedback(s,z){
+ const a=compare(s.audio,z.text),x=tokens(s.audio)
+ return '<h3>'+a.hits+'/'+a.n+' kata sesuai urutan</h3><p>Huruf besar dan tanda baca luar diabaikan. Angka dan ejaan kata dibandingkan secara literal.</p><p>'+x.map((w,i)=>a.miss.includes(i)?'<mark>'+esc(w)+'</mark>':esc(w)).join(' ')+'</p><p>Kata ekstra · '+esc(a.extra.join(', ')||'tidak ada')+'</p><p>'+(a.miss.length?'Kuning berarti terlewat atau berbeda. Putar ulang dan cek bunyi akhir serta ejaan. Pilih kata untuk disimpan.':'Semua kata target tertangkap. Coba tirukan intonasinya.')+'</p><div class="row">'+[...new Set(a.miss.map(i=>x[i]))].map(w=>B(w,'from',w)).join('')+'</div>'
+}
+const topics=['kelas coding online','kesenjangan akses internet','AI dalam pendidikan','transportasi umum','biaya kuliah','kerja jarak jauh','energi terbarukan','motivasi belajar','perpustakaan digital','belajar bahasa asing','waktu layar anak','pelatihan guru','akses kesehatan','sampah plastik','pembelajaran mikro','magang mahasiswa','perumahan terjangkau','beasiswa internasional','kualitas udara','pariwisata lokal','privasi data','otomatisasi pekerjaan','kesehatan mental','pendidikan di desa','literasi keuangan','fasilitas olahraga','kerja kelompok','ujian sekolah','belajar mandiri','pengembangan aplikasi','transportasi sepeda']
+const cues=[['although','kontras','Although lessons are short, they require focus.'],['because','alasan','I use examples because they make loops easier to understand.'],['which','informasi tambahan','I built an app, which students can use at home.'],['whereas','perbandingan','Some students prefer videos, whereas others learn by reading.'],['if','syarat','If costs fall, more students may enrol.'],['despite','kontras dengan noun atau gerund','Despite having limited time, she practises daily.'],['so that','tujuan','I record lessons so that students can review them.'],['who','klausa yang menjelaskan orang','Students who practise regularly gain confidence.'],['unless','pengecualian','Progress may stall unless learners receive feedback.'],['while','dua hal yang berlangsung bersamaan','Students take notes while the teacher explains the task.']]
+function draft(){
+ const day=today(),n=Math.floor(Date.parse(day)/86400000)
+ return D().days[day]??={topic:topics[n%topics.length],cue:n%cues.length,term:words()[0]?.term||packs[n%packs.length][0],lines:['','',''],versions:[]}
+}
+function write(){
+ const d=draft(),[cue,why,ex]=cues[d.cue]
+ return box('Daily Sentence Challenge · '+today(),`<div class="nFocus"><small>TEMA HARI INI</small><h2>${esc(d.topic)}</h2><p>Gunakan <b>${esc(d.term)}</b> setidaknya sekali. Kembangkan ide yang sama dalam tiga tahap.</p><details><summary>Contoh pola · ${cue}</summary><p>${ex}</p></details></div>
+ ${['Tulis satu fakta atau pendapat sederhana.','Tambahkan '+why+' dengan “'+cue+'”.','Tulis versi akademik yang lebih spesifik.'].map((v,i)=>`<label>${i+1}. ${v}<textarea rows="2" maxlength="600" data-line="${i}">${esc(d.lines[i])}</textarea></label>`).join('')}
+ <p id="nHint" aria-live="polite">${hint(d)}</p>${B('Simpan versi','finish','',true)}<p>Cek mandiri · Apakah subjek dan verb cocok? Apakah klausa lengkap? Apakah maknanya masih sama? Pemeriksaan otomatis hanya mencari frasa persis.</p>`)+
+ box('Arsip kalimat',Object.entries(D().days).reverse().flatMap(([day,j])=>j.versions.map((v,i)=>'<details><summary>'+esc(day+' · '+j.topic+' · v'+(j.versions.length-i))+'</summary><p>Target · '+esc(v.term)+'</p>'+v.lines.map(l=>'<p>'+esc(l)+'</p>').join('')+'</details>')).join('')||'<p>Simpan versi pertama, lalu revisi dan bandingkan.</p>')
+}
+function hint(d){
+ const has=(s,t)=>(' '+tokens(s).join(' ')+' ').includes(' '+tokens(t).join(' ')+' ')
+ return [has(d.lines.join(' '),d.term)?'Frasa ditemukan':'Coba pakai “'+d.term+'”',has(d.lines[1],cues[d.cue][0])?'Pola ditemukan':'Cek pola kalimat kedua'].map(esc).join(' · ')
+}
+const style=document.createElement('style')
+style.textContent=`
+.n9{max-width:1050px;margin:auto;display:grid;gap:20px;min-width:0;overflow-wrap:anywhere}
+.n9 .section,.nBar{margin:0;padding:clamp(17px,3vw,30px);display:grid;gap:16px;min-width:0}
+.n9 :is(h2,h3,p,blockquote){margin:0}
+.n9 p,.n9 blockquote{line-height:1.65;color:#425e65}
+.n9 blockquote{border-left:3px solid #78bfaf;padding:3px 14px}
+.n9 :is(input,textarea,select){width:100%;min-width:0;max-width:100%;font-size:16px;padding:12px;border-radius:13px;border:1px solid #c7dedb;background:#ffffffdb;color:#183943}
+.n9 label{display:grid;gap:9px;min-width:0}
+.n9 .row{display:flex;flex-wrap:wrap;gap:10px}.n9 button{white-space:normal;min-height:42px}
+.n9 #nineSearch{flex:1 1 210px}
+.nGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.n9 article,.nFocus{padding:20px;border:1px solid #d5e7e5;background:#ffffffbc;border-radius:20px;display:grid;align-content:start;gap:13px;min-width:0}
+.nFocus{background:linear-gradient(125deg,#def6ef,#edf1ff)}
+.n9 small{color:#47676c;font-size:13px}.n9 summary{cursor:pointer;list-style:none;font-weight:650;color:#17685c;padding:10px 0}.n9 summary::-webkit-details-marker{display:none}.n9 summary:before{content:'＋';margin-right:8px}.n9 details[open]>summary:before{content:'−'}
+.n9 mark{background:#ffe5a4;color:#523411;border-radius:4px;padding:2px}
+.n9 [hidden],#nCapture[hidden]{display:none!important}
+#nCapture{position:fixed;bottom:max(22px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:5000}
+.nBar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:18px;background:linear-gradient(100deg,#f6fffcde,#ecf3ffde)}
+`
+document.head.appendChild(style)
+$('#nav [data-tab="practice"]').insertAdjacentHTML('afterend','<button type="button" data-tab="lab9" class="side-link"><svg aria-hidden="true" class="side-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 4q5-1 9 2 4-3 9-2v15q-5-1-9 2-4-3-9-2zM12 6v15"/></svg>Ruang IELTS</button>')
+document.body.insertAdjacentHTML('beforeend','<button type="button" hidden class="primary" id="nCapture" data-nine="capture">Simpan kosakata</button>')
+function search(){let n=0;for(const el of app.querySelectorAll('[data-word]')){el.hidden=!el.dataset.word.includes(filter.toLowerCase());if(!el.hidden)n++}if($('#none9'))$('#none9').hidden=n>0||!filter}
+const context=gt6Context
+gt6Context=function(){return tab==='lab9'?{id:gtManual.meta.id+'-lab9-'+pane,source:'stopwatch',category:'IELTS',skill:['Vocabulary','Review','Review','Listening','Writing'][pane],title:names[pane]}:context()}
+const oldRender=render
+render=function(){
+ $('#nCapture').hidden=true
+ if(tab!=='lab9'){
+ revealed=false
+ const out=oldRender()
+ if(tab==='home'||tab==='practice'&&practiceView==='bank'){
+ const count=due().length+g7Rows().filter(r=>r.due).length,done=D().days[today()]?.versions.length
+ app.insertAdjacentHTML('afterbegin','<div class="card nBar"><div><strong>Ruang IELTS · V9</strong><p>'+count+' review jatuh tempo · '+(done?'Kalimat hari ini selesai':'3 kalimat hari ini')+'</p></div><div class="row">'+B('Vocabulary Bank','page',0)+B(count?'Review sekarang':'Kalimat harian','page',count?1:4,true)+'</div></div>')
+ }
+ return out
+ }
+ if(gtManual&&!gtManual.paused)gt6Flush()
+ syncNavigation();$('#crumb').textContent='Ruang IELTS'
+ const rows=g7Rows(),total=due().length+rows.filter(r=>r.due).length
+ app.innerHTML='<div class="n9"><div class="nFocus"><small>IELTS ACADEMIC · V9</small><h1>Ruang IELTS</h1><p>'+words().length+' kata tersimpan · '+total+' review jatuh tempo</p><div class="row">'+names.map((x,i)=>B(x,'page',i,i===pane)).join('')+'</div></div>'+[bank,review,map,dict,write][pane](rows)+'</div>'
+ if(pane===0)search()
+ if(gtManual)gtManual.segment=gt6Context()
+ gtDailyUpdateLive()
+}
+document.addEventListener('selectionchange',()=>{
+ const sel=window.getSelection(),t=sel?.toString().trim(),ok=tab==='practice'&&!dialog.open&&t&&t.length<=100&&app.contains(sel.anchorNode)&&app.contains(sel.focusNode)
+ if(ok)selected=t
+ $('#nCapture').hidden=!ok
+})
+$('#nCapture').addEventListener('pointerdown',e=>e.preventDefault())
+document.addEventListener('input',e=>{
+ const el=e.target
+ if(el.id==='nineSearch'){filter=el.value;search()}
+ if(el.id==='nText'){D().drafts[pick]=el.value;$('#nResult').innerHTML='';save(false)}
+ if(el.dataset.line!==undefined){const d=draft();d.lines[+el.dataset.line]=el.value;$('#nHint').textContent=hint(d);save(false)}
+})
+document.addEventListener('change',e=>{if(e.target.id==='nClip'){stopPracticeAudio();pick=e.target.value;render()}})
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-nine]');if(!b)return
+ const a=b.dataset.nine,id=b.dataset.key,w=words().find(x=>x.id===id)
+ if(a==='page'||a==='use'){
+ if(gtManual&&!gtManual.paused)gt6Flush()
+ if(a==='use'){draft().term=w.term;save(false)}
+ pane=a==='use'?4:+id;revealed=false;go('lab9');return
+ }
+ if(a==='capture'){const s=practiceView==='result'?getSet(getAttempt(activeAttempt)?.set):practiceView==='test'?getSet(activeSet):null;$('#nCapture').hidden=true;return edit(null,selected,s?.title||'Latihan IELTS')}
+ if(a==='seed'){const [term,meaning,example]=packs[+id];edit(null,term,'Paket awal');$('#modalBody [name=meaning]').value=meaning;$('#modalBody [name=example]').value=example;return}
+ if(a==='add'||a==='edit'||a==='from')return edit(w,a==='from'?id:'',a==='from'?'Dikte · '+getSet(pick).title:'')
+ if(a==='filter')level=id
+ if(a==='flip')revealed=id
+ if(a==='remember'||a==='forget'){
+ if(!w||w.due>today()||revealed!==id)return
+ const ok=a==='remember',day=today()
+ w.history.push({ok,date:day})
+ if(!w.step||!ok)w.start=day
+ w.step=ok?w.step+1:1
+ w.due=w.step>=g7Steps.length?null:[shift(day,1),shift(w.start,g7Steps[w.step])].sort().pop()
+ revealed=false
+ }
+ if(a==='stop')return stopPracticeAudio()
+ if(a==='pause'||a==='resume')return window.speechSynthesis?.[a]()
+ if(a==='check'){
+ const s=getSet(pick),text=$('#nText').value
+ if(!tokens(text).length)return toast('Ketik dulu yang lo dengar.')
+ const {hits,n}=compare(s.audio,text)
+ D().drafts[pick]=text
+ if(!D().dict.some(z=>z.id===pick&&z.text===text&&z.date===today()))D().dict.unshift({id:pick,text,hits,n,date:today(),title:s.title})
+ stopPracticeAudio()
+ }
+ if(a==='clear'){if(D().drafts[pick]&&!D().dict.some(z=>z.id===pick&&z.text===D().drafts[pick])&&!confirm('Hapus draf yang belum diperiksa?'))return;D().drafts[pick]='';stopPracticeAudio()}
+ if(a==='finish'){
+ const d=draft()
+ if(d.lines.some(x=>!x.trim()))return toast('Lengkapi tiga kalimat dulu.')
+ if(JSON.stringify(d.versions[0]?.lines)===JSON.stringify(d.lines)&&d.versions[0]?.term===d.term)return toast('Versi ini sudah tersimpan.')
+ d.versions.unshift({term:d.term,lines:[...d.lines]});toast('Versi tersimpan di arsip.')
+ }
+ save(false);render()
+})
+render()
+})()
