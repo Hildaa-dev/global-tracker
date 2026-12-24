@@ -1,3 +1,5 @@
+import { save } from '../core/store.js';
+import { quota } from '../../models/studio/quota.js';
 import campusMP4 from '../../../public/audio/campus.mp4';
 import campusWebM from '../../../public/audio/campus.webm';
 import {
@@ -61,12 +63,18 @@ export function attachMedia() {
     else $('#sPlayback').textContent = 'Video tidak didukung di browser ini.';
   };
 }
-async function startRecording() {
+async function startRecording(auto = false) {
   if (pending || recorder) return;
   if (!navigator.mediaDevices?.getUserMedia || !globalThis.MediaRecorder)
     return toast('Mikrofon tidak tersedia. Ketik jawaban manual.');
   const key = owner(),
     ticket = generation;
+  if (auto && (!quota.state?.enabled || quota.state.blocked || quota.state.used >= 9500)) {
+    toast('AI belum aktif atau kuota habis. Gunakan Rekam lokal.');
+    return;
+  }
+  if (auto && conversation().draft && !confirm('Ganti draf dengan transkripsi rekaman baru?'))
+    return;
   let stream;
   pending = true;
   try {
@@ -83,7 +91,7 @@ async function startRecording() {
     r.ondataavailable = (e) => {
       if (e.data.size) parts.push(e.data);
     };
-    r.onstop = () => {
+    r.onstop = async () => {
       stream.getTracks().forEach((t) => t.stop());
       if (ticket !== generation || key !== owner()) return;
       if (!parts.length) {
@@ -94,6 +102,22 @@ async function startRecording() {
       media.url = URL.createObjectURL(media.recording);
       media.owner = key;
       media.seconds = Math.min(125, Math.max(1, Math.ceil((Date.now() - start) / 1000)));
+      if (auto) {
+        const c = conversation(),
+          prompt = question();
+        if ($('#sRecTime')) $('#sRecTime').textContent = 'Memproses transkripsi & feedback…';
+        try {
+          const ok = await transcribe(c, true);
+          if (ok) {
+            save(false);
+            if (ticket === generation && key === owner()) await feedbackSpeaking(c, prompt);
+          }
+        } catch {
+          toast('AI gagal merespons. Rekaman lokal tetap tersedia.');
+        }
+        save(false);
+        if (ticket !== generation || key !== owner()) return;
+      }
       render();
     };
     r.start();
@@ -165,11 +189,11 @@ async function readVideo(local) {
   });
   screen.part = 0;
 }
-async function transcribe(c) {
+async function transcribe(c, replace = false) {
   if (!media.recording || media.owner !== owner()) return toast('Rekam dulu, lalu tekan Stop.');
   if (media.recording.size > 4000000)
     return toast('Rekaman terlalu besar. Coba jawaban lebih singkat.');
-  if (c.draft && !confirm('Ganti teks yang ada dengan hasil transkripsi?')) return;
+  if (!replace && c.draft && !confirm('Ganti teks yang ada dengan hasil transkripsi?')) return;
   const before = c.draft;
   const audio = await new Promise((resolve, reject) => {
     const reader = new FileReader();
@@ -182,12 +206,26 @@ async function transcribe(c) {
     c.draft = answer;
     c.ai = '';
     c.follow = '';
+    return true;
   }
+  return false;
+}
+async function feedbackSpeaking(c, prompt) {
+  const before = c.draft;
+  if (!before.trim()) return false;
+  const text = await coach('speaking', { text: prompt + '\n' + before });
+  if (text && before === c.draft) {
+    const { next, ai } = splitCoach(text);
+    c.ai = ai;
+    c.follow = next;
+    return true;
+  }
+  return false;
 }
 export async function mediaAction(action, key) {
-  if (action === 'record') {
+  if (action === 'record' || action === 'recordCoach') {
     pause();
-    await startRecording();
+    await startRecording(action === 'recordCoach');
     return false;
   }
   if (recorder && action !== 'stopRecord')
@@ -241,13 +279,7 @@ export async function mediaAction(action, key) {
       break;
     case 'askS': {
       if (!c.draft.trim()) return toast('Isi jawaban dahulu.');
-      const before = c.draft;
-      const text = await coach('speaking', { text: question() + '\n' + c.draft });
-      if (text && before === c.draft) {
-        const { next, ai } = splitCoach(text);
-        c.ai = ai;
-        c.follow = next;
-      }
+      await feedbackSpeaking(c, question());
       break;
     }
     case 'nextVoice': {

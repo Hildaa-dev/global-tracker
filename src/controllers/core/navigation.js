@@ -8,6 +8,14 @@ import { backup } from './backup.js';
 import { go } from './router.js';
 
 function initCoreNavigation() {
+  document.addEventListener('click', (event) => {
+    const b = event.target.closest(
+      '.breadcrumb-home[data-tab], .v14-start [data-tab], .v14-feedback [data-tab]',
+    );
+    if (!b) return;
+    if (b.dataset.tab === 'lab9') studyUI.activePane = 5;
+    go(b.dataset.tab);
+  });
   toolsOpen.addEventListener('click', () => {
     if (toolsMenu.open) return;
     pausePracticeTimer();

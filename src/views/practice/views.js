@@ -22,7 +22,7 @@ function practice() {
     (practiceUI.practiceView === 'history' ? 'active' : '') +
     '" data-action="pview" data-id="history">Hasil & kelemahan</button><button class="' +
     (practiceUI.practiceView === 'mock' ? 'active' : '') +
-    '" data-action="pview" data-id="mock">Mock mingguan</button></div>' +
+    '" data-action="pview" data-id="mock">Mock dua mingguan</button></div>' +
     (practiceUI.practiceView === 'history'
       ? practiceHistory()
       : practiceUI.practiceView === 'mock'

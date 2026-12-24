@@ -1,3 +1,4 @@
+import { monthlyBandPanel } from './band-targets.js';
 import { roadmapUI, workspace } from '../../models/core/runtime.js';
 import { getWeek } from '../../models/core/store.js';
 import { total } from '../../models/plan/dashboard.js';
@@ -142,6 +143,7 @@ function roadPlan() {
     phase = phases[p] || phases[0];
   return (
     baselineCard() +
+    monthlyBandPanel() +
     '<div class="card section">' +
     sectionHead(
       'Jalur target per skill',
@@ -390,6 +392,7 @@ function monthlyChart() {
 
 function monthlyPage() {
   return (
+    monthlyBandPanel() +
     monthlyChart() +
     '<div class="card section">' +
     sectionHead(

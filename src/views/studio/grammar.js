@@ -102,7 +102,7 @@ function notes(l) {
         })
         .join('')}
       <h3>Praktik di IELTS & kehidupan nyata</h3><p>${esc(l.task)} Setelah membaca contoh, jelaskan pola dengan kata-kata sendiri, lalu buat dua kalimat berbeda tanpa melihat catatan.</p>
-      ${refs(l)}`;
+      ${refs(l)}${l.level === 'C1' || l.level === 'C2' ? '<div class="g-refs"><a href="https://www.youtube.com/results?search_query=' + encodeURIComponent(l.name + ' JenniferESL BBC Learning English') + '" target="_blank" rel="noopener noreferrer">Cari video penjelasan topik ini</a></div>' : ''}`;
   }
   const [video, patterns, example, translation, detail, error, fix, why, task] = guide[l.id];
   return `<p>${esc(l.rule)}</p><div class="s-info"><strong lang="en">${esc(example)}</strong><p>${esc(translation)}</p></div>

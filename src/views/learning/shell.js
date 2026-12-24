@@ -25,6 +25,18 @@ function filterSavedWords() {
 }
 
 function initLearningShell() {
+  const crumb = $('.breadcrumb');
+  const textNode = Array.from(crumb.childNodes).find(
+    (node) => node.nodeType === 3 && node.textContent.includes('Workspace'),
+  );
+  if (textNode) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'breadcrumb-home';
+    button.dataset.tab = 'home';
+    button.textContent = 'Workspace';
+    textNode.replaceWith(button);
+  }
   $('#nav [data-tab="practice"]').insertAdjacentHTML(
     'afterend',
     '<button type="button" data-tab="lab9" class="side-link"><svg aria-hidden="true" class="side-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 4q5-1 9 2 4-3 9-2v15q-5-1-9 2-4-3-9-2zM12 6v15"/></svg>Ruang IELTS</button>',
@@ -37,7 +49,7 @@ function initLearningShell() {
 
 function renderStudyBanner(count, done) {
   return (
-    '<div class="card nBar"><div><strong>Ruang IELTS · V13</strong><p>' +
+    '<div class="card nBar"><div><strong>Ruang IELTS · V14</strong><p>' +
     count +
     ' review jatuh tempo · ' +
     (done ? 'Kalimat hari ini selesai' : '3 kalimat hari ini') +

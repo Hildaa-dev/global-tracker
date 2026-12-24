@@ -18,7 +18,7 @@ function mockData(k) {
 function mockDefault(k) {
   return {
     date: shift(k, 6),
-    format: k < '2027-03-01' ? formats[0] : formats[1],
+    format: k === '2027-01-04' || k >= '2027-03-01' ? formats[1] : formats[0],
     source: mocks[1],
     status: 'Direncanakan',
     duration: '',

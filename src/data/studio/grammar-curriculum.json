@@ -3028,5 +3028,895 @@
         "why": "Aim + be + infinitive menunjukkan tujuan."
       }
     ]
+  },
+  {
+    "id": "c1-perfect-infinitive",
+    "level": "C1",
+    "name": "Perfect infinitives: to have done",
+    "group": "Verb patterns",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Perfect infinitive menunjukkan tindakan yang lebih awal daripada waktu kata kerja utama. Umumnya setelah seem, appear, claim, regret atau modal pasif. Bedakan to do (waktu sama/berikutnya) dari to have done (lebih dulu).",
+    "forms": ["seem + to have + V3", "claim + to have + V3", "was believed + to have + V3"],
+    "task": "Tulis laporan dugaan temuan yang terjadi sebelum publikasi.",
+    "questions": [
+      {
+        "sentence": "@ claims ___ the survey before the deadline passed.",
+        "key": "to have completed",
+        "wrong": "to have complete",
+        "why": "Have diikuti past participle."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The file appears ___ during yesterday's outage.”",
+        "key": "to have disappeared",
+        "wrong": "to have disappear",
+        "why": "Peristiwa hilang mendahului dugaan sekarang."
+      },
+      {
+        "sentence": "@ was believed ___ the form before the policy changed.",
+        "key": "to have submitted",
+        "wrong": "to have submit",
+        "why": "Infinitive perfect menandai kejadian sebelumnya."
+      }
+    ]
+  },
+  {
+    "id": "c1-modal-passive",
+    "level": "C1",
+    "name": "Modal perfect passive",
+    "group": "Voice & reporting",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Modal + have been + V3 membicarakan tindakan lampau yang diterima subjek; must menyatakan dugaan kuat, might kemungkinan, should ekspektasi yang mungkin tidak terpenuhi. Jangan hilangkan been dalam bentuk pasif.",
+    "forms": ["must have been + V3", "might have been + V3", "should have been + V3"],
+    "task": "Jelaskan kemungkinan penyebab kegagalan suatu kebijakan tanpa menebak fakta.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “The samples might ___ contaminated in transit.”",
+        "key": "have been",
+        "wrong": "have being",
+        "why": "Modal perfect passive membutuhkan have been."
+      },
+      {
+        "sentence": "@ thinks the report should have been ___.",
+        "key": "checked",
+        "wrong": "checking",
+        "why": "Past participle menunjukkan tindakan yang diterima report."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The records must ___ archived before the move.”",
+        "key": "have been",
+        "wrong": "be have",
+        "why": "Urutan auxiliary modal, have, been, participle."
+      }
+    ]
+  },
+  {
+    "id": "c1-modal-criticism",
+    "level": "C1",
+    "name": "Past obligations and criticism",
+    "group": "Modals & conditionals",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Needn't have done berarti kegiatan sudah dilakukan tetapi tidak perlu; didn't need to do menyatakan tidak ada kebutuhan, tidak memastikan apakah kegiatan dilakukan. Should have done menandai harapan atau penyesalan terhadap tindakan lampau.",
+    "forms": ["needn't have + V3", "didn't need to + V1", "should have + V3"],
+    "task": "Evaluasi satu keputusan belajar yang kurang efektif.",
+    "questions": [
+      {
+        "sentence": "@ bought a ticket, but entry was free. @ ___ bought one.",
+        "key": "needn't have",
+        "wrong": "must have",
+        "why": "Kegiatan terjadi, tetapi tidak diperlukan."
+      },
+      {
+        "sentence": "@ knew the meeting was cancelled, so did not travel. @ ___ travel.",
+        "key": "didn't need to",
+        "wrong": "needn't have",
+        "why": "Didn't need to diikuti bentuk dasar."
+      },
+      {
+        "sentence": "@ missed the deadline. @ should have ___ earlier.",
+        "key": "started",
+        "wrong": "start",
+        "why": "Should have diikuti V3."
+      }
+    ]
+  },
+  {
+    "id": "c1-implied-conditional",
+    "level": "C1",
+    "name": "Implied conditions: otherwise, without, but for",
+    "group": "Modals & conditionals",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Kondisi dapat tersirat tanpa if. Otherwise menyatakan akibat jika kondisi sebelumnya tidak terpenuhi. Without dan but for diikuti noun/gerund; untuk kontrafaktual lampau gunakan would have + V3.",
+    "forms": ["without + noun", "otherwise + clause", "but for + noun"],
+    "task": "Jelaskan bagaimana bantuan atau kebijakan mengubah suatu hasil.",
+    "questions": [
+      {
+        "sentence": "Without the grant, @ would not ___ completed the course last year.",
+        "key": "have",
+        "wrong": "has",
+        "why": "Kontrafaktual lampau: would have + V3."
+      },
+      {
+        "sentence": "@ saved a copy; otherwise, the data ___ been lost.",
+        "key": "would have",
+        "wrong": "would had",
+        "why": "Modal would diikuti have."
+      },
+      {
+        "sentence": "But for ___, @ would have missed the deadline.",
+        "key": "the reminder",
+        "wrong": "the reminder arrived",
+        "why": "But for diikuti frasa benda, bukan klausa lengkap."
+      }
+    ]
+  },
+  {
+    "id": "c1-future-perspective",
+    "level": "C1",
+    "name": "Future in the past",
+    "group": "Tenses & time",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Ketika menceritakan perspektif lampau, gunakan would untuk future-in-the-past, was going to untuk rencana, was about to untuk sesuatu yang hampir terjadi. Jangan menyamakan would ini dengan conditional.",
+    "forms": ["would + V1", "was/were going to + V1", "was about to + V1"],
+    "task": "Ceritakan rencana studi yang kemudian berubah.",
+    "questions": [
+      {
+        "sentence": "In 2019, @ expected that the course ___ start the following year.",
+        "key": "would",
+        "wrong": "will",
+        "why": "Sudut pandang waktu berada di 2019."
+      },
+      {
+        "sentence": "@ was about ___ when the phone rang.",
+        "key": "to leave",
+        "wrong": "leaving",
+        "why": "About to diikuti infinitive."
+      },
+      {
+        "sentence": "@ said the team was going ___ the results the next day.",
+        "key": "to publish",
+        "wrong": "publishing",
+        "why": "Going to diikuti verb dasar."
+      }
+    ]
+  },
+  {
+    "id": "c1-aspect-narrative",
+    "level": "C1",
+    "name": "Narrative aspect and sequence",
+    "group": "Tenses & time",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Past perfect menunjukkan tindakan sudah terjadi sebelum titik lampau lain; past perfect continuous menekankan durasi menuju titik itu. Simple past menggerakkan peristiwa utama. Gunakan penanda waktu untuk membantu pembaca memahami kronologi.",
+    "forms": ["had + V3", "had been + V-ing", "simple past"],
+    "task": "Ceritakan pengalaman mengajar dengan kronologi jelas untuk Part 2.",
+    "questions": [
+      {
+        "sentence": "By the time @ arrived, the visitors had already ___.",
+        "key": "left",
+        "wrong": "leave",
+        "why": "Past perfect memakai had + V3."
+      },
+      {
+        "sentence": "@ had been ___ for an hour when the lights went out.",
+        "key": "working",
+        "wrong": "work",
+        "why": "Perfect continuous: had been + -ing."
+      },
+      {
+        "sentence": "After @ checked the address, @ ___ the parcel.",
+        "key": "sent",
+        "wrong": "had send",
+        "why": "Peristiwa berikutnya memakai past simple sent."
+      }
+    ]
+  },
+  {
+    "id": "c1-reporting-verb",
+    "level": "C1",
+    "name": "Reporting verbs: stance and patterns",
+    "group": "Voice & reporting",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Reporting verbs membawa makna: acknowledge/admit + gerund atau that-clause; accuse + object + of + gerund; urge + object + to-infinitive. Pilih struktur sesuai verb, jangan sekadar mengganti said.",
+    "forms": ["acknowledge + -ing", "accuse + object + of + -ing", "urge + object + to do"],
+    "task": "Parafrase tiga argumen dari bacaan tanpa mengubah tingkat kepastian.",
+    "questions": [
+      {
+        "sentence": "@ acknowledged ___ an error in the calculation.",
+        "key": "making",
+        "wrong": "to make",
+        "why": "Acknowledge diikuti gerund."
+      },
+      {
+        "sentence": "The reviewer accused @ of ___ evidence.",
+        "key": "ignoring",
+        "wrong": "ignore",
+        "why": "Setelah of gunakan gerund."
+      },
+      {
+        "sentence": "@ urged the committee ___ the proposal.",
+        "key": "to reconsider",
+        "wrong": "reconsidering",
+        "why": "Urge + object + to-infinitive."
+      }
+    ]
+  },
+  {
+    "id": "c1-reporting-distancing",
+    "level": "C1",
+    "name": "Distancing with reportedly and allegedly",
+    "group": "Voice & reporting",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Reportedly mengatribusikan informasi ke laporan; allegedly untuk klaim yang belum terbukti; apparently untuk kesan berbasis bukti terbatas. Tempatkan adverb pada posisi yang jelas dan hindari menyajikan dugaan sebagai fakta.",
+    "forms": ["is reportedly + adjective/V3", "allegedly + verb", "apparently + clause"],
+    "task": "Tulis ringkasan artikel yang membedakan klaim dari temuan.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “The device was reportedly ___ in three schools.”",
+        "key": "tested",
+        "wrong": "testing",
+        "why": "Was tested adalah passive; reportedly menandai sumber tidak langsung."
+      },
+      {
+        "sentence": "@ said the claim had not been proven: the contractor had ___ falsified records.",
+        "key": "allegedly",
+        "wrong": "certainly",
+        "why": "Allegedly menandai tuduhan belum terbukti."
+      },
+      {
+        "sentence": "From the empty room, @ concluded that the session had ___ been cancelled, though confirmation was pending.",
+        "key": "apparently",
+        "wrong": "undeniably",
+        "why": "Apparently menyampaikan kesan sementara."
+      }
+    ]
+  },
+  {
+    "id": "c1-it-extraposition",
+    "level": "C1",
+    "name": "Extraposition with anticipatory it",
+    "group": "Clauses & coherence",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "It dapat menjadi subjek sementara, sementara klausa that atau infinitive diletakkan belakangan agar kalimat ringan. Setelah adjective gunakan to-infinitive atau that-clause sesuai pola. Hindari subjek ganda.",
+    "forms": [
+      "It is important to + V1",
+      "It appears that + clause",
+      "It is unlikely that + clause"
+    ],
+    "task": "Tulis pengantar argumen akademik tanpa memakai I think berulang.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “It is essential ___ the source before citing it.”",
+        "key": "to check",
+        "wrong": "check",
+        "why": "Adjective essential diikuti to-infinitive pada pola ini."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “It appears ___ the survey was incomplete.”",
+        "key": "that",
+        "wrong": "of",
+        "why": "Subjek sementara it diikuti that-clause."
+      },
+      {
+        "sentence": "@ argued that it was important for students ___ the evidence.",
+        "key": "to examine",
+        "wrong": "examining",
+        "why": "For + noun + to-infinitive."
+      }
+    ]
+  },
+  {
+    "id": "c1-noun-clauses",
+    "level": "C1",
+    "name": "Embedded questions and whether",
+    "group": "Clauses & coherence",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Indirect questions memakai urutan subjek lalu verb, bukan inversi pertanyaan langsung. Whether dapat dipakai sebelum or not dan to-infinitive; if tidak lazim dalam pola whether to.",
+    "forms": ["whether + subject + verb", "wh-word + subject + verb", "whether to + V1"],
+    "task": "Tulis pertanyaan riset secara formal.",
+    "questions": [
+      {
+        "sentence": "@ asked where the results ___.",
+        "key": "were stored",
+        "wrong": "were they stored",
+        "why": "Pertanyaan tertanam mempertahankan urutan subjek-verb."
+      },
+      {
+        "sentence": "@ could not decide ___ apply for the grant.",
+        "key": "whether to",
+        "wrong": "if to",
+        "why": "Whether to memperkenalkan pilihan tindakan."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The study examines why attendance ___.”",
+        "key": "has declined",
+        "wrong": "has it declined",
+        "why": "Klausa why tertanam tidak menggunakan inversi."
+      }
+    ]
+  },
+  {
+    "id": "c1-participle-perfect",
+    "level": "C1",
+    "name": "Perfect participle clauses",
+    "group": "Clauses & coherence",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Having + V3 menandai tindakan selesai sebelum tindakan utama; having been + V3 untuk bentuk pasif. Subjek klausa participle umumnya sama dengan subjek utama. Hindari dangling modifier.",
+    "forms": ["Having + V3, subject + verb", "Having been + V3, subject + verb"],
+    "task": "Gabungkan dua kalimat proses akademik tanpa mengubah pelaku.",
+    "questions": [
+      {
+        "sentence": "Having ___ the interviews, @ began the analysis.",
+        "key": "completed",
+        "wrong": "complete",
+        "why": "Having diikuti V3."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “Having been ___ twice, the proposal was approved.”",
+        "key": "revised",
+        "wrong": "revising",
+        "why": "Proposal menerima tindakan revisi."
+      },
+      {
+        "sentence": "Having ___ the instructions, @ opened the file.",
+        "key": "read",
+        "wrong": "reading",
+        "why": "Read V3, bukan gerund."
+      }
+    ]
+  },
+  {
+    "id": "c1-relative-preposition",
+    "level": "C1",
+    "name": "Formal relatives: preposition + whom/which",
+    "group": "Clauses & coherence",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Dalam register formal, preposition bisa diletakkan sebelum which untuk benda dan whom untuk orang. Jangan gunakan that setelah preposition. Pola quantifier + of whom/which memberikan detail tambahan setelah koma.",
+    "forms": ["to whom", "in which", "many of whom/which"],
+    "task": "Jelaskan hasil penelitian dengan klausa relatif yang presisi.",
+    "questions": [
+      {
+        "sentence": "The researcher to ___ @ spoke was helpful.",
+        "key": "whom",
+        "wrong": "which",
+        "why": "Whom merujuk orang sebagai objek preposition."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The archive in ___ the records are kept is secure.”",
+        "key": "which",
+        "wrong": "that",
+        "why": "Which digunakan setelah preposition."
+      },
+      {
+        "sentence": "@ interviewed ten teachers, three of ___ worked remotely.",
+        "key": "whom",
+        "wrong": "who",
+        "why": "Of whom setelah kuantifier untuk orang."
+      }
+    ]
+  },
+  {
+    "id": "c1-agreement-quantities",
+    "level": "C1",
+    "name": "Agreement with complex quantities",
+    "group": "Fondasi",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "With a number of + plural noun, verb biasanya jamak; the number of + plural noun memakai verb tunggal karena subjeknya number. Frasa one of the + plural noun berpusat pada one.",
+    "forms": [
+      "a number of + plural verb",
+      "the number of + singular verb",
+      "one of + plural noun + singular verb"
+    ],
+    "task": "Deskripsikan angka pada IELTS Task 1 dengan agreement yang akurat.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “A number of applicants ___ withdrawn.”",
+        "key": "have",
+        "wrong": "has",
+        "why": "A number of berarti beberapa; subjek jamak."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The number of applications ___ risen.”",
+        "key": "has",
+        "wrong": "have",
+        "why": "Subjek utama adalah the number."
+      },
+      {
+        "sentence": "One of the reasons @ gave ___ convincing.",
+        "key": "was",
+        "wrong": "were",
+        "why": "One adalah kepala frasa tunggal."
+      }
+    ]
+  },
+  {
+    "id": "c1-count-abstract",
+    "level": "C1",
+    "name": "Abstract nouns and countability shifts",
+    "group": "Fondasi",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Experience, research, work, dan evidence sering uncountable saat merujuk aktivitas umum. An experience adalah satu kejadian; a work dapat berarti karya seni. Gunakan piece of untuk unit evidence.",
+    "forms": ["much research", "an experience", "a piece of evidence"],
+    "task": "Bedakan pengalaman umum dengan satu kejadian dalam esai beasiswa.",
+    "questions": [
+      {
+        "sentence": "@ gained considerable ___ during the internship.",
+        "key": "experience",
+        "wrong": "experiences",
+        "why": "Di sini experience berarti pengalaman secara umum."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The team conducted extensive ___.”",
+        "key": "research",
+        "wrong": "researches",
+        "why": "Research biasanya uncountable untuk aktivitas penelitian."
+      },
+      {
+        "sentence": "@ found a new piece of ___.",
+        "key": "evidence",
+        "wrong": "evidences",
+        "why": "Piece of menjadikan evidence dapat dihitung."
+      }
+    ]
+  },
+  {
+    "id": "c1-focus-adverbs",
+    "level": "C1",
+    "name": "Focusing adverbs and scope",
+    "group": "Adjectives & adverbs",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Only, even dan also mengubah cakupan makna bergantung posisi. Only before noun membatasi peserta; only before verb membatasi tindakan. Even menunjukkan hal yang tak terduga. Letakkan adverb dekat unsur yang difokuskan.",
+    "forms": ["Only X + verb", "X + only + verb", "even + focused element"],
+    "task": "Parafrase klaim dengan batasan yang sama.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “To mean no one except Maya attended, write: ___ attended.”",
+        "key": "Only Maya",
+        "wrong": "Maya only",
+        "why": "Only harus membatasi pelaku."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “To mean the tutor reviewed but did not rewrite the text, write: The tutor ___.”",
+        "key": "only reviewed it",
+        "wrong": "reviewed only it",
+        "why": "Only di depan reviewed membatasi tindakan."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The least likely participant also succeeded: ___ the youngest pupil passed.”",
+        "key": "Even",
+        "wrong": "Merely",
+        "why": "Even menekankan peserta yang tidak terduga."
+      }
+    ]
+  },
+  {
+    "id": "c1-degree-modification",
+    "level": "C1",
+    "name": "Degree modifiers and precise comparison",
+    "group": "Adjectives & adverbs",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Far, much, considerably memperkuat comparative; slightly dan marginally memperkecil perbedaan. Very tidak langsung memodifikasi comparative. Twice as ... as menyatakan rasio, bukan twice more.",
+    "forms": ["far + comparative", "marginally + comparative", "twice as + adjective + as"],
+    "task": "Bandingkan kategori grafik tanpa melebih-lebihkan perubahan.",
+    "questions": [
+      {
+        "sentence": "@ found the second method ___ more reliable.",
+        "key": "far",
+        "wrong": "very",
+        "why": "Far memodifikasi comparative."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The second rate was only ___ higher, by 0.1 percentage points.”",
+        "key": "slightly",
+        "wrong": "dramatically",
+        "why": "Selisih sangat kecil memerlukan slightly."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The room was ___ as large as the old one, exactly 40 m² versus 20 m².”",
+        "key": "twice",
+        "wrong": "twice more",
+        "why": "Twice as ... as berarti dua kali."
+      }
+    ]
+  },
+  {
+    "id": "c1-verb-complement-shifts",
+    "level": "C1",
+    "name": "Complement patterns and meaning shifts",
+    "group": "Verb patterns",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Remember doing merujuk memori tindakan lalu; remember to do merujuk kewajiban yang tidak dilupakan. Stop doing berarti menghentikan aktivitas; stop to do berarti berhenti untuk tujuan lain. Try doing menguji metode; try to do mengupayakan hasil.",
+    "forms": [
+      "remember + gerund/to-infinitive",
+      "stop + gerund/to-infinitive",
+      "try + gerund/to-infinitive"
+    ],
+    "task": "Ceritakan kebiasaan belajar tanpa mengubah makna tindakan.",
+    "questions": [
+      {
+        "sentence": "@ remembers ___ that lecture last year.",
+        "key": "attending",
+        "wrong": "to attend",
+        "why": "Memori tindakan selesai memakai gerund."
+      },
+      {
+        "sentence": "@ stopped ___ a snack on the journey and then continued driving.",
+        "key": "to buy",
+        "wrong": "buying",
+        "why": "To buy menyatakan tujuan berhenti."
+      },
+      {
+        "sentence": "As an experiment, @ suggested trying ___ notes by hand.",
+        "key": "taking",
+        "wrong": "to be taking",
+        "why": "Try doing untuk mencoba metode."
+      }
+    ]
+  },
+  {
+    "id": "c1-lexical-prepositions",
+    "level": "C1",
+    "name": "Academic adjective and noun collocations",
+    "group": "Prepositions & collocations",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Banyak adjective/noun memiliki preposition tetap: conducive to, contingent on, discrepancy between. Pelajari sebagai satu unit; to di conducive to adalah preposition, jadi bisa diikuti noun atau gerund.",
+    "forms": ["conducive to + noun/-ing", "contingent on + noun", "discrepancy between X and Y"],
+    "task": "Tulis kalimat tentang akses pendidikan dan batasan kebijakan.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “A quiet room is conducive ___ learning.”",
+        "key": "to",
+        "wrong": "for",
+        "why": "Conducive to ialah kolokasi tetap."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The decision is contingent ___ further evidence.”",
+        "key": "on",
+        "wrong": "at",
+        "why": "Contingent on menunjukkan ketergantungan."
+      },
+      {
+        "sentence": "@ found a discrepancy ___ the two estimates.",
+        "key": "between",
+        "wrong": "amongst",
+        "why": "Between cocok untuk dua estimasi teridentifikasi."
+      }
+    ]
+  },
+  {
+    "id": "c2-concessive-fronting",
+    "level": "C2",
+    "name": "Concessive fronting with as and though",
+    "group": "Advanced writing",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Bentuk adjective + as/though + subject + verb menandai konsesi dalam gaya formal. Much as + subject + verb menandai pengakuan terhadap sesuatu meskipun ada batasan. Jangan gunakan urutan pertanyaan.",
+    "forms": ["adjective + as/though + subject + be", "much as + clause"],
+    "task": "Akui manfaat kebijakan sebelum memberi counterargument.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “Useful as the tool ___, it cannot replace a teacher.”",
+        "key": "is",
+        "wrong": "does",
+        "why": "Adjective fronting tetap memakai be dengan subjek."
+      },
+      {
+        "sentence": "Much as @ ___ the idea, the budget is too limited.",
+        "key": "supports",
+        "wrong": "supporting",
+        "why": "Much as diikuti klausa lengkap."
+      },
+      {
+        "sentence": "Difficult though the task ___, @ completed it.",
+        "key": "was",
+        "wrong": "did",
+        "why": "Adjective predicative memerlukan be."
+      }
+    ]
+  },
+  {
+    "id": "c2-optative",
+    "level": "C2",
+    "name": "Formulaic subjunctive and formal wishes",
+    "group": "Advanced writing",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Ekspresi formal tetap memakai bentuk dasar verb dalam so be it, be that as it may, dan come what may; may + subject + verb juga digunakan dalam wish formal. Gunakan seperlunya karena register-nya khusus.",
+    "forms": ["so be it", "be that as it may", "come what may", "may + subject + V1"],
+    "task": "Kenali frasa ini saat membaca, jangan memaksakannya di esai.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “Be that as it ___, the data still require verification.”",
+        "key": "may",
+        "wrong": "might be",
+        "why": "Be that as it may adalah formula tetap."
+      },
+      {
+        "sentence": "Come what ___, @ will finish the project.",
+        "key": "may",
+        "wrong": "comes",
+        "why": "Come what may ialah ekspresi tetap."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “May the new programme ___ long-term benefits.”",
+        "key": "bring",
+        "wrong": "brings",
+        "why": "May diikuti subject dan bentuk dasar."
+      }
+    ]
+  },
+  {
+    "id": "c2-complex-negation",
+    "level": "C2",
+    "name": "Negative scope and partial negation",
+    "group": "Advanced writing",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Not all berarti tidak semua, bukan tidak ada. Not necessarily menolak kepastian, bukan menolak kemungkinan. No longer menyatakan keadaan yang dahulu berlaku sudah berakhir. Pola ini penting untuk pembacaan klaim akademik.",
+    "forms": ["not all", "not necessarily", "no longer"],
+    "task": "Ubah klaim berlebihan menjadi pernyataan terukur.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “Some students passed, but ___ students passed.”",
+        "key": "not all",
+        "wrong": "no",
+        "why": "Not all berarti sebagian belum lulus."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “A correlation does not ___ imply causation.”",
+        "key": "necessarily",
+        "wrong": "never",
+        "why": "Not necessarily menolak kepastian tanpa menolak semua kemungkinan."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The platform was free until July; it is ___ free.”",
+        "key": "no longer",
+        "wrong": "not yet",
+        "why": "No longer menandai keadaan lama telah berakhir."
+      }
+    ]
+  },
+  {
+    "id": "c2-inversion-place",
+    "level": "C2",
+    "name": "Locative inversion and presentational there",
+    "group": "Advanced writing",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Keterangan tempat di depan kadang diikuti verb lalu noun subject untuk memperkenalkan informasi baru. Dengan pronoun, gunakan urutan normal. There + be memakai agreement sesuai noun phrase dalam tulisan formal.",
+    "forms": ["On the wall hangs + noun", "Here comes + noun", "Here it comes"],
+    "task": "Variasikan deskripsi lokasi jika alami, bukan demi kompleksitas.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “At the entrance ___ a large notice.”",
+        "key": "stood",
+        "wrong": "did stand it",
+        "why": "Locative inversion memperkenalkan noun subject setelah verb."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “Here ___ the instructions at last!”",
+        "key": "come",
+        "wrong": "comes",
+        "why": "Subject instructions jamak."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “There ___ two possible explanations for the result.”",
+        "key": "are",
+        "wrong": "is",
+        "why": "Noun phrase two explanations jamak."
+      }
+    ]
+  },
+  {
+    "id": "c2-comparative-correlative",
+    "level": "C2",
+    "name": "Correlative comparative structures",
+    "group": "Adjectives & adverbs",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "The + comparative ..., the + comparative ... menghubungkan perubahan dua variabel. Each clause memiliki struktur sendiri; pola ini bukan bukti sebab-akibat. Jangan menambahkan than setelah comparative jika tidak ada pembanding eksplisit.",
+    "forms": [
+      "the more ..., the less ...",
+      "the longer ..., the harder ...",
+      "the greater ..., the greater ..."
+    ],
+    "task": "Jelaskan hubungan tren tanpa mengklaim kausalitas dari korelasi.",
+    "questions": [
+      {
+        "sentence": "The more @ practises, ___ confident @ becomes.",
+        "key": "the more",
+        "wrong": "more than",
+        "why": "Kedua klausa memakai the + comparative."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The longer the delay, ___ the cost.”",
+        "key": "the greater",
+        "wrong": "greater than",
+        "why": "Pola pasangan comparative."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The less evidence available, the ___ reliable the conclusion.”",
+        "key": "less",
+        "wrong": "least",
+        "why": "Comparative less, bukan superlative."
+      }
+    ]
+  },
+  {
+    "id": "c2-apposition",
+    "level": "C2",
+    "name": "Apposition and information packaging",
+    "group": "Clauses & coherence",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Apposition menempatkan noun phrase yang menjelaskan noun lain. Nonessential apposition diapit koma; essential apposition tidak. Gunakan tanda baca untuk menjelaskan batas informasi dan menghindari fused sentence.",
+    "forms": ["noun, appositive, verb", "title + name", "noun phrase — appositive — verb"],
+    "task": "Ringkas detail riset tanpa menambah klausa yang panjang.",
+    "questions": [
+      {
+        "sentence": "@, ___, presented the findings.",
+        "key": "a senior researcher",
+        "wrong": "is a senior researcher",
+        "why": "Apposition adalah noun phrase, bukan klausa finite."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The report, ___ of a two-year study, was published.”",
+        "key": "the result",
+        "wrong": "it was the result",
+        "why": "Appositive tidak memerlukan subjek tambahan."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The author ___ reviewed the manuscript.”",
+        "key": "Maya",
+        "wrong": ", Maya, who",
+        "why": "Nama dapat menjadi essential apposition tanpa koma atau klausa relatif tersisa."
+      }
+    ]
+  },
+  {
+    "id": "c2-parallelism",
+    "level": "C2",
+    "name": "Parallelism in complex arguments",
+    "group": "Advanced writing",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Unsur dalam daftar dan korelasi not only ... but also perlu bentuk sintaksis sejajar. Untuk pasangan memberi penekanan, tempatkan not only dekat unsur pertama yang setara dengan unsur kedua.",
+    "forms": ["both X and Y", "not only X but also Y", "verb-ing, verb-ing, and verb-ing"],
+    "task": "Edit paragraf Task 2 agar daftar dan argumennya seimbang.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “The project involved collecting data, coding responses and ___ findings.”",
+        "key": "reporting",
+        "wrong": "to report",
+        "why": "Tiga aktivitas memakai gerund sejajar."
+      },
+      {
+        "sentence": "@ aims not only to improve access but also ___ costs.",
+        "key": "to reduce",
+        "wrong": "reducing",
+        "why": "To-infinitive sejajar dengan to improve."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The course develops both analytical ___ and communication skills.”",
+        "key": "skills",
+        "wrong": "skilfully",
+        "why": "Kedua bagian harus noun phrases."
+      }
+    ]
+  },
+  {
+    "id": "c2-cohesive-reference",
+    "level": "C2",
+    "name": "Reference chains and demonstratives",
+    "group": "Advanced writing",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "This/these + noun merujuk gagasan atau kelompok sebelumnya secara spesifik; bare this dapat ambigu. Former/latter hanya merujuk dua unsur dalam urutan yang jelas. Such + noun menghubungkan kelas yang disebut sebelumnya.",
+    "forms": ["this + singular noun", "these + plural noun", "former/latter"],
+    "task": "Revisi paragraf agar rujukan antar kalimat tidak ambigu.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “Two policies were compared: free transport and lower fares. The ___ was cheaper than free transport.”",
+        "key": "latter",
+        "wrong": "former",
+        "why": "Latter merujuk pilihan kedua."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The survey identified three barriers. ___ need to be addressed.”",
+        "key": "These barriers",
+        "wrong": "This barriers",
+        "why": "Plural barriers memakai these."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The committee delayed the vote. ___ prompted criticism.”",
+        "key": "This delay",
+        "wrong": "These delay",
+        "why": "This delay merujuk peristiwa tunggal."
+      }
+    ]
+  },
+  {
+    "id": "c2-punctuation-clauses",
+    "level": "C2",
+    "name": "Punctuation: semicolons, supplement and colon",
+    "group": "Advanced writing",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Semicolon dapat menghubungkan dua independent clauses yang berhubungan; colon memperkenalkan penjelasan atau daftar setelah klausa lengkap; koma saja tidak boleh menggabungkan dua independent clauses tanpa conjunction.",
+    "forms": ["clause", "clause", "clause: explanation", "clause, conjunction clause"],
+    "task": "Periksa satu paragraf akademik untuk comma splice.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “The study was small___ however, its results were useful.”",
+        "key": ";",
+        "wrong": ",",
+        "why": "Semicolon memisahkan klausa independen sebelum however."
+      },
+      {
+        "sentence": "@ found one major issue___ the data were incomplete.",
+        "key": ":",
+        "wrong": ",",
+        "why": "Colon memperkenalkan penjelasan setelah klausa utuh."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The first group improved___ the second group remained stable.”",
+        "key": ";",
+        "wrong": ",",
+        "why": "Dua klausa independen tidak dihubungkan koma saja."
+      }
+    ]
+  },
+  {
+    "id": "c2-modal-qualification",
+    "level": "C2",
+    "name": "Epistemic nuance: might well, cannot possibly",
+    "group": "Modals & conditionals",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Might well menandai kemungkinan yang masuk akal, cannot possibly menolak kemungkinan dengan kuat, may merely membatasi interpretasi. Pilih tingkat kepastian sesuai bukti. Hindari menggabungkan modal inti.",
+    "forms": ["might well + V1", "cannot possibly + V1", "may merely + V1"],
+    "task": "Tulis dua interpretasi hasil sesuai kekuatan bukti.",
+    "questions": [
+      {
+        "sentence": "In a practice example, @ wrote: “Given the preliminary evidence, the change ___ reflect seasonal demand.”",
+        "key": "might well",
+        "wrong": "might will",
+        "why": "Might well diikuti verb dasar."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “With the machine completely disconnected, it ___ be transmitting through that cable.”",
+        "key": "cannot possibly",
+        "wrong": "cannot can",
+        "why": "Cannot possibly menunjukkan ketidakmungkinan."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The finding is not proof of causation; it ___ reflect chance.”",
+        "key": "may merely",
+        "wrong": "may must",
+        "why": "May merely membatasi interpretasi."
+      }
+    ]
+  },
+  {
+    "id": "c2-stylistic-ellipsis",
+    "level": "C2",
+    "name": "Ellipsis in coordinated and comparative clauses",
+    "group": "Clauses & coherence",
+    "ref": "Cambridge Dictionary · English Grammar Today; British Council · Advanced grammar",
+    "rule": "Ellipsis menghilangkan unsur yang dapat dipulihkan dari konteks. Auxiliary dapat menggantikan verb phrase yang sama; do/does/did untuk lexical verb, be untuk be, have untuk perfect. Hindari menghilangkan unsur penting yang berbeda.",
+    "forms": [
+      "as + subject + auxiliary",
+      "so + auxiliary + subject",
+      "neither + auxiliary + subject"
+    ],
+    "task": "Kurangi pengulangan dalam perbandingan tanpa kehilangan makna.",
+    "questions": [
+      {
+        "sentence": "@ completed the survey, and so ___ the other tutor.",
+        "key": "did",
+        "wrong": "was",
+        "why": "Did menggantikan completed the survey."
+      },
+      {
+        "sentence": "In a practice example, @ wrote: “The first method is reliable, as ___ the second.”",
+        "key": "is",
+        "wrong": "does",
+        "why": "Be dipertahankan sebagai auxiliary."
+      },
+      {
+        "sentence": "@ has not seen the report, and neither ___ the manager.",
+        "key": "has",
+        "wrong": "does",
+        "why": "Have menggantikan present perfect."
+      }
+    ]
   }
 ]

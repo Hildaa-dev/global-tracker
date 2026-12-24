@@ -1,3 +1,5 @@
+import { youtubeState } from '../../models/studio/youtube.js';
+import { listeningTabs, youtubeView } from './youtube.js';
 import { screen, studio } from '../../models/studio/state.js';
 import {
   segment,
@@ -11,19 +13,22 @@ import {
 } from '../../models/studio/media.js';
 import { tokenize } from '../../models/listening/compare.js';
 import { esc, button, row, output, options, field, title, runAI, goButton } from './common.js';
-function recorder() {
+function recorder(auto = false) {
   return `<div class="s-recorder">
- ${row(button('Rekam suara', 'record', '', 'main'), button('Stop', 'stopRecord'), '<strong id="sRecTime"></strong>')}
+ ${row(auto ? button('Rekam + koreksi AI', 'recordCoach', '', 's-ai main') : '', button(auto ? 'Rekam lokal' : 'Rekam suara', 'record', '', auto ? '' : 'main'), button('Stop', 'stopRecord'), '<strong id="sRecTime"></strong>')}
+ ${auto ? '<small>Rekam + koreksi AI: setelah Stop, audio dikirim ke Cloudflare untuk transkripsi, lalu teks dikoreksi (dua permintaan AI). Rekam lokal tidak mengirim audio.</small>' : ''}
  <small>Durasi maksimal 2 menit. Audio sementara di tab ini. Unduh sebelum pindah pertanyaan.</small>
  ${media.recording && media.owner === owner() ? `<audio controls src="${media.url}"></audio><a download="latihan.${media.recording.type.includes('mp4') ? 'mp4' : 'webm'}" href="${media.url}">Unduh rekaman</a>` : ''}</div>`;
 }
 export function listeningView() {
+  if (youtubeState().enabled) return youtubeView();
   const d = draft(),
     [start, end, text] = segment(),
     exam = screen.mode === 'Exam',
     easy = screen.mode === 'Easy';
   const r = d.result;
   return `<section class="s-paper">${title('Listening · video', 'Dengar, tulis, ucapkan')}
+ ${listeningTabs()}
  ${row(`<select id="sMode" aria-label="Tingkat dikte">${options(['Easy', 'Medium', 'Hard', 'Exam'], screen.mode)}</select>`, goButton('Koleksi dikte', 3))}
  <div class="s-split"><div><video id="sVideo" playsinline preload="auto" aria-label="Video latihan"></video>
  ${row(
@@ -91,7 +96,7 @@ export function speakingView() {
    finished
      ? `<h3>Tiga jawaban tersimpan</h3>${button('Mulai sesi baru', 'newInterview', '', 'main')}`
      : `<div class="s-split"><div><span class="s-kicker">Pertanyaan ${c.turns.length + 1}/3</span><h3 class="s-prompt">${esc(question())}</h3>
- ${button('Butuh ide · ' + screen.help + '/3', 'help')}${output(hints.slice(0, screen.help).join('\n'))}${recorder()}</div>
+ ${button('Butuh ide · ' + screen.help + '/3', 'help')}${output(hints.slice(0, screen.help).join('\n'))}${recorder(true)}</div>
  <div class="s-side">${field('Transkrip atau jawaban ketik', 'sVoice', c.draft, 'Ketikan manual tetap bisa dipakai tanpa AI.', 3200)}
  ${row(runAI('Transkripsi AI', 'transcribe'), runAI('Feedback & pertanyaan AI', 'askS'))}
  <small>Transkripsi mengirim audio ke Cloudflare. Feedback membahas teks dan ide, tanpa menilai pelafalan. Tanpa AI, pertanyaan memakai daftar latihan.</small>

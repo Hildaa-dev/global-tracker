@@ -27,7 +27,9 @@ function renderWorkspace() {
     ) {
       const count = dueWords().length + skillProgress().filter((r) => r.due).length,
         done = learningState().days[today()]?.versions.length;
-      app.insertAdjacentHTML('afterbegin', renderStudyBanner(count, done));
+      const focus = app.querySelector('.v14-start');
+      if (focus) focus.insertAdjacentHTML('afterend', renderStudyBanner(count, done));
+      else app.insertAdjacentHTML('afterbegin', renderStudyBanner(count, done));
     }
     return out;
   }

@@ -1,3 +1,4 @@
+import { targets, overall, latestMock, mockScores } from './band-targets.js';
 import { workspace } from '../core/runtime.js';
 import { range, shift, today } from '../shared/date.js';
 import { n } from '../shared/values.js';
@@ -144,7 +145,7 @@ const phases = [
   },
 ];
 
-const monthTargets = [null, 6, 6, 6.5, 6.5, 7, 7, 7.5, 7.5, 8];
+const monthTargets = targets.map(([scores]) => overall(scores));
 
 const monthNames = [
   'Januari',
@@ -340,7 +341,9 @@ function monthKey(i) {
 
 function monthScore(i) {
   const k = monthKey(i),
+    logged = latestMock(workspace.state.practice?.weeklyMocks || {}, k),
     entry = roadmapState().monthly[k];
+  if (logged) return { score: overall(mockScores(logged)), source: 'Mock · ' + logged.date };
   if (entry) {
     const score = bandOverall({
       scores: entry.scores || {},

@@ -1,3 +1,4 @@
+import { scheduledWeek } from '../../models/plan/band-targets.js';
 import { practiceUI, trainingUI } from '../../models/core/runtime.js';
 import { roadDate } from '../../models/plan/roadmap.js';
 import { current, gt42Idp, mock, phase } from '../../models/plan/training.js';
@@ -69,8 +70,8 @@ function planPanel() {
         );
       })
       .join('') +
-    '</div><div class="gt-coach-item"><h3>Mock mingguan · ' +
-    esc(m[0]) +
+    '</div><div class="gt-coach-item"><h3>' +
+    esc(scheduledWeek(roadDate(i)) ? 'Mock terjadwal · ' + m[0] : 'Minggu review · mock opsional') +
     '</h3><p>' +
     esc(m[1]) +
     '</p><p class="small muted">' +

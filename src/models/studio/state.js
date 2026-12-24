@@ -1,3 +1,4 @@
+import { latestScoredMock, analyzeMock } from '../plan/band-targets.js';
 import { workspace, studyUI } from '../core/runtime.js';
 import { today, shift } from '../shared/date.js';
 
@@ -49,7 +50,10 @@ export function planDay() {
     .map(latest)
     .filter((x) => x && x.score != null && x.score < 70 && x.date >= shift(today(), -6))
     .sort((a, b) => a.score - b.score)[0];
-  const next = weak?.skill ?? [9, 8, 9, 6, 9, 0, 6][offset % 7];
+  const lastMock = latestScoredMock(workspace.state.practice?.weeklyMocks);
+  const priority = lastMock && analyzeMock(lastMock).weak.find((x) => x.name !== 'Listening');
+  const skill = priority ? { Reading: 6, Writing: 9, Speaking: 8 }[priority.name] : null;
+  const next = skill ?? weak?.skill ?? [9, 8, 9, 6, 9, 0, 6][offset % 7];
   return (current().plan ??= [10, 7, next]);
 }
 export function choosePage(id) {

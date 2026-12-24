@@ -93,6 +93,7 @@ try {
   await click('read', 'False');
   assert.match(await text(), /Tepat/);
   await pane(7);
+  await page.click('[data-youtube=mode][data-value=local]');
   await page.waitForFunction(() => document.querySelector('#sVideo')?.readyState >= 1);
   await click('play');
   await page.waitForFunction(() => document.querySelector('#sVideo').currentTime > 0.1);

@@ -116,7 +116,7 @@ function adaptiveStats(rows) {
           '</div>',
       )
       .join('') +
-    '</div><h3>Mock mingguan</h3>' +
+    '</div><h3>Mock dua mingguan</h3>' +
     logs
       .slice(0, 8)
       .map(
