@@ -1,0 +1,3032 @@
+[
+  {
+    "id": "be",
+    "level": "A1",
+    "name": "Be: am, is, are",
+    "group": "Fondasi",
+    "ref": "M 2; A 1–2",
+    "rule": "Be menghubungkan subjek dengan identitas, sifat atau lokasi. Bukan kata kerja tindakan. Dalam pertanyaan, pindahkan be ke depan; bentuk negatif menambah not.",
+    "forms": ["I am", "he/she/it is", "we/you/they are"],
+    "task": "Perkenalkan diri, pekerjaan dan tempat tinggal.",
+    "questions": [
+      {
+        "sentence": "@ ___ a coding tutor.",
+        "key": "is",
+        "wrong": "are",
+        "why": "Nama satu orang memakai is."
+      },
+      {
+        "sentence": "@ and I ___ ready.",
+        "key": "are",
+        "wrong": "is",
+        "why": "Dua orang membentuk subjek jamak."
+      },
+      {
+        "sentence": "___ @ available today?",
+        "key": "is",
+        "wrong": "does",
+        "why": "Pertanyaan dengan be tidak perlu do."
+      }
+    ]
+  },
+  {
+    "id": "structure",
+    "level": "A1",
+    "name": "Struktur kalimat & jenis kata",
+    "group": "Fondasi",
+    "ref": "A 1; A 16–17",
+    "rule": "Klausa mandiri minimal memiliki subjek dan verb finit. Objek menerima tindakan; complement melengkapi makna be atau linking verb. Jangan menukar posisi seperti dalam bahasa Indonesia.",
+    "forms": ["subject + verb", "S + V + object", "S + be + complement"],
+    "task": "Tulis tiga kalimat tentang kegiatan mengajar.",
+    "questions": [
+      {
+        "sentence": "@ ___ every morning.",
+        "key": "works",
+        "wrong": "working",
+        "why": "Klausa utama perlu verb yang membawa tense."
+      },
+      {
+        "sentence": "@ teaches ___ after lunch.",
+        "key": "coding",
+        "wrong": "code is",
+        "why": "Objek boleh berupa gerund sebagai nama aktivitas."
+      },
+      {
+        "sentence": "@ is ___ today.",
+        "key": "busy",
+        "wrong": "busily",
+        "why": "Setelah be, adjective menerangkan subjek."
+      }
+    ]
+  },
+  {
+    "id": "present-simple",
+    "level": "A1",
+    "name": "Present simple: kebiasaan & fakta",
+    "group": "Fondasi",
+    "ref": "M 2–4; A 2",
+    "rule": "Present simple menyatakan rutinitas, fakta umum dan keadaan stabil. Do/does membawa tense untuk pertanyaan dan negasi; verb utama kembali ke bentuk dasar.",
+    "forms": ["S + V(s/es)", "do/does + S + V", "S + does not + V"],
+    "task": "Jelaskan kebiasaan belajar dan fakta dalam Task 2.",
+    "questions": [
+      {
+        "sentence": "@ ___ English every weekday.",
+        "key": "studies",
+        "wrong": "study",
+        "why": "Subjek tunggal menambah -s/-ies."
+      },
+      {
+        "sentence": "@ does not ___ on Mondays.",
+        "key": "teach",
+        "wrong": "teaches",
+        "why": "Sesudah does not, pakai V1."
+      },
+      {
+        "sentence": "Does @ ___ online?",
+        "key": "work",
+        "wrong": "works",
+        "why": "Does sudah menanggung agreement."
+      }
+    ]
+  },
+  {
+    "id": "present-continuous",
+    "level": "A1",
+    "name": "Present continuous",
+    "group": "Fondasi",
+    "ref": "M 1, 3–4; A 2",
+    "rule": "Be + verb-ing menggambarkan aktivitas yang sedang berlangsung atau sementara. Simple present untuk kebiasaan; continuous untuk proses saat ini. Jangan hilangkan auxiliary be.",
+    "forms": ["am/is/are + V-ing", "be + not + V-ing", "be + S + V-ing?"],
+    "task": "Deskripsikan tindakan yang sedang berlangsung dalam Speaking.",
+    "questions": [
+      {
+        "sentence": "@ ___ a class right now.",
+        "key": "is teaching",
+        "wrong": "teaches",
+        "why": "Right now menandai aktivitas berlangsung."
+      },
+      {
+        "sentence": "@ and I ___ for the test at the moment.",
+        "key": "are preparing",
+        "wrong": "is preparing",
+        "why": "Subjek jamak memakai are."
+      },
+      {
+        "sentence": "Is @ ___ the report now?",
+        "key": "writing",
+        "wrong": "write",
+        "why": "Setelah be dalam continuous, verb berbentuk -ing."
+      }
+    ]
+  },
+  {
+    "id": "stative",
+    "level": "A2",
+    "name": "Stative vs dynamic verbs",
+    "group": "Fondasi",
+    "ref": "M 3–4; A 2",
+    "rule": "Know, believe, own dan need umumnya menyatakan keadaan, sehingga biasanya tidak memakai continuous. Think bisa berarti pendapat atau proses mempertimbangkan; have bisa berarti memiliki atau melakukan aktivitas.",
+    "forms": ["I know", "I think that", "I am thinking about"],
+    "task": "Bedakan opini tetap dan keputusan yang masih dipikirkan.",
+    "questions": [
+      {
+        "sentence": "@ ___ the answer now.",
+        "key": "knows",
+        "wrong": "is knowing",
+        "why": "Know menyatakan keadaan pengetahuan."
+      },
+      {
+        "sentence": "@ ___ a new solution at the moment.",
+        "key": "is considering",
+        "wrong": "considers",
+        "why": "Konteks proses berpikir sedang berlangsung."
+      },
+      {
+        "sentence": "@ ___ three laptops.",
+        "key": "owns",
+        "wrong": "is owning",
+        "why": "Own berarti memiliki, bukan proses sementara."
+      }
+    ]
+  },
+  {
+    "id": "questions",
+    "level": "A1",
+    "name": "Yes/no questions & Wh-questions",
+    "group": "Fondasi",
+    "ref": "M 49; A 5",
+    "rule": "Pertanyaan dengan verb biasa memakai do/does/did sebelum subjek. Dengan be/modal, pindahkan auxiliary. Wh-word menjadi subjek bila menanyakan pelaku, sehingga tidak perlu do.",
+    "forms": ["Wh + auxiliary + S + V", "Who + verb?"],
+    "task": "Latih pertanyaan untuk IELTS Speaking Part 1.",
+    "questions": [
+      {
+        "sentence": "Where ___ @ work?",
+        "key": "does",
+        "wrong": "is",
+        "why": "Work adalah verb tindakan; gunakan does."
+      },
+      {
+        "sentence": "Why ___ @ absent?",
+        "key": "is",
+        "wrong": "does",
+        "why": "Absent adalah adjective dengan be."
+      },
+      {
+        "sentence": "Who ___ @ yesterday?",
+        "key": "called",
+        "wrong": "did call",
+        "why": "Dalam pertanyaan netral, who sebagai subjek langsung diikuti verb."
+      }
+    ]
+  },
+  {
+    "id": "negatives",
+    "level": "A1",
+    "name": "Negation & short answers",
+    "group": "Fondasi",
+    "ref": "M 51; A 2, 5",
+    "rule": "Not muncul setelah auxiliary pertama. Jika tidak ada auxiliary pada simple present/past, pakai do-support. Jawaban singkat mengulang auxiliary, bukan seluruh verb.",
+    "forms": ["doesn't + V", "didn't + V", "is not", "Yes, she does"],
+    "task": "Jelaskan hal yang tidak biasa lo lakukan.",
+    "questions": [
+      {
+        "sentence": "@ ___ like long meetings.",
+        "key": "doesn't",
+        "wrong": "isn't",
+        "why": "Negasi simple present dengan verb like memerlukan does."
+      },
+      {
+        "sentence": "@ ___ at the library yesterday.",
+        "key": "wasn't",
+        "wrong": "didn't",
+        "why": "Lokasi memakai be; bentuk pasif tidak diperlukan."
+      },
+      {
+        "sentence": "Does @ teach? Yes, @ ___.",
+        "key": "does",
+        "wrong": "is",
+        "why": "Ulangi auxiliary dari pertanyaan."
+      }
+    ]
+  },
+  {
+    "id": "possessives",
+    "level": "A1",
+    "name": "Possessive adjectives & pronouns",
+    "group": "Fondasi",
+    "ref": "M 83; A 8",
+    "rule": "My/your/his/her/our/their harus diikuti noun. Mine/yours/hers/ours/theirs berdiri sendiri. Its menunjukkan kepemilikan; it's singkatan it is atau it has.",
+    "forms": ["my notes", "the notes are mine", "its colour"],
+    "task": "Sebutkan barang atau dokumen milik seseorang.",
+    "questions": [
+      {
+        "sentence": "@ brought ___ own laptop.",
+        "key": "their",
+        "wrong": "theirs",
+        "why": "Possessive determiner muncul sebelum own + noun."
+      },
+      {
+        "sentence": "@ said the notes were ___.",
+        "key": "theirs",
+        "wrong": "their",
+        "why": "Tidak ada noun sesudahnya; gunakan possessive pronoun."
+      },
+      {
+        "sentence": "@ checked the device and ___ settings.",
+        "key": "its",
+        "wrong": "it's",
+        "why": "Possessive its tidak memakai apostrophe."
+      }
+    ]
+  },
+  {
+    "id": "plural",
+    "level": "A1",
+    "name": "Nouns: singular, plural & irregular",
+    "group": "Fondasi",
+    "ref": "M 79; A 7",
+    "rule": "Noun yang bisa dihitung memakai artikel pada singular dan biasanya -s/-es pada plural. Child→children, person→people, analysis→analyses. Noun mass tidak dijamakkan secara biasa.",
+    "forms": ["one child", "two children", "many analyses"],
+    "task": "Periksa singular/plural pada deskripsi data.",
+    "questions": [
+      {
+        "sentence": "@ taught three ___ today.",
+        "key": "children",
+        "wrong": "childs",
+        "why": "Plural child adalah children."
+      },
+      {
+        "sentence": "@ compared two detailed ___.",
+        "key": "analyses",
+        "wrong": "analysis",
+        "why": "Bentuk plural analysis adalah analyses."
+      },
+      {
+        "sentence": "@ bought two ___ for class.",
+        "key": "boxes",
+        "wrong": "boxs",
+        "why": "Noun berakhir x menambah -es."
+      }
+    ]
+  },
+  {
+    "id": "articles",
+    "level": "A2",
+    "name": "Articles: a, an, the",
+    "group": "Fondasi",
+    "ref": "M 71–73; A 7",
+    "rule": "A/an untuk satu benda yang belum spesifik; pemilihan mengikuti bunyi, bukan huruf. The untuk rujukan yang sudah diketahui atau unik dalam konteks. Plural/mass umum dapat tanpa artikel.",
+    "forms": ["a university", "an hour", "the file we discussed"],
+    "task": "Tulis pembuka Task 1 dan periksa setiap noun singular.",
+    "questions": [
+      {
+        "sentence": "@ waited for ___ hour.",
+        "key": "an",
+        "wrong": "a",
+        "why": "Hour dimulai bunyi vokal karena h tidak diucapkan."
+      },
+      {
+        "sentence": "@ works at ___ university.",
+        "key": "a",
+        "wrong": "an",
+        "why": "University dimulai bunyi /j/, yaitu bunyi konsonan."
+      },
+      {
+        "sentence": "@ opened ___ file we discussed yesterday.",
+        "key": "the",
+        "wrong": "a",
+        "why": "Frasa pembatas menentukan file spesifik."
+      }
+    ]
+  },
+  {
+    "id": "generic-article",
+    "level": "B1",
+    "name": "Zero article & generic reference",
+    "group": "Fondasi",
+    "ref": "M 74–78; A 7",
+    "rule": "Untuk membahas plural atau mass noun secara umum, gunakan zero article. The menandai kelompok tertentu atau lembaga unik; nama negara umumnya tanpa the, tetapi terdapat nama seperti the Netherlands.",
+    "forms": ["Education matters", "the education provided here", "Japan"],
+    "task": "Gunakan zero article ketika membahas pendidikan secara umum.",
+    "questions": [
+      {
+        "sentence": "@ believes ___ education benefits society in general.",
+        "key": "(no article)",
+        "wrong": "the",
+        "why": "Mass noun umum tidak membutuhkan artikel."
+      },
+      {
+        "sentence": "@ visited ___ Netherlands last year.",
+        "key": "the",
+        "wrong": "a",
+        "why": "Nama negara ini secara konvensional memakai the."
+      },
+      {
+        "sentence": "@ discussed ___ students who had joined the trial.",
+        "key": "the",
+        "wrong": "(no article)",
+        "why": "Klausa relatif menentukan kelompok tertentu."
+      }
+    ]
+  },
+  {
+    "id": "there-it",
+    "level": "A2",
+    "name": "There is/are vs it is",
+    "group": "Fondasi",
+    "ref": "M 84; A 1, 7",
+    "rule": "There memperkenalkan keberadaan sesuatu; pilih is/are berdasarkan noun setelahnya. It bisa merujuk pada sesuatu yang sudah disebut atau menjadi subjek kosong untuk cuaca, waktu, jarak.",
+    "forms": ["there is + singular", "there are + plural", "it is + adjective"],
+    "task": "Sebutkan fasilitas belajar di sekitar lo.",
+    "questions": [
+      {
+        "sentence": "@ noticed that ___ two empty seats.",
+        "key": "there are",
+        "wrong": "it is",
+        "why": "Memperkenalkan benda jamak menggunakan there are."
+      },
+      {
+        "sentence": "@ said ___ cold outside.",
+        "key": "it was",
+        "wrong": "there was",
+        "why": "Cuaca memakai dummy it."
+      },
+      {
+        "sentence": "@ confirmed that ___ a problem with the booking.",
+        "key": "there is",
+        "wrong": "there are",
+        "why": "A problem singular mengambil is."
+      }
+    ]
+  },
+  {
+    "id": "quantifiers",
+    "level": "A2",
+    "name": "Some, any, no & none",
+    "group": "Fondasi",
+    "ref": "M 85–86; A 7",
+    "rule": "Some biasanya untuk kalimat afirmatif atau tawaran. Any lazim dalam negasi dan pertanyaan biasa. No langsung sebelum noun; none berdiri sendiri atau dengan of.",
+    "forms": ["some advice", "any questions", "no time", "none of them"],
+    "task": "Buat pertanyaan dan tawaran yang natural.",
+    "questions": [
+      {
+        "sentence": "@ does not have ___ spare pencils.",
+        "key": "any",
+        "wrong": "some",
+        "why": "Dalam negasi netral, gunakan any."
+      },
+      {
+        "sentence": "@ offered us ___ tea.",
+        "key": "some",
+        "wrong": "any",
+        "why": "Tawaran biasanya memakai some."
+      },
+      {
+        "sentence": "@ checked the list, but ___ of the rooms was available.",
+        "key": "none",
+        "wrong": "no",
+        "why": "None of menyatakan tidak ada anggota kelompok."
+      }
+    ]
+  },
+  {
+    "id": "few-little",
+    "level": "B1",
+    "name": "Few/a few, little/a little",
+    "group": "Fondasi",
+    "ref": "M 87; A 7",
+    "rule": "Few/little memberi makna kekurangan; a few/a little memberi makna ada sebagian. Few untuk countable plural; little untuk uncountable. A lot of kompatibel dengan keduanya.",
+    "forms": ["few opportunities", "a few ideas", "little time", "a little water"],
+    "task": "Kuantifikasi bukti dalam Writing Task 2.",
+    "questions": [
+      {
+        "sentence": "@ has ___ time left, so the task cannot be finished.",
+        "key": "little",
+        "wrong": "few",
+        "why": "Time tidak terhitung dalam konteks ini."
+      },
+      {
+        "sentence": "@ found ___ useful articles, enough to begin.",
+        "key": "a few",
+        "wrong": "a little",
+        "why": "Articles plural dapat dihitung."
+      },
+      {
+        "sentence": "@ still has ___ hope, enough to keep trying.",
+        "key": "a little",
+        "wrong": "little",
+        "why": "Enough to keep trying menandai sedikit tetapi positif."
+      }
+    ]
+  },
+  {
+    "id": "all-both",
+    "level": "B1",
+    "name": "All, most, both, either, neither",
+    "group": "Fondasi",
+    "ref": "M 88–91; A 7",
+    "rule": "Both untuk dua anggota sekaligus; either untuk salah satu dari dua; neither untuk tidak satu pun. Most/all dapat langsung diikuti plural noun umum, tetapi gunakan of sebelum determiner seperti the/these.",
+    "forms": ["both options", "neither of the two", "most students", "all of them"],
+    "task": "Bandingkan dua alternatif dan beberapa kelompok.",
+    "questions": [
+      {
+        "sentence": "@ accepted ___ of the two offers; both were suitable.",
+        "key": "both",
+        "wrong": "neither",
+        "why": "Both berarti keduanya."
+      },
+      {
+        "sentence": "@ checked ___ of the five reports; no report was missed.",
+        "key": "all",
+        "wrong": "either",
+        "why": "All mencakup seluruh kelompok lebih dari dua."
+      },
+      {
+        "sentence": "@ could choose ___ of the two seats; both were free.",
+        "key": "either",
+        "wrong": "neither",
+        "why": "Either berarti salah satu dari dua."
+      }
+    ]
+  },
+  {
+    "id": "each-every",
+    "level": "B1",
+    "name": "Each, every, whole & all",
+    "group": "Fondasi",
+    "ref": "M 90–91; A 7",
+    "rule": "Each menonjolkan anggota satu per satu, every seluruh anggota secara individual, keduanya memakai noun singular. Whole diikuti noun singular yang dipandang utuh; all bisa diikuti plural atau mass.",
+    "forms": ["each student", "every lesson", "the whole day", "all lessons"],
+    "task": "Pilih quantifier yang tepat ketika mendeskripsikan kelompok.",
+    "questions": [
+      {
+        "sentence": "@ reviewed ___ lesson individually.",
+        "key": "each",
+        "wrong": "all",
+        "why": "Each diikuti noun tunggal."
+      },
+      {
+        "sentence": "@ spent the ___ afternoon reading.",
+        "key": "whole",
+        "wrong": "all",
+        "why": "The whole + noun singular."
+      },
+      {
+        "sentence": "@ reviewed ___ three lessons.",
+        "key": "all",
+        "wrong": "every",
+        "why": "All dapat langsung diikuti jumlah dan noun jamak."
+      }
+    ]
+  },
+  {
+    "id": "reflexives",
+    "level": "B1",
+    "name": "Reflexive & reciprocal pronouns",
+    "group": "Fondasi",
+    "ref": "M 82–83; A 8",
+    "rule": "Reflexive digunakan ketika pelaku dan penerima sama atau saat menekankan kemandirian. Each other menunjukkan tindakan timbal balik. Tidak semua verb perlu reflexive.",
+    "forms": ["I taught myself", "by myself", "they helped each other"],
+    "task": "Deskripsikan pengalaman belajar mandiri atau kolaborasi.",
+    "questions": [
+      {
+        "sentence": "@ and I helped ___ with our different tasks.",
+        "key": "each other",
+        "wrong": "ourselves",
+        "why": "Tugas berbeda menekankan bantuan timbal balik."
+      },
+      {
+        "sentence": "@ completed the project by ___, without help.",
+        "key": "themselves",
+        "wrong": "their",
+        "why": "By + reflexive menunjukkan sendiri (singular they)."
+      },
+      {
+        "sentence": "@ and I introduced ___ to the audience.",
+        "key": "ourselves",
+        "wrong": "each other",
+        "why": "Kedua anggota memperkenalkan diri sendiri kepada audiens."
+      }
+    ]
+  },
+  {
+    "id": "noun-compounds",
+    "level": "B1",
+    "name": "Noun compounds & possession",
+    "group": "Fondasi",
+    "ref": "M 80–81; A 7",
+    "rule": "Noun pertama dapat menjadi penjelas noun kedua dan biasanya singular. Apostrophe-s menunjukkan pemilik; of sering dipakai pada relasi benda atau bagian dari keseluruhan.",
+    "forms": ["a course designer", "the teacher’s desk", "the end of the lesson"],
+    "task": "Sebutkan jabatan, produk, dan hubungan antarbagian.",
+    "questions": [
+      {
+        "sentence": "@ hired a ___ developer.",
+        "key": "software",
+        "wrong": "softwares",
+        "why": "Software mass noun sebagai modifier."
+      },
+      {
+        "sentence": "@ read the two ___ feedback forms.",
+        "key": "students'",
+        "wrong": "student's",
+        "why": "Dua pemilik plural memakai apostrophe setelah s."
+      },
+      {
+        "sentence": "@ discussed the purpose ___ the tool.",
+        "key": "of",
+        "wrong": "for it",
+        "why": "Purpose of menghubungkan noun dengan hal yang dijelaskan."
+      }
+    ]
+  },
+  {
+    "id": "past-continuous",
+    "level": "A2",
+    "name": "Past continuous",
+    "group": "Tenses & time",
+    "ref": "M 6; A 2",
+    "rule": "Was/were + -ing menunjukkan kegiatan yang sedang berlangsung pada titik waktu lampau. Simple past menyebut kejadian yang menyela atau peristiwa selesai.",
+    "forms": ["was/were + V-ing", "while + past continuous"],
+    "task": "Ceritakan kejadian di masa lalu dengan latar waktu.",
+    "questions": [
+      {
+        "sentence": "@ ___ when the alarm rang.",
+        "key": "was studying",
+        "wrong": "studies",
+        "why": "Latar peristiwa lampau yang sedang berlangsung."
+      },
+      {
+        "sentence": "@ and I ___ at 9 yesterday evening.",
+        "key": "were working",
+        "wrong": "are working",
+        "why": "Subjek jamak pada waktu lampau."
+      },
+      {
+        "sentence": "@ ___ the lesson when the power went out.",
+        "key": "was recording",
+        "wrong": "has recorded",
+        "why": "Kegiatan yang sedang berlangsung disela peristiwa."
+      }
+    ]
+  },
+  {
+    "id": "irregular",
+    "level": "A2",
+    "name": "Verb forms: irregular & spelling",
+    "group": "Tenses & time",
+    "ref": "M App. 1; A 1–2",
+    "rule": "V2 untuk simple past; V3 setelah have atau be pada pasif. Untuk regular verb, -ed dan -ing bisa menyebabkan perubahan e, y atau penggandaan konsonan.",
+    "forms": ["write/wrote/written", "plan/planned/planning"],
+    "task": "Buat daftar verb yang sering dipakai dalam Writing.",
+    "questions": [
+      {
+        "sentence": "@ has ___ the report.",
+        "key": "written",
+        "wrong": "wrote",
+        "why": "Have diikuti past participle."
+      },
+      {
+        "sentence": "@ ___ the workshop yesterday.",
+        "key": "planned",
+        "wrong": "planed",
+        "why": "Plan menggandakan n sebelum -ed."
+      },
+      {
+        "sentence": "@ is ___ a new course.",
+        "key": "designing",
+        "wrong": "designeing",
+        "why": "Design + ing tanpa e tambahan."
+      }
+    ]
+  },
+  {
+    "id": "state-habit",
+    "level": "B1",
+    "name": "Used to & would for past habits",
+    "group": "Tenses & time",
+    "ref": "M 18; A 2",
+    "rule": "Used to + V1 untuk kebiasaan atau keadaan lampau yang sudah berubah. Would + V1 juga untuk kebiasaan berulang dengan konteks lampau, tetapi tidak lazim untuk keadaan statis. Did not use to.",
+    "forms": ["used to live", "would visit", "did not use to"],
+    "task": "Bandingkan kebiasaan belajar dulu dan sekarang.",
+    "questions": [
+      {
+        "sentence": "@ ___ live in a small town but now lives in a city.",
+        "key": "used to",
+        "wrong": "is used to",
+        "why": "Used to menyatakan keadaan lampau yang telah berubah."
+      },
+      {
+        "sentence": "@ did not ___ work remotely before 2020.",
+        "key": "use to",
+        "wrong": "used to",
+        "why": "Did membawa bentuk lampau."
+      },
+      {
+        "sentence": "As a child, @ ___ visit the library every Saturday.",
+        "key": "would",
+        "wrong": "will",
+        "why": "Would menandai kebiasaan lampau yang berulang."
+      }
+    ]
+  },
+  {
+    "id": "have-got",
+    "level": "A2",
+    "name": "Have & have got",
+    "group": "Tenses & time",
+    "ref": "M 17; A 2",
+    "rule": "Have dan have got sama-sama bisa menyatakan kepemilikan saat ini; have got lebih umum dalam percakapan Inggris. Do/does dipakai dengan have, sedangkan have got memakai have/has sebagai auxiliary.",
+    "forms": ["have/has", "has got", "does ... have?"],
+    "task": "Bicarakan barang, tanggung jawab, dan pengalaman.",
+    "questions": [
+      {
+        "sentence": "@ ___ two devices.",
+        "key": "has",
+        "wrong": "have",
+        "why": "Subjek tunggal memakai has."
+      },
+      {
+        "sentence": "Does @ ___ a timetable?",
+        "key": "have",
+        "wrong": "has",
+        "why": "Does diikuti bentuk dasar."
+      },
+      {
+        "sentence": "@ ___ got a spare charger.",
+        "key": "has",
+        "wrong": "does",
+        "why": "Have got memakai auxiliary have/has."
+      }
+    ]
+  },
+  {
+    "id": "perfect-continuous",
+    "level": "B1",
+    "name": "Present perfect continuous",
+    "group": "Tenses & time",
+    "ref": "M 9–10; A 3",
+    "rule": "Have/has been + V-ing menghubungkan aktivitas yang berlangsung sejak masa lalu dengan sekarang. Present perfect simple sering menekankan hasil atau jumlah yang selesai. Stative verb umumnya memakai simple.",
+    "forms": ["has been studying", "has finished three tasks"],
+    "task": "Tunjukkan durasi persiapan IELTS dan hasilnya.",
+    "questions": [
+      {
+        "sentence": "@ ___ for two hours and is still studying.",
+        "key": "has been reading",
+        "wrong": "read",
+        "why": "Aktivitas masih berlangsung sampai sekarang."
+      },
+      {
+        "sentence": "@ ___ three reports so far.",
+        "key": "has completed",
+        "wrong": "has been completing",
+        "why": "Jumlah hasil yang selesai menuntut perfect simple."
+      },
+      {
+        "sentence": "@ ___ this colleague for years.",
+        "key": "has known",
+        "wrong": "has been knowing",
+        "why": "Know merupakan stative verb."
+      }
+    ]
+  },
+  {
+    "id": "since-for",
+    "level": "B1",
+    "name": "Since, for, ago & unfinished time",
+    "group": "Tenses & time",
+    "ref": "M 11–14; A 3",
+    "rule": "Since menunjukkan titik awal, for menyatakan durasi, ago menghitung mundur dari kini dengan simple past. Present perfect untuk periode belum selesai tanpa waktu lampau selesai tertentu.",
+    "forms": ["since Monday", "for two months", "two years ago"],
+    "task": "Jelaskan berapa lama pengalaman kerja lo.",
+    "questions": [
+      {
+        "sentence": "@ has worked here ___ 2021.",
+        "key": "since",
+        "wrong": "for",
+        "why": "2021 adalah titik awal."
+      },
+      {
+        "sentence": "@ has studied English ___ six months.",
+        "key": "for",
+        "wrong": "since",
+        "why": "Six months merupakan durasi."
+      },
+      {
+        "sentence": "@ joined the team two years ___.",
+        "key": "ago",
+        "wrong": "since",
+        "why": "Ago dihitung mundur dari waktu bicara."
+      }
+    ]
+  },
+  {
+    "id": "past-perfect",
+    "level": "B1",
+    "name": "Past perfect",
+    "group": "Tenses & time",
+    "ref": "M 15; A 3",
+    "rule": "Had + V3 menyatakan peristiwa yang sudah selesai sebelum titik waktu lampau lain. Urutan dengan before/after kadang cukup memakai simple past; past perfect dipakai untuk menegaskan kejadian yang lebih dahulu.",
+    "forms": ["had finished before", "had already left"],
+    "task": "Ceritakan urutan masalah dan solusi proyek.",
+    "questions": [
+      {
+        "sentence": "By the time the meeting began, @ ___ the report.",
+        "key": "had completed",
+        "wrong": "has completed",
+        "why": "Referensi waktunya lampau; hasil sudah selesai sebelumnya."
+      },
+      {
+        "sentence": "@ learned that the course ___ before the announcement.",
+        "key": "had closed",
+        "wrong": "has closed",
+        "why": "Penutupan lebih dahulu dari peristiwa lampau."
+      },
+      {
+        "sentence": "@ had ___ the files before the crash.",
+        "key": "saved",
+        "wrong": "save",
+        "why": "Had diikuti V3."
+      }
+    ]
+  },
+  {
+    "id": "past-perfect-cont",
+    "level": "B2",
+    "name": "Past perfect continuous",
+    "group": "Tenses & time",
+    "ref": "M 16; A 3",
+    "rule": "Had been + V-ing menjelaskan lamanya aktivitas hingga titik lampau atau penyebab kondisi pada saat itu. Had + V3 menekankan hasil selesai.",
+    "forms": ["had been working for hours", "had finished the task"],
+    "task": "Deskripsikan penyebab kelelahan atau kondisi sebelumnya.",
+    "questions": [
+      {
+        "sentence": "@ felt exhausted because they ___ all night.",
+        "key": "had been working",
+        "wrong": "have been working",
+        "why": "Aktivitas mendahului kondisi lampau."
+      },
+      {
+        "sentence": "Before the exam began, @ had been ___ for weeks.",
+        "key": "studying",
+        "wrong": "studied",
+        "why": "Past perfect continuous menggunakan -ing."
+      },
+      {
+        "sentence": "By noon, @ ___ all five drafts.",
+        "key": "had finished",
+        "wrong": "had been finishing",
+        "why": "Jumlah kelima draft menekankan hasil selesai."
+      }
+    ]
+  },
+  {
+    "id": "future-will",
+    "level": "A2",
+    "name": "Will, shall & going to",
+    "group": "Tenses & time",
+    "ref": "M 20–23; A 4",
+    "rule": "Will untuk keputusan langsung, janji, serta prediksi umum. Going to untuk niat yang sudah dibuat atau prediksi berlandaskan bukti. Shall lazim pada tawaran/saran dengan I/we; tidak wajib pada future.",
+    "forms": ["will + V", "am/is/are going to + V", "shall we ...?"],
+    "task": "Ceritakan target dan rencana studi yang konkret.",
+    "questions": [
+      {
+        "sentence": "@ has already decided and is ___ apply next year.",
+        "key": "going to",
+        "wrong": "will",
+        "why": "Is going to menandai rencana yang sudah dibuat."
+      },
+      {
+        "sentence": "@ believes the system will ___ more efficient.",
+        "key": "be",
+        "wrong": "is",
+        "why": "Will selalu diikuti V1."
+      },
+      {
+        "sentence": "@ asks, ___ we start now?",
+        "key": "shall",
+        "wrong": "are",
+        "why": "Shall we mengajukan saran."
+      }
+    ]
+  },
+  {
+    "id": "future-present",
+    "level": "B1",
+    "name": "Future appointments & timetables",
+    "group": "Tenses & time",
+    "ref": "M 19; A 4",
+    "rule": "Present continuous dapat menyatakan pengaturan yang sudah dijadwalkan; simple present untuk jadwal tetap seperti kereta atau kelas. Tambahkan penanda waktu mendatang agar makna jelas.",
+    "forms": ["is meeting tomorrow", "the train leaves at six"],
+    "task": "Jadwalkan interview dan kelas secara natural.",
+    "questions": [
+      {
+        "sentence": "@ ___ the mentor tomorrow; the appointment is confirmed.",
+        "key": "is meeting",
+        "wrong": "met",
+        "why": "Pengaturan masa depan yang sudah pasti."
+      },
+      {
+        "sentence": "@ says the train ___ at 6 tomorrow according to the timetable.",
+        "key": "leaves",
+        "wrong": "left",
+        "why": "Jadwal resmi dapat memakai simple present."
+      },
+      {
+        "sentence": "@ and I ___ the recruiter next Monday.",
+        "key": "are meeting",
+        "wrong": "was meeting",
+        "why": "Subjek jamak dengan appointment mendatang."
+      }
+    ]
+  },
+  {
+    "id": "future-perfect",
+    "level": "B2",
+    "name": "Future continuous & future perfect",
+    "group": "Tenses & time",
+    "ref": "M 24; A 4",
+    "rule": "Will be + -ing menunjukkan aktivitas berlangsung pada waktu mendatang. Will have + V3 menunjukkan hasil yang selesai sebelum batas waktu mendatang. Will have been + -ing menekankan durasi hingga titik mendatang.",
+    "forms": ["will be working", "will have finished", "will have been studying"],
+    "task": "Buat proyeksi hasil studi sampai Oktober 2027.",
+    "questions": [
+      {
+        "sentence": "At 9 tomorrow, @ ___ in a workshop.",
+        "key": "will be working",
+        "wrong": "will have worked",
+        "why": "At 9 menunjukkan kegiatan sedang berlangsung."
+      },
+      {
+        "sentence": "By next Friday, @ will have ___ the report.",
+        "key": "completed",
+        "wrong": "complete",
+        "why": "Future perfect membutuhkan V3."
+      },
+      {
+        "sentence": "By June, @ will have been ___ for six months.",
+        "key": "studying",
+        "wrong": "studied",
+        "why": "Durasi hingga masa depan memakai perfect continuous."
+      }
+    ]
+  },
+  {
+    "id": "time-clauses",
+    "level": "B1",
+    "name": "When, before, until & as soon as",
+    "group": "Tenses & time",
+    "ref": "M 25, 120; A 4, 17",
+    "rule": "Pada adverb clause of time yang merujuk masa depan, gunakan present form setelah when, before, after, until atau as soon as. Main clause boleh memakai will. Present perfect dalam time clause dapat menekankan penyelesaian.",
+    "forms": ["I'll call when I arrive", "after I have finished"],
+    "task": "Rencanakan langkah setelah tenggat.",
+    "questions": [
+      {
+        "sentence": "@ will call as soon as the session ___.",
+        "key": "ends",
+        "wrong": "will end",
+        "why": "Time clause future memakai present simple."
+      },
+      {
+        "sentence": "@ will wait until the tutor ___.",
+        "key": "arrives",
+        "wrong": "will arrive",
+        "why": "Until menandai batas waktu dengan present."
+      },
+      {
+        "sentence": "@ will submit the draft after they have ___ it.",
+        "key": "checked",
+        "wrong": "check",
+        "why": "Perfect memerlukan past participle."
+      }
+    ]
+  },
+  {
+    "id": "ability",
+    "level": "A2",
+    "name": "Can, could & be able to",
+    "group": "Modals & conditionals",
+    "ref": "M 26–27; A 9",
+    "rule": "Can untuk kemampuan sekarang; could untuk kemampuan umum lampau atau kemungkinan. Be able to bisa menempati bentuk tense yang tidak dapat dipakai can, seperti will be able to. Untuk keberhasilan spesifik lampau, managed to sering lebih tepat.",
+    "forms": ["can + V", "could + V", "will be able to + V"],
+    "task": "Jelaskan kompetensi dan kemampuan yang sedang dibangun.",
+    "questions": [
+      {
+        "sentence": "@ can ___ Python.",
+        "key": "teach",
+        "wrong": "teaches",
+        "why": "Modal diikuti base verb."
+      },
+      {
+        "sentence": "@ will ___ to teach advanced classes next year.",
+        "key": "be able",
+        "wrong": "can",
+        "why": "Tidak menggabungkan will dengan can."
+      },
+      {
+        "sentence": "@ managed ___ the issue yesterday.",
+        "key": "to resolve",
+        "wrong": "resolve",
+        "why": "Manage diikuti to-infinitive."
+      }
+    ]
+  },
+  {
+    "id": "possibility",
+    "level": "B1",
+    "name": "May, might, could & deduction",
+    "group": "Modals & conditionals",
+    "ref": "M 28–30; A 9–10",
+    "rule": "May/might/could menunjukkan kemungkinan; must menyatakan dugaan kuat berdasarkan bukti; can't menyatakan dugaan bahwa sesuatu mustahil. Jangan memakai may dengan verb berakhiran -s.",
+    "forms": ["may be", "must be", "can't be"],
+    "task": "Kurangi klaim terlalu mutlak dalam Task 2.",
+    "questions": [
+      {
+        "sentence": "@ thinks the change may ___ costs.",
+        "key": "reduce",
+        "wrong": "reduces",
+        "why": "Modal diikuti V1."
+      },
+      {
+        "sentence": "@ sees the lights on and concludes someone must ___ inside.",
+        "key": "be",
+        "wrong": "is",
+        "why": "Must + base verb menyatakan inferensi kuat."
+      },
+      {
+        "sentence": "@ says the result cannot ___ correct.",
+        "key": "be",
+        "wrong": "been",
+        "why": "Cannot diikuti base form."
+      }
+    ]
+  },
+  {
+    "id": "obligation",
+    "level": "B1",
+    "name": "Must, have to, mustn't & needn't",
+    "group": "Modals & conditionals",
+    "ref": "M 31–32; A 9",
+    "rule": "Must/have to sama-sama menyatakan kewajiban. Mustn't melarang; don't have to atau needn't menyatakan tidak wajib. Had to untuk kewajiban lampau; must tidak memiliki bentuk past yang mandiri.",
+    "forms": ["must wear", "must not enter", "doesn't have to attend"],
+    "task": "Jelaskan aturan ujian atau tempat kerja.",
+    "questions": [
+      {
+        "sentence": "@ mustn't ___ a phone into the exam room.",
+        "key": "bring",
+        "wrong": "brought",
+        "why": "Mustn't + base verb adalah larangan."
+      },
+      {
+        "sentence": "@ doesn't have to ___ the optional session.",
+        "key": "attend",
+        "wrong": "attends",
+        "why": "Does + have to + V1."
+      },
+      {
+        "sentence": "Yesterday, @ ___ submit the mandatory form.",
+        "key": "had to",
+        "wrong": "has to",
+        "why": "Kewajiban pada waktu lampau."
+      }
+    ]
+  },
+  {
+    "id": "advice",
+    "level": "B1",
+    "name": "Should, ought to, had better & it's time",
+    "group": "Modals & conditionals",
+    "ref": "M 33–35; A 9",
+    "rule": "Should/ought to memberi saran. Had better + V menyiratkan konsekuensi jika saran diabaikan. It's time + subjek + past form memberi makna saatnya melakukan sesuatu sekarang.",
+    "forms": ["should revise", "had better leave", "it's time we started"],
+    "task": "Beri rekomendasi di Task 2 tanpa terdengar memerintah.",
+    "questions": [
+      {
+        "sentence": "@ should ___ the grammar notes.",
+        "key": "review",
+        "wrong": "reviews",
+        "why": "Should langsung diikuti V1."
+      },
+      {
+        "sentence": "@ had better ___ soon, or the office will close.",
+        "key": "leave",
+        "wrong": "to leave",
+        "why": "Had better tidak diikuti to."
+      },
+      {
+        "sentence": "@ says it is time we ___ the meeting.",
+        "key": "started",
+        "wrong": "will start",
+        "why": "It's time + past form menyampaikan kebutuhan sekarang."
+      }
+    ]
+  },
+  {
+    "id": "requests",
+    "level": "B1",
+    "name": "Polite requests, offers & preferences",
+    "group": "Modals & conditionals",
+    "ref": "M 36–37, 59; A 9",
+    "rule": "Could you/Would you + V untuk permintaan sopan. Would like + to-infinitive untuk keinginan. Would rather + V1 untuk preferensi; jika subjek berikut berbeda, past form lazim digunakan.",
+    "forms": ["Could you help?", "would like to", "would rather stay"],
+    "task": "Simulasikan permintaan profesional saat interview.",
+    "questions": [
+      {
+        "sentence": "@ would like ___ the team.",
+        "key": "to join",
+        "wrong": "joining",
+        "why": "Would like + to-infinitive."
+      },
+      {
+        "sentence": "@ asked, Could you ___ the file?",
+        "key": "send",
+        "wrong": "to send",
+        "why": "Modal could + V1."
+      },
+      {
+        "sentence": "@ would rather ___ at home today.",
+        "key": "work",
+        "wrong": "to work",
+        "why": "Would rather + base verb."
+      }
+    ]
+  },
+  {
+    "id": "past-modals",
+    "level": "B2",
+    "name": "Modal perfect: must have, might have, should have",
+    "group": "Modals & conditionals",
+    "ref": "M 27–30, 33; A 10",
+    "rule": "Modal + have + V3 membahas keadaan atau tindakan lampau. Must have menandai deduksi kuat; might have kemungkinan; should have saran yang terkait masa lalu, sering berarti tindakan yang semestinya dilakukan.",
+    "forms": ["must have left", "might have missed", "should have checked"],
+    "task": "Evaluasi keputusan dan dugaan tentang masa lalu.",
+    "questions": [
+      {
+        "sentence": "@ should have ___ the instructions earlier.",
+        "key": "read",
+        "wrong": "reading",
+        "why": "Modal perfect memakai V3."
+      },
+      {
+        "sentence": "@ thinks the team might have ___ the message.",
+        "key": "missed",
+        "wrong": "miss",
+        "why": "Have setelah modal diikuti V3."
+      },
+      {
+        "sentence": "@ cannot find the keys and says they must have ___ them at home.",
+        "key": "left",
+        "wrong": "leave",
+        "why": "Deduksi tentang kejadian lampau."
+      }
+    ]
+  },
+  {
+    "id": "zero-first",
+    "level": "B1",
+    "name": "Zero & first conditional",
+    "group": "Modals & conditionals",
+    "ref": "M 38; A 20",
+    "rule": "Zero conditional menyatakan hubungan umum: if + present, present. First conditional membahas kemungkinan nyata mendatang: if + present, will/modal/imperative. Jangan otomatis menggunakan will dalam if-clause.",
+    "forms": ["if water freezes, it expands", "if it rains, we'll stay"],
+    "task": "Jelaskan aturan, konsekuensi dan solusi realistis.",
+    "questions": [
+      {
+        "sentence": "@ will join if the course ___ affordable.",
+        "key": "is",
+        "wrong": "will be",
+        "why": "First conditional memakai present di if-clause."
+      },
+      {
+        "sentence": "@ explains that if water reaches 0°C under normal conditions, it ___.",
+        "key": "freezes",
+        "wrong": "would freeze",
+        "why": "Hubungan umum memakai present simple."
+      },
+      {
+        "sentence": "If @ needs help, they can ___ a tutor.",
+        "key": "contact",
+        "wrong": "contacts",
+        "why": "Can diikuti V1."
+      }
+    ]
+  },
+  {
+    "id": "third-conditional",
+    "level": "B2",
+    "name": "Third conditional",
+    "group": "Modals & conditionals",
+    "ref": "M 40; A 20",
+    "rule": "If + had + V3 menyatakan kondisi masa lalu yang tidak terjadi; would have + V3 menyatakan akibat hipotetis lampau. Could/might have memberi kemungkinan.",
+    "forms": ["if I had known, I would have acted"],
+    "task": "Refleksikan kegagalan atau peluang yang terlewat.",
+    "questions": [
+      {
+        "sentence": "If @ had studied more, they would have ___ the exam.",
+        "key": "passed",
+        "wrong": "pass",
+        "why": "Would have memerlukan V3."
+      },
+      {
+        "sentence": "If @ ___ earlier, they might have caught the train.",
+        "key": "had left",
+        "wrong": "left",
+        "why": "Kondisi kontra-fakta lampau memakai past perfect."
+      },
+      {
+        "sentence": "@ would have attended if they had ___ about the event.",
+        "key": "known",
+        "wrong": "knew",
+        "why": "Had diikuti V3."
+      }
+    ]
+  },
+  {
+    "id": "wish",
+    "level": "B2",
+    "name": "Wish, if only & would",
+    "group": "Modals & conditionals",
+    "ref": "M 39–41; A 20",
+    "rule": "Wish + past form menyatakan situasi sekarang yang ingin berbeda. Wish + past perfect untuk penyesalan lampau. Wish + would untuk perubahan perilaku/keadaan yang diharapkan; hope untuk harapan terbuka.",
+    "forms": ["wish I had", "wish I had studied", "wish it would stop"],
+    "task": "Jelaskan harapan dan perbaikan tanpa mengubah fakta.",
+    "questions": [
+      {
+        "sentence": "@ wishes they ___ more free time now.",
+        "key": "had",
+        "wrong": "have",
+        "why": "Wish tentang kondisi sekarang memakai past form."
+      },
+      {
+        "sentence": "@ wishes they had ___ the course earlier.",
+        "key": "started",
+        "wrong": "start",
+        "why": "Penyesalan lampau memakai past perfect."
+      },
+      {
+        "sentence": "@ wishes the noise would ___.",
+        "key": "stop",
+        "wrong": "stops",
+        "why": "Wish + would + V1."
+      }
+    ]
+  },
+  {
+    "id": "unless-provided",
+    "level": "B2",
+    "name": "Unless, provided that & as long as",
+    "group": "Modals & conditionals",
+    "ref": "M 114–115; A 20",
+    "rule": "Unless berarti except if dan biasanya tidak memerlukan not tambahan. Provided/as long as menetapkan syarat. In case menyatakan langkah antisipasi, bukan syarat yang sama.",
+    "forms": ["unless ...", "provided that ...", "in case ..."],
+    "task": "Jelaskan syarat penerimaan, beasiswa, atau kebijakan.",
+    "questions": [
+      {
+        "sentence": "@ will not attend unless the fee is ___.",
+        "key": "reduced",
+        "wrong": "reduce",
+        "why": "Is + V3 pada syarat pasif."
+      },
+      {
+        "sentence": "@ will bring a charger in case the battery ___.",
+        "key": "runs out",
+        "wrong": "will run out",
+        "why": "In case + present untuk antisipasi mendatang."
+      },
+      {
+        "sentence": "@ can join provided that they ___ the form.",
+        "key": "submit",
+        "wrong": "will submit",
+        "why": "Syarat future memakai present."
+      }
+    ]
+  },
+  {
+    "id": "conditional-inversion",
+    "level": "C1",
+    "name": "Formal conditional inversion",
+    "group": "Modals & conditionals",
+    "ref": "A 20; M 38–40",
+    "rule": "Dalam register formal, hilangkan if dengan memindahkan had, were, atau should ke depan subjek. Had + S + V3 menyatakan kondisi lampau; were + S + to V menyatakan kemungkinan hipotetis; should + S + V untuk kemungkinan formal.",
+    "forms": ["Had I known ...", "Were it to fail ...", "Should you need ..."],
+    "task": "Latih variasi formal tanpa memaksakannya setiap paragraf.",
+    "questions": [
+      {
+        "sentence": "Had @ ___ earlier, the result might have changed.",
+        "key": "arrived",
+        "wrong": "arrive",
+        "why": "Had + subjek + V3 menggantikan if + past perfect."
+      },
+      {
+        "sentence": "Should @ ___ assistance, the team can help.",
+        "key": "need",
+        "wrong": "needs",
+        "why": "Should + base verb."
+      },
+      {
+        "sentence": "Were @ to ___ the offer, the team would adapt.",
+        "key": "decline",
+        "wrong": "declined",
+        "why": "Were + to-infinitive mengambil base verb."
+      }
+    ]
+  },
+  {
+    "id": "passive-forms",
+    "level": "B1",
+    "name": "Passive across tenses & modals",
+    "group": "Voice & reporting",
+    "ref": "M 42–44; A 11",
+    "rule": "Pasif memakai be sesuai tense + V3. Continuous pasif menggunakan being; perfect pasif menggunakan been. Modal pasif memakai modal + be + V3. By-agent hanya jika pelaku penting.",
+    "forms": ["is being tested", "has been tested", "should be tested"],
+    "task": "Deskripsikan tahapan proses Academic Task 1.",
+    "questions": [
+      {
+        "sentence": "@ confirmed that the form has ___ approved.",
+        "key": "been",
+        "wrong": "being",
+        "why": "Perfect passive memakai been."
+      },
+      {
+        "sentence": "@ said the prototype is ___ tested now.",
+        "key": "being",
+        "wrong": "been",
+        "why": "Continuous passive memakai being."
+      },
+      {
+        "sentence": "@ suggests the files should ___ reviewed.",
+        "key": "be",
+        "wrong": "been",
+        "why": "Modal passive memakai be + V3."
+      }
+    ]
+  },
+  {
+    "id": "causative",
+    "level": "B2",
+    "name": "Causative have, get, make & let",
+    "group": "Voice & reporting",
+    "ref": "M 46, 55; A 15",
+    "rule": "Have/get + object + V3 untuk layanan yang dilakukan orang lain. Have + person + V dan get + person + to V menyatakan meminta seseorang melakukan aksi. Make/let + person + V (bare infinitive).",
+    "forms": ["have the screen repaired", "get someone to fix", "let them go"],
+    "task": "Ceritakan ketika meminta bantuan teknis.",
+    "questions": [
+      {
+        "sentence": "@ had the laptop ___.",
+        "key": "repaired",
+        "wrong": "repair",
+        "why": "Have + benda + V3 untuk layanan."
+      },
+      {
+        "sentence": "@ got the technician ___ the device.",
+        "key": "to check",
+        "wrong": "check",
+        "why": "Get + person + to-infinitive."
+      },
+      {
+        "sentence": "@ let the learners ___ their own projects.",
+        "key": "choose",
+        "wrong": "to choose",
+        "why": "Let + object + bare infinitive."
+      }
+    ]
+  },
+  {
+    "id": "impersonal-passive",
+    "level": "C1",
+    "name": "Impersonal reporting passive",
+    "group": "Voice & reporting",
+    "ref": "M 45; A 11–12",
+    "rule": "It is believed/reported that + klausa membuat sumber tidak menjadi fokus. Subject + is believed to + V atau to have + V3 melaporkan klaim tentang subjek. Tetap sebut sumber bila diperlukan.",
+    "forms": ["it is estimated that", "is believed to be", "is reported to have"],
+    "task": "Gunakan atribusi yang jelas pada argumen akademik.",
+    "questions": [
+      {
+        "sentence": "@ notes that the building is believed ___ old.",
+        "key": "to be",
+        "wrong": "being",
+        "why": "Subject + reporting passive + infinitive."
+      },
+      {
+        "sentence": "@ says it is estimated ___ costs will rise.",
+        "key": "that",
+        "wrong": "to",
+        "why": "Dummy it diikuti that-clause."
+      },
+      {
+        "sentence": "@ reports that the team is believed to have ___ early.",
+        "key": "left",
+        "wrong": "leave",
+        "why": "Perfect infinitive memakai have + V3."
+      }
+    ]
+  },
+  {
+    "id": "reported-speech",
+    "level": "B1",
+    "name": "Reported speech & backshift",
+    "group": "Voice & reporting",
+    "ref": "M 47–48; A 12",
+    "rule": "When reporting past speech, present sering berubah menjadi past, will menjadi would, past dapat menjadi past perfect. Ubah pronoun dan waktu bila sudut pandang berganti. Backshift tidak wajib jika fakta masih berlaku.",
+    "forms": ["said that", "told me that", "would ..."],
+    "task": "Laporkan feedback setelah latihan speaking.",
+    "questions": [
+      {
+        "sentence": "@ told me yesterday that they ___ busy at that moment.",
+        "key": "were",
+        "wrong": "are",
+        "why": "Konteks laporan lampau dan at that moment memakai backshift."
+      },
+      {
+        "sentence": "@ ___ me that the meeting had moved.",
+        "key": "told",
+        "wrong": "said",
+        "why": "Tell mengambil objek orang tanpa to."
+      },
+      {
+        "sentence": "@ said they would ___ the notes later.",
+        "key": "send",
+        "wrong": "sent",
+        "why": "Would diikuti base verb."
+      }
+    ]
+  },
+  {
+    "id": "reported-questions",
+    "level": "B2",
+    "name": "Indirect questions & reported requests",
+    "group": "Voice & reporting",
+    "ref": "M 50, 55; A 12",
+    "rule": "Pertanyaan tidak langsung memakai susunan kalimat pernyataan: subject sebelum verb. If/whether mengawali yes/no question; wh-word tetap untuk pertanyaan informasi. Request: asked + object + to V.",
+    "forms": ["asked where I lived", "asked whether", "asked me to wait"],
+    "task": "Latih pertanyaan interview yang sopan.",
+    "questions": [
+      {
+        "sentence": "@ asked where the office ___.",
+        "key": "was",
+        "wrong": "was it",
+        "why": "Indirect question memakai subject sebelum verb."
+      },
+      {
+        "sentence": "@ wanted to know ___ the test was online.",
+        "key": "whether",
+        "wrong": "that",
+        "why": "Yes/no indirect question memakai whether/if."
+      },
+      {
+        "sentence": "@ asked me ___ the file.",
+        "key": "to resend",
+        "wrong": "resend",
+        "why": "Reported request memakai object + to V."
+      }
+    ]
+  },
+  {
+    "id": "tags",
+    "level": "B1",
+    "name": "Question tags & auxiliary replies",
+    "group": "Voice & reporting",
+    "ref": "M 51–52; A 5",
+    "rule": "Question tag biasanya menggunakan auxiliary dari main clause dengan polaritas berlawanan. Jika tidak ada auxiliary, gunakan do/does/did. Reply so/neither + auxiliary + subjek untuk menyatakan persetujuan.",
+    "forms": ["isn't it?", "don't you?", "so do I", "neither can I"],
+    "task": "Latih konfirmasi dalam percakapan, bukan essay formal.",
+    "questions": [
+      {
+        "sentence": "@ is ready, ___ they?",
+        "key": "aren't",
+        "wrong": "don't",
+        "why": "Singular they mengambil are dalam tag."
+      },
+      {
+        "sentence": "@ studied yesterday, ___ they?",
+        "key": "didn't",
+        "wrong": "weren't",
+        "why": "Simple past verb tindakan memakai did."
+      },
+      {
+        "sentence": "@ can speak English, and so ___ I.",
+        "key": "can",
+        "wrong": "do",
+        "why": "Gunakan modal yang sama."
+      }
+    ]
+  },
+  {
+    "id": "noun-clauses",
+    "level": "B1",
+    "name": "Noun clauses: that, whether & wh",
+    "group": "Clauses & coherence",
+    "ref": "A 12; M 50",
+    "rule": "Noun clause dapat menjadi subjek, objek atau complement. That menyatakan proposisi; whether menunjukkan ketidakpastian atau alternatif; wh-clause menyatakan informasi. Pakai urutan S + V dalam klausa embedded.",
+    "forms": ["I believe that ...", "whether ... matters", "what ..."],
+    "task": "Buat argumen dengan klausa sebagai objek.",
+    "questions": [
+      {
+        "sentence": "@ believes ___ regular practice helps.",
+        "key": "that",
+        "wrong": "what",
+        "why": "That memperkenalkan pernyataan lengkap."
+      },
+      {
+        "sentence": "@ does not know ___ the course will continue.",
+        "key": "whether",
+        "wrong": "that",
+        "why": "Whether menandai pertanyaan ya/tidak."
+      },
+      {
+        "sentence": "@ explained what the students ___.",
+        "key": "needed",
+        "wrong": "did they need",
+        "why": "Embedded wh-clause memakai urutan pernyataan."
+      }
+    ]
+  },
+  {
+    "id": "subjunctive",
+    "level": "C1",
+    "name": "Mandative subjunctive",
+    "group": "Clauses & coherence",
+    "ref": "A 12",
+    "rule": "Sesudah suggest, recommend, insist atau important dalam makna usulan/kewajiban, that-clause formal dapat memakai base form tanpa -s; British English juga menggunakan should + V. Jangan menyamakan dengan suggest that dalam arti menunjukkan bukti.",
+    "forms": ["recommend that she attend", "essential that it be checked"],
+    "task": "Tulis rekomendasi kebijakan akademik.",
+    "questions": [
+      {
+        "sentence": "@ recommends that each learner ___ daily.",
+        "key": "practise",
+        "wrong": "practises",
+        "why": "Mandative subjunctive memakai base verb."
+      },
+      {
+        "sentence": "@ insists that the document ___ checked.",
+        "key": "be",
+        "wrong": "is",
+        "why": "Base form be pada usulan formal."
+      },
+      {
+        "sentence": "@ recommends that the team should ___ the process.",
+        "key": "review",
+        "wrong": "reviews",
+        "why": "Should + base verb."
+      }
+    ]
+  },
+  {
+    "id": "defining-relative",
+    "level": "B1",
+    "name": "Defining relative clauses & omitted objects",
+    "group": "Clauses & coherence",
+    "ref": "M 92–93; A 13",
+    "rule": "Klausa relatif defining mengidentifikasi noun yang dimaksud. Who/that untuk orang, which/that untuk benda. Relative pronoun objek dapat dihilangkan; relative pronoun subjek tidak dapat dihilangkan.",
+    "forms": ["the tutor who teaches", "the book (that) I read"],
+    "task": "Gabungkan dua ide tanpa mengulang noun.",
+    "questions": [
+      {
+        "sentence": "@ met the tutor ___ teaches Python.",
+        "key": "who",
+        "wrong": "whom",
+        "why": "Relative pronoun sebagai subjek memakai who."
+      },
+      {
+        "sentence": "@ read the article that she ___.",
+        "key": "recommended",
+        "wrong": "recommended it",
+        "why": "Relative object sudah dirujuk oleh that."
+      },
+      {
+        "sentence": "@ reviewed a tool ___ improves access.",
+        "key": "that",
+        "wrong": "where",
+        "why": " tool merupakan subjek dari improves."
+      }
+    ]
+  },
+  {
+    "id": "nondefining-relative",
+    "level": "B2",
+    "name": "Non-defining relatives & punctuation",
+    "group": "Clauses & coherence",
+    "ref": "M 95–96; A 13",
+    "rule": "Klausa non-defining menambah info yang tidak menentukan identitas rujukan. Gunakan koma dan who/which/whose, bukan that. Which juga dapat merujuk seluruh klausa sebelumnya.",
+    "forms": ["my tutor, who ...", "the tool, which ..."],
+    "task": "Tambah keterangan penting tanpa membuat kalimat berantakan.",
+    "questions": [
+      {
+        "sentence": "@ visited Paris, ___ is the capital of France.",
+        "key": "which",
+        "wrong": "that",
+        "why": "Non-defining untuk benda/tempat memakai which."
+      },
+      {
+        "sentence": "@ thanked Lina, ___ had helped with the task.",
+        "key": "who",
+        "wrong": "that",
+        "why": "Non-defining orang tidak menggunakan that."
+      },
+      {
+        "sentence": "@ missed the bus, ___ delayed the meeting.",
+        "key": "which",
+        "wrong": "what",
+        "why": "Which dapat merujuk peristiwa seluruh klausa sebelumnya."
+      }
+    ]
+  },
+  {
+    "id": "relative-possessive",
+    "level": "B2",
+    "name": "Whose, whom, where & when",
+    "group": "Clauses & coherence",
+    "ref": "M 94; A 13",
+    "rule": "Whose menunjukkan relasi kepemilikan; whom formal sebagai objek orang. Where berarti in/at which untuk lokasi; when berarti at/on/in which untuk waktu. Jangan memilih where jika gap-nya adalah subjek.",
+    "forms": ["whose work", "to whom", "the place where", "the year when"],
+    "task": "Deskripsikan orang dan tempat untuk Speaking Part 2.",
+    "questions": [
+      {
+        "sentence": "@ met a designer ___ work inspired the team.",
+        "key": "whose",
+        "wrong": "who",
+        "why": "Whose menerangkan kepemilikan work."
+      },
+      {
+        "sentence": "@ described the room ___ the test took place.",
+        "key": "where",
+        "wrong": "which",
+        "why": "Gap menyatakan lokasi, bukan objek."
+      },
+      {
+        "sentence": "@ met the tutor to ___ the letter was addressed.",
+        "key": "whom",
+        "wrong": "who",
+        "why": "Dalam register formal sesudah preposition gunakan whom."
+      }
+    ]
+  },
+  {
+    "id": "reduced-relative",
+    "level": "C1",
+    "name": "Reduced relative clauses",
+    "group": "Clauses & coherence",
+    "ref": "M 97; A 13",
+    "rule": "Relative clause subject yang aktif dapat direduksi menjadi -ing; yang pasif menjadi V3. Pastikan modifier dekat noun yang diterangkan. Tidak semua klausa dapat direduksi tanpa perubahan makna.",
+    "forms": ["people attending ...", "reports published ..."],
+    "task": "Ringkas noun phrase untuk Writing Task 1.",
+    "questions": [
+      {
+        "sentence": "@ helped the learners ___ in the lab.",
+        "key": "working",
+        "wrong": "worked",
+        "why": "Learners melakukan aksi; gunakan -ing."
+      },
+      {
+        "sentence": "@ read the reports ___ by the team.",
+        "key": "published",
+        "wrong": "publishing",
+        "why": "Reports menerima aksi; gunakan V3."
+      },
+      {
+        "sentence": "@ reviewed the equipment ___ in the trial.",
+        "key": "used",
+        "wrong": "using",
+        "why": "Equipment digunakan, bukan melakukan aksi."
+      }
+    ]
+  },
+  {
+    "id": "coordination",
+    "level": "B1",
+    "name": "Coordinating conjunctions & comma",
+    "group": "Clauses & coherence",
+    "ref": "A 16; M 113",
+    "rule": "And menghubungkan tambahan, but kontras, or pilihan, so akibat, yet kontras tak terduga. Dua independent clauses biasanya memakai koma sebelum conjunction. Jangan pakai comma splice.",
+    "forms": ["clause, but clause", "clause, so clause"],
+    "task": "Hubungkan dua poin argumentasi yang seimbang.",
+    "questions": [
+      {
+        "sentence": "@ wanted to attend, ___ the class was full.",
+        "key": "but",
+        "wrong": "so",
+        "why": "Kelas penuh berlawanan dengan keinginan hadir."
+      },
+      {
+        "sentence": "@ was tired, ___ they decided to rest.",
+        "key": "so",
+        "wrong": "but",
+        "why": "Istirahat merupakan akibat kelelahan."
+      },
+      {
+        "sentence": "@ could stay home ___ study at the library instead.",
+        "key": "or",
+        "wrong": "so",
+        "why": "Or memperkenalkan alternatif."
+      }
+    ]
+  },
+  {
+    "id": "parallelism",
+    "level": "B2",
+    "name": "Parallel structure & correlative pairs",
+    "group": "Clauses & coherence",
+    "ref": "A 16; M 89",
+    "rule": "Saat menyusun daftar atau pasangan both/and, either/or, not only/but also, gunakan struktur gramatikal yang sejajar. Koordinasikan noun dengan noun, gerund dengan gerund, klausa dengan klausa.",
+    "forms": ["reading, writing and speaking", "both X and Y"],
+    "task": "Perbaiki daftar kemampuan dan argumen Task 2.",
+    "questions": [
+      {
+        "sentence": "@ enjoys teaching, designing and ___ materials.",
+        "key": "developing",
+        "wrong": "to develop",
+        "why": "Daftar gerund harus sejajar."
+      },
+      {
+        "sentence": "@ aims to learn Python and ___ a product.",
+        "key": "build",
+        "wrong": "building",
+        "why": "To dapat dibagikan ke dua base verb."
+      },
+      {
+        "sentence": "@ is both a teacher ___ a designer.",
+        "key": "and",
+        "wrong": "or",
+        "why": "Both berpasangan dengan and."
+      }
+    ]
+  },
+  {
+    "id": "adverb-time",
+    "level": "B1",
+    "name": "While, as, during & for",
+    "group": "Clauses & coherence",
+    "ref": "M 116, 119–120; A 17",
+    "rule": "While/as diikuti klausa yang menandai waktu bersamaan. During diikuti noun phrase tentang periode/peristiwa, for menunjukkan lama durasi. Until menunjukkan keberlangsungan hingga titik akhir.",
+    "forms": ["while I studied", "during the class", "for an hour"],
+    "task": "Jelaskan urutan dan durasi peristiwa.",
+    "questions": [
+      {
+        "sentence": "@ took notes ___ the lecture.",
+        "key": "during",
+        "wrong": "while",
+        "why": "Lecture adalah noun, bukan klausa."
+      },
+      {
+        "sentence": "@ listened ___ the tutor explained.",
+        "key": "while",
+        "wrong": "during",
+        "why": "Subjek dan verb membentuk klausa."
+      },
+      {
+        "sentence": "@ studied ___ three hours.",
+        "key": "for",
+        "wrong": "during",
+        "why": "Three hours menyatakan durasi."
+      }
+    ]
+  },
+  {
+    "id": "purpose",
+    "level": "B1",
+    "name": "Purpose: to, for & so that",
+    "group": "Clauses & coherence",
+    "ref": "M 64; A 15, 17",
+    "rule": "To + V menyatakan tujuan tindakan dengan subjek yang sama. For + noun/-ing dapat menyebut fungsi atau penggunaan. So that + klausa cocok ketika tujuan memiliki subjek sendiri.",
+    "forms": ["study to improve", "a tool for learning", "so that students can"],
+    "task": "Jelaskan tujuan proyek dan intervensi pendidikan.",
+    "questions": [
+      {
+        "sentence": "@ attended the course ___ improve their writing.",
+        "key": "to",
+        "wrong": "for",
+        "why": "Tujuan tindakan pakai to-infinitive."
+      },
+      {
+        "sentence": "@ developed a tool for ___ vocabulary.",
+        "key": "reviewing",
+        "wrong": "review",
+        "why": "Preposition for diikuti gerund dalam fungsi alat."
+      },
+      {
+        "sentence": "@ shared the link so that the team could ___ it.",
+        "key": "access",
+        "wrong": "accessed",
+        "why": "Modal could diikuti base verb."
+      }
+    ]
+  },
+  {
+    "id": "result",
+    "level": "B2",
+    "name": "So...that, such...that & result connectors",
+    "group": "Clauses & coherence",
+    "ref": "M 102; A 17, 19",
+    "rule": "So + adjective/adverb + that; such + (a/an) + adjective + noun + that. Therefore dan consequently merupakan linking adverbs, bukan coordinating conjunctions; pisahkan klausa memakai titik atau semicolon.",
+    "forms": ["so clear that", "such a clear guide that", "therefore"],
+    "task": "Tulis sebab akibat yang kuat dengan contoh.",
+    "questions": [
+      {
+        "sentence": "@ wrote ___ a clear guide that everyone understood it.",
+        "key": "such",
+        "wrong": "so",
+        "why": "Noun phrase a clear guide membutuhkan such."
+      },
+      {
+        "sentence": "@ was ___ tired that they stopped studying.",
+        "key": "so",
+        "wrong": "such",
+        "why": "Adjective tired langsung setelah so."
+      },
+      {
+        "sentence": "@ made several errors; therefore, they ___ the text.",
+        "key": "revised",
+        "wrong": "revising",
+        "why": "Setelah therefore harus ada klausa lengkap."
+      }
+    ]
+  },
+  {
+    "id": "reduced-adverb",
+    "level": "C1",
+    "name": "Reduced adverb clauses & dangling modifiers",
+    "group": "Clauses & coherence",
+    "ref": "A 18; M 68",
+    "rule": "Jika subjek dua klausa sama, klausa waktu/sebab bisa disingkat menjadi participial phrase. Having + V3 menandai tindakan selesai lebih dahulu. Modifier pembuka harus merujuk subjek main clause.",
+    "forms": ["While studying, I ...", "Having finished, I ..."],
+    "task": "Periksa agar pembuka kalimat tidak merujuk subjek yang salah.",
+    "questions": [
+      {
+        "sentence": "Having ___ the draft, @ submitted it.",
+        "key": "checked",
+        "wrong": "checking",
+        "why": "Having + V3 menandai tindakan lebih dahulu."
+      },
+      {
+        "sentence": "While ___ notes, @ listened to the lecture.",
+        "key": "taking",
+        "wrong": "taken",
+        "why": "Subjek melakukan aksi aktif sehingga -ing."
+      },
+      {
+        "sentence": "___ by the tutor, @ revised the answer.",
+        "key": "encouraged",
+        "wrong": "encouraging",
+        "why": "Subjek menerima dorongan; gunakan passive participle."
+      }
+    ]
+  },
+  {
+    "id": "connectors",
+    "level": "B2",
+    "name": "Linking adverbs: however, moreover, therefore",
+    "group": "Clauses & coherence",
+    "ref": "A 19; M 113",
+    "rule": "However memberi kontras, moreover menambah alasan, therefore akibat. Karena linking adverb bukan conjunction, jangan menyambung dua klausa hanya dengan koma. Gunakan titik atau semicolon dan koma setelah linker awal.",
+    "forms": [". However, ...", "", "therefore, ..."],
+    "task": "Pilih linker berdasarkan logika antaride, bukan variasi semata.",
+    "questions": [
+      {
+        "sentence": "@ liked the proposal; ___, the budget was too small.",
+        "key": "however",
+        "wrong": "therefore",
+        "why": "Kekurangan anggaran mengontraskan kesukaan."
+      },
+      {
+        "sentence": "@ found a defect; ___, the product needed revision.",
+        "key": "therefore",
+        "wrong": "however",
+        "why": "Revisi adalah konsekuensi temuan cacat."
+      },
+      {
+        "sentence": "@ cited one benefit; ___, they presented another supporting reason.",
+        "key": "moreover",
+        "wrong": "nevertheless",
+        "why": "Alasan tambahan membutuhkan linker penambahan."
+      }
+    ]
+  },
+  {
+    "id": "fragments",
+    "level": "B1",
+    "name": "Sentence fragments & run-ons",
+    "group": "Clauses & coherence",
+    "ref": "A 16–19",
+    "rule": "Dependent clause tidak berdiri sendiri kecuali gaya percakapan tertentu. Pisahkan kalimat independen menggunakan period, semicolon, atau conjunction yang tepat. Kalimat panjang tidak otomatis menjadi kalimat kompleks yang baik.",
+    "forms": ["Because X, Y.", "X. Y.", "X, but Y."],
+    "task": "Audit essay agar tiap kalimat lengkap dan jelas.",
+    "questions": [
+      {
+        "sentence": "Because the lesson was difficult, @ ___ for help.",
+        "key": "asked",
+        "wrong": "asking",
+        "why": "Main clause membutuhkan verb finit."
+      },
+      {
+        "sentence": "@ prepared carefully, ___ the test went well.",
+        "key": "so",
+        "wrong": "however",
+        "why": "Coordinating conjunction so dapat mengikuti koma antar independent clause."
+      },
+      {
+        "sentence": "Although @ was tired, they ___ the task.",
+        "key": "finished",
+        "wrong": "finishing",
+        "why": "Although-clause perlu main clause dengan verb finit."
+      }
+    ]
+  },
+  {
+    "id": "verb-ing",
+    "level": "B1",
+    "name": "Verb + -ing",
+    "group": "Verb patterns",
+    "ref": "M 53, 58; A 14",
+    "rule": "Enjoy, avoid, suggest, finish, mind biasanya diikuti verb-ing; bukan to-infinitive. Gerund juga dapat berfungsi seperti noun sebagai subjek atau objek.",
+    "forms": ["enjoy learning", "avoid repeating", "suggest reviewing"],
+    "task": "Jelaskan strategi latihan yang efektif.",
+    "questions": [
+      {
+        "sentence": "@ enjoys ___ English.",
+        "key": "learning",
+        "wrong": "to learn",
+        "why": "Enjoy diikuti gerund."
+      },
+      {
+        "sentence": "@ suggested ___ the plan.",
+        "key": "changing",
+        "wrong": "to change",
+        "why": "Suggest + gerund untuk usulan tindakan."
+      },
+      {
+        "sentence": "@ avoids ___ unnecessary words.",
+        "key": "using",
+        "wrong": "to use",
+        "why": "Avoid membutuhkan gerund."
+      }
+    ]
+  },
+  {
+    "id": "meaning-change",
+    "level": "B2",
+    "name": "Remember, stop, try & regret",
+    "group": "Verb patterns",
+    "ref": "M 56–57; A 14–15",
+    "rule": "Remember doing = ingat pengalaman; remember to do = ingat kewajiban. Stop doing = berhenti aktivitas; stop to do = berhenti aktivitas lain untuk tujuan baru. Try doing = mencoba metode; try to do = berusaha melakukan.",
+    "forms": ["remember locking", "remember to lock", "stop talking", "try restarting"],
+    "task": "Jelaskan perbaikan kebiasaan dan strategi belajar.",
+    "questions": [
+      {
+        "sentence": "@ remembers ___ the door yesterday; the memory is clear.",
+        "key": "locking",
+        "wrong": "to lock",
+        "why": "Ingat pengalaman yang sudah terjadi."
+      },
+      {
+        "sentence": "@ stopped ___ when the teacher asked for silence.",
+        "key": "talking",
+        "wrong": "to talk",
+        "why": "Menghentikan aktivitas berbicara."
+      },
+      {
+        "sentence": "@ tried ___ the router as a possible solution.",
+        "key": "restarting",
+        "wrong": "to restart",
+        "why": "Mencoba metode untuk melihat hasilnya."
+      }
+    ]
+  },
+  {
+    "id": "used-to-ing",
+    "level": "B1",
+    "name": "Be used to & get used to",
+    "group": "Verb patterns",
+    "ref": "M 61; A 14",
+    "rule": "Be used to berarti terbiasa; get used to berarti proses menjadi terbiasa. To di sini preposition, jadi noun atau gerund. Berbeda dari used to + V untuk kebiasaan masa lalu.",
+    "forms": ["is used to working", "get used to the schedule", "used to work"],
+    "task": "Jelaskan bagaimana lo beradaptasi dengan kelas berbahasa Inggris.",
+    "questions": [
+      {
+        "sentence": "@ is used to ___ in English.",
+        "key": "teaching",
+        "wrong": "teach",
+        "why": "To merupakan preposition pada be used to."
+      },
+      {
+        "sentence": "@ is getting used to ___ earlier.",
+        "key": "waking up",
+        "wrong": "wake up",
+        "why": "Get used to + gerund."
+      },
+      {
+        "sentence": "@ used to ___ late before changing the routine.",
+        "key": "sleep",
+        "wrong": "sleeping",
+        "why": "Used to + V1 menunjukkan kebiasaan lampau."
+      }
+    ]
+  },
+  {
+    "id": "prep-patterns",
+    "level": "B2",
+    "name": "Verb + preposition + gerund",
+    "group": "Verb patterns",
+    "ref": "M 62–63; A 14",
+    "rule": "Pola depend on, insist on, succeed in, apologise for diikuti noun atau -ing. Worth dan no point in juga lazim dengan gerund. Hafalkan kolokasi utuh, bukan preposition lepas.",
+    "forms": ["succeed in doing", "insist on doing", "worth doing"],
+    "task": "Gunakan pola kerja dan studi dalam essay.",
+    "questions": [
+      {
+        "sentence": "@ succeeded in ___ the issue.",
+        "key": "solving",
+        "wrong": "solve",
+        "why": "Preposition in + gerund."
+      },
+      {
+        "sentence": "@ insisted on ___ the test again.",
+        "key": "taking",
+        "wrong": "take",
+        "why": "On + gerund setelah insist."
+      },
+      {
+        "sentence": "@ thinks the book is worth ___.",
+        "key": "reading",
+        "wrong": "to read",
+        "why": "Worth diikuti gerund."
+      }
+    ]
+  },
+  {
+    "id": "adj-infinitive",
+    "level": "B1",
+    "name": "Adjective + infinitive & adjective + prep",
+    "group": "Verb patterns",
+    "ref": "M 65–66; A 15",
+    "rule": "Adjective dapat diikuti to-infinitive (ready to, pleased to) atau preposition + noun/-ing (interested in, afraid of). Afraid to do sering menyatakan enggan bertindak; afraid of doing takut pada kemungkinan kejadian.",
+    "forms": ["ready to begin", "interested in learning", "afraid of failing"],
+    "task": "Nyatakan perasaan dan kesiapan dalam Speaking.",
+    "questions": [
+      {
+        "sentence": "@ is ready ___ the exam.",
+        "key": "to take",
+        "wrong": "taking",
+        "why": "Ready + to-infinitive."
+      },
+      {
+        "sentence": "@ is interested in ___ design.",
+        "key": "learning",
+        "wrong": "learn",
+        "why": "In + gerund."
+      },
+      {
+        "sentence": "@ is afraid of ___ an important deadline.",
+        "key": "missing",
+        "wrong": "miss",
+        "why": "Of + gerund."
+      }
+    ]
+  },
+  {
+    "id": "perception",
+    "level": "B2",
+    "name": "Perception verbs + object + V or -ing",
+    "group": "Verb patterns",
+    "ref": "M 67; A 15",
+    "rule": "See/hear/watch + object + bare infinitive menyoroti aksi dilihat sebagai keseluruhan; -ing menyoroti aksi sedang berlangsung. Pasif see/hear sering memakai to-infinitive.",
+    "forms": ["saw her enter", "saw her entering", "was seen to leave"],
+    "task": "Ceritakan apa yang lo lihat dalam situasi tertentu.",
+    "questions": [
+      {
+        "sentence": "@ saw the speaker ___ the room and leave immediately.",
+        "key": "enter",
+        "wrong": "to enter",
+        "why": "Active perception verb tidak memakai to sebelum bare infinitive."
+      },
+      {
+        "sentence": "@ heard the learners ___ when the bell rang.",
+        "key": "talking",
+        "wrong": "to talk",
+        "why": "Aksi berlangsung memakai -ing."
+      },
+      {
+        "sentence": "@ was seen ___ the building.",
+        "key": "to enter",
+        "wrong": "enter",
+        "why": "Passive perception construction menggunakan to-infinitive."
+      }
+    ]
+  },
+  {
+    "id": "participles",
+    "level": "B2",
+    "name": "Participles, perfect gerunds & passive gerunds",
+    "group": "Verb patterns",
+    "ref": "M 68; A 15, 18",
+    "rule": "Gerund dapat memakai being + V3 untuk aksi yang diterima, atau having + V3 untuk kejadian yang lebih dahulu. Participle opener -ing aktif; -ed pasif. Jaga subjek dan urutan waktu.",
+    "forms": ["enjoy being taught", "admit having made", "walking into ..."],
+    "task": "Perluas variasi struktur tanpa mengorbankan akurasi.",
+    "questions": [
+      {
+        "sentence": "@ dislikes being ___ in meetings.",
+        "key": "interrupted",
+        "wrong": "interrupt",
+        "why": "Passive gerund memakai being + V3."
+      },
+      {
+        "sentence": "@ admitted having ___ an error.",
+        "key": "made",
+        "wrong": "make",
+        "why": "Perfect gerund memiliki having + V3."
+      },
+      {
+        "sentence": "@ enjoys ___ useful feedback.",
+        "key": "receiving",
+        "wrong": "receive",
+        "why": "Enjoy + gerund aktif."
+      }
+    ]
+  },
+  {
+    "id": "ed-ing",
+    "level": "A2",
+    "name": "Adjectives -ed vs -ing",
+    "group": "Adjectives & adverbs",
+    "ref": "M 98; A 11, 13",
+    "rule": "Adjective -ing menggambarkan penyebab suatu perasaan; -ed menggambarkan orang atau entitas yang mengalami perasaan. Bor ing vs bored tidak selalu soal benda/manusia; perhatikan maknanya.",
+    "forms": ["an interesting class", "I am interested", "a tiring day"],
+    "task": "Deskripsikan pengalaman dengan adjective yang tepat.",
+    "questions": [
+      {
+        "sentence": "@ felt ___ after the long class.",
+        "key": "exhausted",
+        "wrong": "exhausting",
+        "why": "Orang mengalami kelelahan."
+      },
+      {
+        "sentence": "@ thought the lesson was ___ and engaging.",
+        "key": "interesting",
+        "wrong": "interested",
+        "why": "Pelajaran menimbulkan ketertarikan."
+      },
+      {
+        "sentence": "@ was ___ by the result.",
+        "key": "surprised",
+        "wrong": "surprising",
+        "why": "Subjek mengalami rasa terkejut."
+      }
+    ]
+  },
+  {
+    "id": "adjective-order",
+    "level": "B1",
+    "name": "Adjective order & linking verbs",
+    "group": "Adjectives & adverbs",
+    "ref": "M 99–100; A 7",
+    "rule": "Adjectives biasanya sebelum noun atau setelah linking verb feel/look/seem. Urutan umum opinion, size, age, colour, origin, material, purpose. Jangan memakai adverb untuk melengkapi linking verb bila yang diterangkan subjek.",
+    "forms": ["a useful small tool", "looks tired", "feels comfortable"],
+    "task": "Deskripsikan objek, fasilitas, dan pengalaman.",
+    "questions": [
+      {
+        "sentence": "@ bought a useful small ___ bag.",
+        "key": "leather",
+        "wrong": "leatherly",
+        "why": "Material adjective/noun modifier muncul sebelum noun."
+      },
+      {
+        "sentence": "@ looks ___ after the meeting.",
+        "key": "tired",
+        "wrong": "tiredly",
+        "why": "Look sebagai linking verb diikuti adjective."
+      },
+      {
+        "sentence": "@ chose a beautiful old ___ desk.",
+        "key": "wooden",
+        "wrong": "woodenly",
+        "why": "Material adjective menerangkan desk."
+      }
+    ]
+  },
+  {
+    "id": "adverbs",
+    "level": "A2",
+    "name": "Adjective vs adverb & irregular forms",
+    "group": "Adjectives & adverbs",
+    "ref": "M 100–101; A 2",
+    "rule": "Adjective menerangkan noun atau subjek melalui linking verb. Adverb menerangkan cara, waktu atau derajat tindakan. Good adalah adjective; well adverb dalam makna performa; fast/hard dapat menjadi adverb tanpa -ly. Hardly berarti hampir tidak.",
+    "forms": ["a careful writer", "writes carefully", "works hard"],
+    "task": "Jelaskan cara belajar dan performa.",
+    "questions": [
+      {
+        "sentence": "@ explained the task ___.",
+        "key": "clearly",
+        "wrong": "clear",
+        "why": "Adverb menerangkan cara menjelaskan."
+      },
+      {
+        "sentence": "@ performed ___ in the test.",
+        "key": "well",
+        "wrong": "good",
+        "why": "Well menerangkan kualitas performa."
+      },
+      {
+        "sentence": "@ worked ___ to finish the project.",
+        "key": "hard",
+        "wrong": "hardly",
+        "why": "Hard berarti dengan usaha; hardly hampir tidak."
+      }
+    ]
+  },
+  {
+    "id": "gradability",
+    "level": "B2",
+    "name": "Gradable, non-gradable & intensifiers",
+    "group": "Adjectives & adverbs",
+    "ref": "M 102–104; A 7",
+    "rule": "Gradable adjective punya rentang intensitas (cold, tired), cocok dengan very, fairly, rather. Extreme adjective (freezing, exhausted) lazim dengan absolutely atau completely. Pemakaian nyata tidak selalu kaku; hindari penguat yang bertentangan dengan makna.",
+    "forms": ["very tired", "absolutely exhausted", "fairly difficult"],
+    "task": "Pilih penguat yang natural untuk Speaking, hindari berlebihan di essay.",
+    "questions": [
+      {
+        "sentence": "@ felt absolutely ___ after the marathon.",
+        "key": "exhausted",
+        "wrong": "slightly tired",
+        "why": "Absolutely cocok dengan kondisi ekstrem."
+      },
+      {
+        "sentence": "@ described the room as very ___, but not freezing.",
+        "key": "cold",
+        "wrong": "freezing",
+        "why": "Kontras not freezing menunjukkan adjective gradable."
+      },
+      {
+        "sentence": "@ found the instructions entirely ___.",
+        "key": "incorrect",
+        "wrong": "slightly incorrect",
+        "why": "Entirely menandai keseluruhan, bukan sedikit."
+      }
+    ]
+  },
+  {
+    "id": "too-enough",
+    "level": "B1",
+    "name": "Too, enough & quite",
+    "group": "Adjectives & adverbs",
+    "ref": "M 103–104; A 15",
+    "rule": "Too berarti melebihi batas yang diinginkan; adjective + enough menunjukkan cukup; enough + noun. Quite/fairly/rather menunjukkan derajat dan dapat berbeda makna berdasarkan konteks.",
+    "forms": ["too expensive", "cheap enough", "enough time"],
+    "task": "Jelaskan kendala waktu atau sumber daya.",
+    "questions": [
+      {
+        "sentence": "@ does not have ___ time to finish.",
+        "key": "enough",
+        "wrong": "too",
+        "why": "Enough + noun menunjukkan jumlah cukup."
+      },
+      {
+        "sentence": "@ found the course too ___ to afford.",
+        "key": "expensive",
+        "wrong": "expensively",
+        "why": "Too + adjective menerangkan course."
+      },
+      {
+        "sentence": "@ speaks clearly ___ for everyone to understand.",
+        "key": "enough",
+        "wrong": "too",
+        "why": "Adverb + enough menyatakan kecukupan."
+      }
+    ]
+  },
+  {
+    "id": "comparative",
+    "level": "B1",
+    "name": "Comparatives & comparative modifiers",
+    "group": "Adjectives & adverbs",
+    "ref": "M 105–107; A 7",
+    "rule": "Adjective pendek biasanya -er, panjang more; irregular good→better. Than memperkenalkan pembanding. Much/far/slightly dapat memodifikasi comparative; hindari double comparative.",
+    "forms": ["more effective than", "much better", "slightly faster"],
+    "task": "Bandingkan tren atau dua metode belajar.",
+    "questions": [
+      {
+        "sentence": "@ found the new method much ___ than the old one.",
+        "key": "better",
+        "wrong": "more better",
+        "why": "Better sudah comparative."
+      },
+      {
+        "sentence": "@ said the second test was ___ difficult than the first.",
+        "key": "more",
+        "wrong": "most",
+        "why": "Perbandingan dua hal memakai comparative."
+      },
+      {
+        "sentence": "@ got a slightly ___ result this time.",
+        "key": "higher",
+        "wrong": "highest",
+        "why": "Slightly memodifikasi comparative."
+      }
+    ]
+  },
+  {
+    "id": "as-as",
+    "level": "B1",
+    "name": "Equality, inequality & proportional comparison",
+    "group": "Adjectives & adverbs",
+    "ref": "M 107; A 7",
+    "rule": "As + adjective/adverb + as menyatakan setara. Not as ... as menunjukkan lebih rendah. The more ..., the more ... menyatakan dua perubahan yang berkaitan. Bedakan than untuk comparative biasa.",
+    "forms": ["as useful as", "not as costly as", "the more ... the more ..."],
+    "task": "Deskripsikan perbandingan data secara akurat.",
+    "questions": [
+      {
+        "sentence": "@ found the new tool as useful ___ the previous one.",
+        "key": "as",
+        "wrong": "than",
+        "why": "Pola equality menggunakan as ... as."
+      },
+      {
+        "sentence": "@ said the test was not as hard ___ expected.",
+        "key": "as",
+        "wrong": "than",
+        "why": "Not as ... as juga menggunakan as."
+      },
+      {
+        "sentence": "@ notes that the more they practise, the ___ they become.",
+        "key": "more confident",
+        "wrong": "most confident",
+        "why": "Correlative comparative memakai comparative pada kedua klausa."
+      }
+    ]
+  },
+  {
+    "id": "superlative",
+    "level": "B1",
+    "name": "Superlatives & one of the...",
+    "group": "Adjectives & adverbs",
+    "ref": "M 108; A 7",
+    "rule": "Superlative memilih tingkat paling tinggi/rendah dalam kelompok. Gunakan the + -est atau the most + adjective; one of the + superlative + plural noun.",
+    "forms": ["the highest score", "the most useful method", "one of the best courses"],
+    "task": "Sebutkan nilai tertinggi dan terendah di Task 1.",
+    "questions": [
+      {
+        "sentence": "@ recorded the ___ score in the group.",
+        "key": "highest",
+        "wrong": "higher",
+        "why": "In the group menandai superlative."
+      },
+      {
+        "sentence": "@ said it was one of the best ___ available.",
+        "key": "courses",
+        "wrong": "course",
+        "why": "One of the + plural noun."
+      },
+      {
+        "sentence": "@ chose the ___ expensive option among five choices.",
+        "key": "least",
+        "wrong": "less",
+        "why": "Least merupakan superlative biaya minimum."
+      }
+    ]
+  },
+  {
+    "id": "word-order",
+    "level": "B1",
+    "name": "Adverb position & word order",
+    "group": "Adjectives & adverbs",
+    "ref": "M 109–110; A 2",
+    "rule": "Frequency adverb biasanya sebelum main verb namun setelah be; manner adverb biasanya setelah object. Time/place dapat dipindahkan untuk fokus, tetapi hindari menyisipkan adverb di antara verb dan object jika terdengar tidak natural.",
+    "forms": ["usually studies", "is usually ready", "explained it clearly"],
+    "task": "Bedakan susunan kalimat natural dari terjemahan kata per kata.",
+    "questions": [
+      {
+        "sentence": "@ ___ checks the schedule before class.",
+        "key": "usually",
+        "wrong": "usual",
+        "why": "Frequency adverb, bukan adjective."
+      },
+      {
+        "sentence": "@ explained the concept ___.",
+        "key": "clearly",
+        "wrong": "clear",
+        "why": "Manner adverb setelah objek."
+      },
+      {
+        "sentence": "@ is ___ early for class.",
+        "key": "often",
+        "wrong": "oftens",
+        "why": "Frequency adverb setelah be tidak berubah bentuk."
+      }
+    ]
+  },
+  {
+    "id": "already-yet",
+    "level": "B1",
+    "name": "Still, already, yet, anymore & even",
+    "group": "Adjectives & adverbs",
+    "ref": "M 111–112; A 3",
+    "rule": "Still menandai kelanjutan; already kejadian lebih dini dari yang diperkirakan; yet lazim di pertanyaan atau negasi hingga kini. Not anymore menyatakan berhenti; even menyoroti sesuatu mengejutkan.",
+    "forms": ["still working", "already finished", "hasn't finished yet"],
+    "task": "Laporkan progres dengan tepat.",
+    "questions": [
+      {
+        "sentence": "@ has not completed the report ___.",
+        "key": "yet",
+        "wrong": "already",
+        "why": "Yet lazim pada negasi hingga sekarang."
+      },
+      {
+        "sentence": "@ no longer works there; they do not teach there ___.",
+        "key": "anymore",
+        "wrong": "still",
+        "why": "Anymore menandai kegiatan yang tidak lagi berlangsung."
+      },
+      {
+        "sentence": "@ has ___ finished the course, earlier than expected.",
+        "key": "already",
+        "wrong": "yet",
+        "why": "Already menandai hasil lebih cepat dari dugaan."
+      }
+    ]
+  },
+  {
+    "id": "time-prep",
+    "level": "A2",
+    "name": "Time prepositions: at, on, in",
+    "group": "Prepositions & collocations",
+    "ref": "M 121; A Appendix",
+    "rule": "At untuk jam atau titik waktu; on untuk hari/tanggal; in untuk bulan/tahun/periode panjang. Tidak perlu preposition sebelum next/last/every + waktu.",
+    "forms": ["at 9", "on Monday", "in October", "next week"],
+    "task": "Sebutkan jadwal kelas, ujian, atau interview.",
+    "questions": [
+      {
+        "sentence": "@ has a lesson ___ Monday.",
+        "key": "on",
+        "wrong": "in",
+        "why": "Hari memakai on."
+      },
+      {
+        "sentence": "@ will take the exam ___ October.",
+        "key": "in",
+        "wrong": "on",
+        "why": "Bulan memakai in."
+      },
+      {
+        "sentence": "@ starts work ___ 9 a.m.",
+        "key": "at",
+        "wrong": "on",
+        "why": "Jam memakai at."
+      }
+    ]
+  },
+  {
+    "id": "place-prep",
+    "level": "A2",
+    "name": "Position: in, on, at",
+    "group": "Prepositions & collocations",
+    "ref": "M 123–125, 127; A Appendix",
+    "rule": "In menunjuk ruang/area atau sesuatu di dalam; on permukaan; at titik lokasi atau kegiatan. Pilih sesuai perspektif: at school sebagai lokasi umum, in the classroom sebagai ruang.",
+    "forms": ["in the room", "on the desk", "at the entrance"],
+    "task": "Jelaskan lokasi dalam Speaking dan map task.",
+    "questions": [
+      {
+        "sentence": "@ left the keys ___ the desk.",
+        "key": "on",
+        "wrong": "at",
+        "why": "Keys berada di atas permukaan."
+      },
+      {
+        "sentence": "@ waited ___ the entrance.",
+        "key": "at",
+        "wrong": "on",
+        "why": "Entrance sebagai titik pertemuan."
+      },
+      {
+        "sentence": "@ found the notes ___ a closed drawer.",
+        "key": "in",
+        "wrong": "on",
+        "why": "Drawer menjadi ruang yang memuat notes."
+      }
+    ]
+  },
+  {
+    "id": "movement",
+    "level": "A2",
+    "name": "Movement: to, towards, into & out of",
+    "group": "Prepositions & collocations",
+    "ref": "M 126; A Appendix",
+    "rule": "To menyatakan tujuan, towards arah tanpa memastikan sampai, into gerak dari luar ke dalam, out of dari dalam ke luar. At/in biasanya lokasi statis.",
+    "forms": ["go to school", "walk into the room", "come out of"],
+    "task": "Perjelas arah dan gerak saat Listening map.",
+    "questions": [
+      {
+        "sentence": "@ went ___ the library to return a book.",
+        "key": "to",
+        "wrong": "at",
+        "why": "Go + tujuan memakai to."
+      },
+      {
+        "sentence": "@ walked ___ the room from the corridor.",
+        "key": "into",
+        "wrong": "in",
+        "why": "Into menandai perpindahan ke dalam."
+      },
+      {
+        "sentence": "@ walked ___ the exit without reaching it.",
+        "key": "towards",
+        "wrong": "at",
+        "why": "Towards menyatakan arah tanpa menjamin sampai."
+      }
+    ]
+  },
+  {
+    "id": "deadline",
+    "level": "B1",
+    "name": "By, until, on time & in time",
+    "group": "Prepositions & collocations",
+    "ref": "M 120, 122, 128",
+    "rule": "By menentukan tenggat selambatnya; until menyatakan durasi yang berlanjut sampai saat tertentu. On time tepat jadwal, in time cukup awal untuk tujuan. In the end berarti akhirnya; at the end posisi akhir.",
+    "forms": ["submit by Friday", "wait until Friday", "on time", "in time"],
+    "task": "Atur tenggat beasiswa dan mock test dengan bahasa tepat.",
+    "questions": [
+      {
+        "sentence": "@ must submit the form ___ Friday at the latest.",
+        "key": "by",
+        "wrong": "until",
+        "why": "By menyatakan batas terakhir."
+      },
+      {
+        "sentence": "@ will stay at the library ___ it closes.",
+        "key": "until",
+        "wrong": "by",
+        "why": "Stay berlanjut sampai penutupan."
+      },
+      {
+        "sentence": "@ arrived just ___ time to catch the bus.",
+        "key": "in",
+        "wrong": "on",
+        "why": "In time to menunjukkan cukup awal untuk melakukan aksi."
+      }
+    ]
+  },
+  {
+    "id": "noun-prep",
+    "level": "B1",
+    "name": "Noun + preposition patterns",
+    "group": "Prepositions & collocations",
+    "ref": "M 129",
+    "rule": "Sebagian noun memiliki preposition konvensional: reason for, cause of, impact on, access to, increase in. Pelajari sebagai satu frasa; of dapat menandai besarnya perubahan, in menandai hal yang berubah.",
+    "forms": ["impact on", "access to", "increase in"],
+    "task": "Gunakan kolokasi akademik Task 1 dan Task 2.",
+    "questions": [
+      {
+        "sentence": "@ discussed the impact ___ technology on education.",
+        "key": "of",
+        "wrong": "to",
+        "why": "Impact of menandai sumber dampak; impact on menandai penerima."
+      },
+      {
+        "sentence": "@ improved access ___ learning materials.",
+        "key": "to",
+        "wrong": "for",
+        "why": "Access to merupakan pola standar."
+      },
+      {
+        "sentence": "@ reported an increase ___ enrolment.",
+        "key": "in",
+        "wrong": "at",
+        "why": "Increase in menyebut variabel yang naik."
+      }
+    ]
+  },
+  {
+    "id": "adjective-prep",
+    "level": "B1",
+    "name": "Adjective + preposition patterns",
+    "group": "Prepositions & collocations",
+    "ref": "M 130–131",
+    "rule": "Adjective sering punya pasangan tetap: responsible for, interested in, good at, aware of, similar to, dependent on. Pilih frasa berdasarkan makna, bukan terjemahan literal.",
+    "forms": ["responsible for", "aware of", "similar to"],
+    "task": "Jadikan kolokasi yang sering muncul sebagai kartu vocab.",
+    "questions": [
+      {
+        "sentence": "@ is aware ___ the problem.",
+        "key": "of",
+        "wrong": "on",
+        "why": "Aware of merupakan pola standar."
+      },
+      {
+        "sentence": "@ is responsible ___ the training programme.",
+        "key": "for",
+        "wrong": "to",
+        "why": "Responsible for menyebut tanggung jawab."
+      },
+      {
+        "sentence": "@ said the new method was similar ___ the old one.",
+        "key": "to",
+        "wrong": "with",
+        "why": "Similar to adalah pola perbandingan."
+      }
+    ]
+  },
+  {
+    "id": "verb-prep",
+    "level": "B2",
+    "name": "Verb + preposition patterns",
+    "group": "Prepositions & collocations",
+    "ref": "M 132–136",
+    "rule": "Verb dapat membutuhkan preposition tertentu: depend on, contribute to, focus on, apologise for, agree with, participate in, consist of. Bedakan apply for posisi dan apply to institusi.",
+    "forms": ["depend on", "contribute to", "participate in", "consist of"],
+    "task": "Latih pola yang relevan untuk karier internasional.",
+    "questions": [
+      {
+        "sentence": "@ applied ___ a remote position.",
+        "key": "for",
+        "wrong": "to",
+        "why": "Apply for menyebut posisi yang diinginkan."
+      },
+      {
+        "sentence": "@ contributed ___ the research project.",
+        "key": "to",
+        "wrong": "for",
+        "why": "Contribute to menyatakan sumbangan pada sesuatu."
+      },
+      {
+        "sentence": "@ focused ___ improving the task.",
+        "key": "on",
+        "wrong": "in",
+        "why": "Focus on menandai pusat perhatian."
+      }
+    ]
+  },
+  {
+    "id": "like-as",
+    "level": "B2",
+    "name": "Like, as, as if & as though",
+    "group": "Prepositions & collocations",
+    "ref": "M 117–118; A 17",
+    "rule": "Like biasanya berarti similar to dan diikuti noun; as berarti dalam kapasitas sebagai atau mengawali klausa peran/cara. As if/as though memberi kesan atau perbandingan hipotetis.",
+    "forms": ["work as a tutor", "looks like rain", "as if ..."],
+    "task": "Bedakan jabatan nyata dengan perbandingan.",
+    "questions": [
+      {
+        "sentence": "@ works ___ a tutor at the school; that is their job.",
+        "key": "as",
+        "wrong": "like",
+        "why": "As menyatakan peran sebenarnya."
+      },
+      {
+        "sentence": "@ thinks the prototype looks ___ a tablet.",
+        "key": "like",
+        "wrong": "as",
+        "why": "Like + noun untuk kemiripan."
+      },
+      {
+        "sentence": "@ behaved as if they had already ___ the answer.",
+        "key": "known",
+        "wrong": "knew",
+        "why": "As if + past perfect memakai had + V3 untuk situasi hipotetis lampau."
+      }
+    ]
+  },
+  {
+    "id": "phrasal-separable",
+    "level": "B1",
+    "name": "Phrasal verbs: separable & inseparable",
+    "group": "Prepositions & collocations",
+    "ref": "M 137–145",
+    "rule": "Phrasal verb terdiri dari verb dan particle yang membentuk makna khusus. Untuk separable verb, objek pronoun harus di tengah (turn it off); untuk inseparable verb, objek mengikuti seluruh unit (look after it).",
+    "forms": ["turn the light off", "turn it off", "look after the child"],
+    "task": "Gunakan phrasal verb natural di Speaking dan pahami padanan formal.",
+    "questions": [
+      {
+        "sentence": "@ turned ___ before leaving.",
+        "key": "it off",
+        "wrong": "off it",
+        "why": "Pronoun pada separable phrasal verb berada di tengah."
+      },
+      {
+        "sentence": "@ looks ___ the equipment.",
+        "key": "after",
+        "wrong": "the after",
+        "why": "Look after berarti merawat dan merupakan unit."
+      },
+      {
+        "sentence": "@ put ___ until Monday.",
+        "key": "the meeting off",
+        "wrong": "off it",
+        "why": "Put off menerima noun di tengah; off it salah."
+      }
+    ]
+  },
+  {
+    "id": "phrasal-meaning",
+    "level": "B2",
+    "name": "Phrasal verbs by meaning: follow-up, change & completion",
+    "group": "Prepositions & collocations",
+    "ref": "M 138–145",
+    "rule": "Pelajari makna dalam konteks, misalnya carry out (melakukan), find out (mengetahui), set up (menyiapkan), cut down on (mengurangi), come up with (memunculkan ide). Pada essay pilih padanan seperti conduct/reduce jika lebih tepat.",
+    "forms": ["carry out a survey", "set up a meeting", "cut down on waste"],
+    "task": "Parafrasakan phrasal verbs untuk register akademik.",
+    "questions": [
+      {
+        "sentence": "@ plans to carry ___ a survey.",
+        "key": "out",
+        "wrong": "away",
+        "why": "Carry out berarti melakukan kegiatan terencana."
+      },
+      {
+        "sentence": "@ found ___ the price by checking the website.",
+        "key": "out",
+        "wrong": "off",
+        "why": "Find out berarti mengetahui informasi."
+      },
+      {
+        "sentence": "@ came up ___ a solution.",
+        "key": "with",
+        "wrong": "at",
+        "why": "Come up with berarti menghasilkan ide."
+      }
+    ]
+  },
+  {
+    "id": "nominalisation",
+    "level": "C1",
+    "name": "Nominalisation & academic noun phrases",
+    "group": "Advanced writing",
+    "ref": "M 80, 129; A 7, 12",
+    "rule": "Nominalisation mengubah aksi/kualitas menjadi noun untuk merangkum ide: improve→improvement, decide→decision. Gunakan secara selektif; noun phrase bertumpuk bisa membuat tulisan kurang jelas. Perhatikan artikel, agreement, dan preposition.",
+    "forms": ["the improvement in performance", "a reduction in cost"],
+    "task": "Ubah satu kalimat verbal menjadi noun phrase tanpa mengubah makna.",
+    "questions": [
+      {
+        "sentence": "@ noted a significant ___ in performance.",
+        "key": "improvement",
+        "wrong": "improve",
+        "why": "Artikel dan adjective membutuhkan noun."
+      },
+      {
+        "sentence": "@ explained the team's ___ to revise the plan.",
+        "key": "decision",
+        "wrong": "decide",
+        "why": "Possessive + noun."
+      },
+      {
+        "sentence": "@ discussed the ___ of the new policy.",
+        "key": "implementation",
+        "wrong": "implement",
+        "why": "The ... of phrase membutuhkan noun."
+      }
+    ]
+  },
+  {
+    "id": "clefts",
+    "level": "C1",
+    "name": "Cleft sentences & emphasis",
+    "group": "Advanced writing",
+    "ref": "M 97, 109; A 12",
+    "rule": "Cleft it is/was X that... memfokuskan unsur tertentu; what-clause + be + focus memfokuskan hal yang dimaksud. Gunakan untuk penekanan, bukan sekadar agar kalimat lebih panjang.",
+    "forms": ["It was the tutor who ...", "What matters is ..."],
+    "task": "Tekankan penyebab atau prioritas ketika diperlukan.",
+    "questions": [
+      {
+        "sentence": "@ argues that it was the design ___ made the lesson effective.",
+        "key": "that",
+        "wrong": "what",
+        "why": "It-cleft memakai that pada unsur non-personal."
+      },
+      {
+        "sentence": "@ says what matters most ___ clarity.",
+        "key": "is",
+        "wrong": "are",
+        "why": "What matters most di sini dianggap satu konsep."
+      },
+      {
+        "sentence": "@ notes that it was Lina ___ organised the event.",
+        "key": "who",
+        "wrong": "where",
+        "why": "Who/that menandai orang yang difokuskan."
+      }
+    ]
+  },
+  {
+    "id": "substitution",
+    "level": "C1",
+    "name": "Substitution, ellipsis & avoiding repetition",
+    "group": "Advanced writing",
+    "ref": "M 51, 82–89; A 8",
+    "rule": "One/ones menggantikan countable noun; do so menggantikan aksi tertentu; so/not dapat menggantikan klausa setelah verb think/hope. Tidak cocok untuk semua stative verbs dan konteks formal; pastikan rujukan jelas.",
+    "forms": ["the red one", "do so", "I think so", "those who ..."],
+    "task": "Kurangi pengulangan noun dan verb tanpa membuat referensi kabur.",
+    "questions": [
+      {
+        "sentence": "@ chose the newer ___ of the two laptops.",
+        "key": "one",
+        "wrong": "ones",
+        "why": "One menggantikan singular countable noun."
+      },
+      {
+        "sentence": "@ was asked to submit the form and did ___.",
+        "key": "so",
+        "wrong": "such",
+        "why": "Do so menggantikan aksi yang baru disebut."
+      },
+      {
+        "sentence": "@ preferred the cheaper ___ among the chairs.",
+        "key": "ones",
+        "wrong": "one's",
+        "why": "Ones menggantikan plural noun."
+      }
+    ]
+  },
+  {
+    "id": "hedging",
+    "level": "C1",
+    "name": "Hedging with likelihood & qualifying claims",
+    "group": "Advanced writing",
+    "ref": "M 28–30, 45; A 9–10",
+    "rule": "Batasi klaim sesuai kekuatan bukti dengan tend to, appear to, be likely to, often, may. Hindari overgeneralisation dan jangan menambahkan hedging yang bertentangan dengan data. Likely + to-infinitive atau it is likely that.",
+    "forms": ["tend to", "appear to", "may suggest", "is likely to"],
+    "task": "Tulis klaim Task 2 yang proporsional dan terukur.",
+    "questions": [
+      {
+        "sentence": "@ says the findings appear ___ support the hypothesis.",
+        "key": "to",
+        "wrong": "that",
+        "why": "Appear + to-infinitive pada struktur ini."
+      },
+      {
+        "sentence": "@ argues that costs are likely ___ rise.",
+        "key": "to",
+        "wrong": "that",
+        "why": "Likely + to-infinitive."
+      },
+      {
+        "sentence": "@ notes that students may ___ from additional practice.",
+        "key": "benefit",
+        "wrong": "benefits",
+        "why": "Modal may + V1 mengungkap kemungkinan."
+      }
+    ]
+  },
+  {
+    "id": "academic-comparison",
+    "level": "C1",
+    "name": "Comparison: that of, those of & respectively",
+    "group": "Advanced writing",
+    "ref": "M 105–108; A 7",
+    "rule": "Saat membandingkan dua angka atau kategori, pastikan rujukannya sejajar. That of menggantikan noun singular, those of noun plural. Respectively mengaitkan dua daftar sesuai urutan; gunakan hanya ketika pasangan tidak ambigu.",
+    "forms": ["the rate of A vs that of B", "the figures for X and Y", "respectively"],
+    "task": "Periksa perbandingan data pada Academic Task 1.",
+    "questions": [
+      {
+        "sentence": "@ found that the rate in A was higher than ___ in B.",
+        "key": "that",
+        "wrong": "those",
+        "why": "Rate singular membutuhkan that."
+      },
+      {
+        "sentence": "@ says the figures for A exceeded ___ for B.",
+        "key": "those",
+        "wrong": "that",
+        "why": "Figures plural membutuhkan those."
+      },
+      {
+        "sentence": "@ reported that A and B reached 20% and 30%, ___.",
+        "key": "respectively",
+        "wrong": "relatively",
+        "why": "Respectively menandai pasangan menurut urutan."
+      }
+    ]
+  },
+  {
+    "id": "advanced-concession",
+    "level": "C1",
+    "name": "Advanced concession & qualifying arguments",
+    "group": "Advanced writing",
+    "ref": "M 113; A 17, 19",
+    "rule": "Even though menekankan kontras; even if menyatakan kondisi hipotetis. While dapat menunjukkan kontras dua pendapat; much as memperkenalkan konsesi formal. Jangan gunakan struktur kompleks jika mengaburkan argumen.",
+    "forms": ["even though ...", "even if ...", "while ...", "much as ..."],
+    "task": "Berikan counterargument lalu jelaskan posisi dengan tepat.",
+    "questions": [
+      {
+        "sentence": "@ will attend even ___ the ticket becomes more expensive.",
+        "key": "if",
+        "wrong": "though",
+        "why": "Peristiwa kenaikan harga masih hipotetis."
+      },
+      {
+        "sentence": "@ continued even ___ the class was exhausting.",
+        "key": "though",
+        "wrong": "if",
+        "why": "Konteks lampau faktual menunjukkan konsesi."
+      },
+      {
+        "sentence": "@ argues that ___ the approach has benefits, it also has limitations.",
+        "key": "while",
+        "wrong": "because",
+        "why": "While mengontraskan dua sisi."
+      }
+    ]
+  },
+  {
+    "id": "advanced-inversion",
+    "level": "C2",
+    "name": "Not until, no sooner & only after",
+    "group": "Advanced writing",
+    "ref": "A 20; M 109–110",
+    "rule": "Jika negative/restrictive adverbial dipindah ke depan, main clause memakai auxiliary-subject inversion. No sooner ... than dan hardly ... when menyatakan dua aksi hampir berurutan. Only after memicu inversion di main clause, bukan klausa pembuka.",
+    "forms": ["Not until ... did I", "No sooner had ... than", "Only after ... did ..."],
+    "task": "Kenali struktur formal untuk Reading, gunakan selektif dalam Writing.",
+    "questions": [
+      {
+        "sentence": "Only after checking the data did @ ___ the report.",
+        "key": "submit",
+        "wrong": "submitted",
+        "why": "Did membawa tense; main verb V1."
+      },
+      {
+        "sentence": "No sooner had @ arrived ___ the lecture began.",
+        "key": "than",
+        "wrong": "when",
+        "why": "No sooner berpasangan dengan than."
+      },
+      {
+        "sentence": "Hardly had @ started ___ the alarm rang.",
+        "key": "when",
+        "wrong": "than",
+        "why": "Hardly berpasangan dengan when."
+      }
+    ]
+  },
+  {
+    "id": "punctuation",
+    "level": "B2",
+    "name": "Punctuation, apostrophes & clarity",
+    "group": "Advanced writing",
+    "ref": "A 16, 19; M 81, 95",
+    "rule": "Gunakan apostrophe untuk kepemilikan dan kontraksi, bukan plural biasa. Semicolon memisahkan dua klausa independen yang berkaitan; colon memperkenalkan rincian setelah klausa lengkap. Comma mengapit info non-esensial.",
+    "forms": ["students' results", "its purpose", "two items: A and B"],
+    "task": "Proofread Writing berdasarkan batas klausa dan apostrophe.",
+    "questions": [
+      {
+        "sentence": "@ checked the ___ results; the results belong to three students.",
+        "key": "students'",
+        "wrong": "student's",
+        "why": "Plural possessive menaruh apostrophe setelah s."
+      },
+      {
+        "sentence": "@ revised the document; ___ is now more concise.",
+        "key": "it",
+        "wrong": "which",
+        "why": "Setelah semicolon perlu klausa independen."
+      },
+      {
+        "sentence": "@ explained the tool and ___ purpose.",
+        "key": "its",
+        "wrong": "it's",
+        "why": "Its adalah possessive; it's contraction."
+      }
+    ]
+  },
+  {
+    "id": "agreement-complex",
+    "level": "B2",
+    "name": "Agreement in complex noun phrases",
+    "group": "Fondasi",
+    "ref": "A 6; M 79, 88–91",
+    "rule": "Cocokkan verb dengan head noun subjek, bukan noun terdekat. A number of + plural mengambil plural, the number of + plural mengambil singular. Each/every sebagai subjek biasanya singular; collective nouns bervariasi menurut ragam bahasa.",
+    "forms": ["the number is", "a number are", "each of them is"],
+    "task": "Periksa agreement terutama saat mendeskripsikan angka.",
+    "questions": [
+      {
+        "sentence": "@ notes that the number of applicants ___ increasing.",
+        "key": "is",
+        "wrong": "are",
+        "why": "Head noun the number berbentuk singular."
+      },
+      {
+        "sentence": "@ reports that a number of learners ___ taken the test.",
+        "key": "have",
+        "wrong": "has",
+        "why": "A number of berarti sejumlah anggota jamak."
+      },
+      {
+        "sentence": "@ says each of the courses ___ an assessment.",
+        "key": "includes",
+        "wrong": "include",
+        "why": "Each sebagai subjek mengambil singular."
+      }
+    ]
+  },
+  {
+    "id": "word-forms",
+    "level": "B1",
+    "name": "Word families & suffixes",
+    "group": "Fondasi",
+    "ref": "A 7; M 98–101",
+    "rule": "Bentuk kata ditentukan fungsi: noun (success, development), adjective (successful, effective), adverb (successfully), verb (succeed, develop). Setelah article biasanya noun phrase; setelah modal gunakan verb dasar.",
+    "forms": ["develop/development", "effective/effectively", "success/succeed"],
+    "task": "Periksa word form dalam essay dan sentence repair.",
+    "questions": [
+      {
+        "sentence": "@ measured the ___ of the intervention.",
+        "key": "effectiveness",
+        "wrong": "effective",
+        "why": "The ... of membutuhkan noun."
+      },
+      {
+        "sentence": "@ explained the new method ___.",
+        "key": "effectively",
+        "wrong": "effective",
+        "why": "Adverb menerangkan cara menjelaskan."
+      },
+      {
+        "sentence": "@ intends to ___ a learning tool.",
+        "key": "develop",
+        "wrong": "development",
+        "why": "To-infinitive membutuhkan verb dasar."
+      }
+    ]
+  },
+  {
+    "id": "troublesome-verbs",
+    "level": "B2",
+    "name": "Rise/raise, lie/lay & sit/set",
+    "group": "Tenses & time",
+    "ref": "A 2; M App. 1",
+    "rule": "Rise intransitif, raise transitif (butuh objek). Lie (berbaring) punya past lay dan V3 lain; lay (meletakkan) punya past laid. Sit dan set berbeda: duduk versus menempatkan/menetapkan.",
+    "forms": ["prices rise", "raise prices", "lay the book down", "sit here"],
+    "task": "Deskripsikan tren tanpa menukar rise dan raise.",
+    "questions": [
+      {
+        "sentence": "@ reported that prices ___ last year without government intervention.",
+        "key": "rose",
+        "wrong": "raised",
+        "why": "Rise tidak memerlukan objek; past rose."
+      },
+      {
+        "sentence": "@ explained that the company ___ its prices last week.",
+        "key": "raised",
+        "wrong": "rose",
+        "why": "Raise mengambil objek prices."
+      },
+      {
+        "sentence": "@ ___ the notes on the desk yesterday.",
+        "key": "laid",
+        "wrong": "lay",
+        "why": "Lay bermakna meletakkan objek; past laid."
+      }
+    ]
+  },
+  {
+    "id": "stative-passive",
+    "level": "B2",
+    "name": "Stative passive, get-passive & indirect object",
+    "group": "Voice & reporting",
+    "ref": "A 11; M 42–44",
+    "rule": "Be + V3 dapat menyatakan keadaan (is located, is married) bukan aksi. Get + V3 sering menyoroti perubahan/peristiwa (got promoted). Recipient pada ditransitive verb bisa menjadi passive subject, misalnya was given a form.",
+    "forms": ["is located in", "got selected", "was given feedback"],
+    "task": "Deskripsikan lokasi atau capaian karier.",
+    "questions": [
+      {
+        "sentence": "@ was ___ a new assignment yesterday.",
+        "key": "given",
+        "wrong": "gave",
+        "why": "Passive recipient menggunakan V3."
+      },
+      {
+        "sentence": "@ got ___ for the programme.",
+        "key": "selected",
+        "wrong": "select",
+        "why": "Get-passive mengambil V3."
+      },
+      {
+        "sentence": "@ explained that the centre is ___ near the station.",
+        "key": "located",
+        "wrong": "locating",
+        "why": "Located menyatakan keadaan lokasi."
+      }
+    ]
+  },
+  {
+    "id": "gerund-subject",
+    "level": "B1",
+    "name": "Gerunds & infinitives as subjects and complements",
+    "group": "Verb patterns",
+    "ref": "A 14–15; M 53–65",
+    "rule": "Gerund dapat berfungsi sebagai subjek tunggal dan objek. Infinitive dapat muncul sebagai complement setelah noun atau adjective; dummy it sering membuat subjek panjang lebih mudah dibaca.",
+    "forms": ["Reading helps", "it is useful to practise", "the aim is to improve"],
+    "task": "Buat kalimat dengan aktivitas sebagai subjek.",
+    "questions": [
+      {
+        "sentence": "@ believes that ___ daily improves fluency.",
+        "key": "reading",
+        "wrong": "read",
+        "why": "Aktivitas sebagai subjek dapat memakai gerund."
+      },
+      {
+        "sentence": "@ thinks it is helpful ___ feedback.",
+        "key": "to receive",
+        "wrong": "receive",
+        "why": "It is + adjective + to-infinitive."
+      },
+      {
+        "sentence": "@ says the aim is ___ clearer sentences.",
+        "key": "to write",
+        "wrong": "write",
+        "why": "Aim + be + infinitive menunjukkan tujuan."
+      }
+    ]
+  }
+]

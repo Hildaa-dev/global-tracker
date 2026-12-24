@@ -1,6 +1,7 @@
 import guide from '../../data/studio/guide.json' with { type: 'json' };
 export { guide };
 import variations from '../../data/studio/contrasts.json' with { type: 'json' };
+import { enrich, curriculumExercise, normalizeAnswer } from './curriculum.js';
 import { screen, studio, mark } from './state.js';
 import { today, shift } from '../shared/date.js';
 
@@ -29,7 +30,7 @@ const contexts = [
   'in our team',
 ];
 // Each contrast tests two valid forms in different syntactic contexts.
-export const lessons = [
+const originals = [
   ...[
     [
       'pronouns',
@@ -229,7 +230,7 @@ export const lessons = [
   b,
   pair,
 }));
-lessons.sort((a, b) => Object.keys(guide).indexOf(a.id) - Object.keys(guide).indexOf(b.id));
+export const lessons = enrich(originals);
 export const levels = ['Easy', 'Medium', 'Hard'];
 export function activeLesson() {
   return lessons.find((l) => l.id === screen.grammar) || lessons[0];
@@ -254,6 +255,7 @@ export function progress(id) {
   return p;
 }
 export function exercise(lesson, index, stage = 0, round = 0) {
+  if (lesson.questions) return curriculumExercise(lesson, index, stage, round);
   const variant = (index + stage * 2 + round) % 5;
   if (variant) {
     const [template, a, b, pair] = variations[lesson.id][variant - 1];
@@ -299,7 +301,7 @@ export function submitGrammar(lesson, value) {
   const p = progress(lesson.id),
     q = exercise(lesson, p.answers.length, p.stage, p.round);
   if (!value.trim() || p.answers.length >= 15) return;
-  const correct = value.toLowerCase().trim() === q.key;
+  const correct = normalizeAnswer(value) === normalizeAnswer(q.key);
   p.answers.push({ ...q, correct, value });
   if (p.answers.length % 5 === 0)
     mark(

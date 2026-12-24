@@ -37,7 +37,7 @@ function initLearningShell() {
 
 function renderStudyBanner(count, done) {
   return (
-    '<div class="card nBar"><div><strong>Ruang IELTS · V12</strong><p>' +
+    '<div class="card nBar"><div><strong>Ruang IELTS · V13</strong><p>' +
     count +
     ' review jatuh tempo · ' +
     (done ? 'Kalimat hari ini selesai' : '3 kalimat hari ini') +

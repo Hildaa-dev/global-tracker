@@ -1,4 +1,6 @@
-import { $ } from '../../views/shared/dom.js';
+import { choosePage, screen } from '../../models/studio/state.js';
+import { go } from '../core/router.js';
+import { $, dialog } from '../../views/shared/dom.js';
 import { lessonKey } from '../../models/practice/lessons.js';
 import { getSet } from '../../models/practice/session.js';
 import { renderLessonModalBanner } from '../../views/practice/adaptive.js';
@@ -11,6 +13,45 @@ function openLesson(key, s, q) {
   modal(key, body, () => {}, {
     submit: 'Selesai',
   });
+  const academy = {
+    'Subject–verb agreement': 'agreement-complex',
+    'Articles & nouns': 'articles',
+    Prepositions: 'adjective-prep',
+    'Tenses & agreement': 'present-simple',
+    'Present perfect': 'perfect',
+    'Past simple': 'past',
+    'Present continuous': 'present-continuous',
+    'Relative clauses': 'defining-relative',
+    Conditionals: 'zero-first',
+    'Sentence structure': 'structure',
+    'Verb patterns': 'verb-ing',
+    Modifiers: 'adverbs',
+    'Passive voice': 'passive-forms',
+    Parallelism: 'parallelism',
+    Subordination: 'noun-clauses',
+    Collocations: 'verb-prep',
+    Modality: 'possibility',
+    Inversion: 'inversion',
+    Subjunctive: 'subjunctive',
+    'Word forms': 'word-forms',
+    Pronouns: 'pronouns',
+    'Noun clauses': 'noun-clauses',
+    Comparisons: 'comparative',
+    'Gradable & non-gradable adjectives': 'gradability',
+  };
+  if (academy[key]) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'primary';
+    button.textContent = 'Buka materi lengkap + 15 soal';
+    button.addEventListener('click', () => {
+      dialog.close();
+      screen.grammar = academy[key];
+      choosePage(10);
+      go('lab9');
+    });
+    $('#modalBody').prepend(button);
+  }
   $('#submitModal').hidden = true;
   $('#cancelModal').textContent = 'Tutup';
 }

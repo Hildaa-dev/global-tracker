@@ -1,3 +1,4 @@
+import { filterGrammarList } from '../../views/studio/grammar.js';
 import { choosePage, screen } from '../../models/studio/state.js';
 import { conversation, draft, media } from '../../models/studio/media.js';
 import { writing } from '../../models/studio/writing.js';
@@ -54,6 +55,10 @@ async function dispatch(action, key) {
 }
 function onInput({ target: { id, value } }) {
   switch (id) {
+    case 'gSearch':
+      screen.grammarQuery = value;
+      filterGrammarList();
+      return;
     case 'sLine':
       writing().lines[screen.step] = value;
       delete writing().checked[screen.step];
@@ -89,6 +94,9 @@ function onChange({ target: { id, value } }) {
     case 'sTask':
       screen.task = value;
       return;
+    case 'gGroup':
+      screen.grammarGroup = value;
+      break;
     case 'sFilter':
       screen.filter = value;
       break;
@@ -119,6 +127,7 @@ function onChange({ target: { id, value } }) {
       return;
   }
   render();
+  filterGrammarList();
 }
 export function initStudio() {
   const mobile = matchMedia('(max-width:740px)');

@@ -1,3 +1,4 @@
+import { filterGrammarList } from '../../views/studio/grammar.js';
 import { attachMedia, clearMedia, discard } from '../studio/media.js';
 import { refreshStatus } from '../../views/studio/usage.js';
 import { renderBase } from '../core/router.js';
@@ -38,6 +39,7 @@ function renderWorkspace() {
   attachMedia();
   refreshStatus();
   if (studyUI.activePane === 0) filterSavedWords();
+  if (studyUI.activePane === 10) filterGrammarList();
 }
 
 export { renderWorkspace };

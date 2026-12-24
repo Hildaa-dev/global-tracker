@@ -10,8 +10,8 @@
   margin: 0;
 }
 .gt-coach-item {
-  border: 1px solid var(--border, #dce6e6);
-  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid var(--border, light-dark(#dce6e6, var(--dark-border)));
+  background: light-dark(rgba(255, 255, 255, 0.45), var(--dark-raised));
   border-radius: 13px;
   padding: 14px;
   display: flex;
@@ -51,14 +51,14 @@
 .gt5-detail {
   margin-top: 12px;
   border-radius: 14px;
-  border: 1px solid #d8e4e5;
-  background: rgba(250, 253, 254, 0.7);
+  border: 1px solid light-dark(#d8e4e5, var(--dark-border));
+  background: light-dark(rgba(250, 253, 254, 0.7), var(--dark-mint));
   overflow: hidden;
 }
 .gt5-detail summary {
   padding: 12px 14px;
   font-weight: 700;
-  color: #205d59;
+  color: light-dark(#205d59, var(--dark-accent));
   cursor: pointer;
 }
 .gt5-detail-body {
@@ -73,23 +73,23 @@
   line-height: 1.55;
 }
 .gt5-wrong {
-  color: #94353b;
+  color: light-dark(#94353b, var(--dark-alert));
 }
 .gt5-right {
-  color: #236a58;
+  color: light-dark(#236a58, var(--dark-accent));
 }
 .gt5-evidence,
 .gt5-example {
   padding: 12px;
   border-radius: 12px;
-  background: #eef5f5;
+  background: light-dark(#eef5f5, var(--dark-mint));
   display: grid;
   gap: 6px;
   overflow-wrap: anywhere;
 }
 .gt5-evidence strong {
   font-size: 12px;
-  color: #426865;
+  color: light-dark(#426865, var(--dark-accent));
 }
 .gt-daily-today,
 .gt-daily-timer {
@@ -110,8 +110,8 @@
   margin: 10px 0;
 }
 .gt-daily-metrics > div {
-  border: 1px solid #e0eded;
-  background: rgba(255, 255, 255, 0.66);
+  border: 1px solid light-dark(#e0eded, var(--dark-border));
+  background: light-dark(rgba(255, 255, 255, 0.66), var(--dark-raised));
   border-radius: 14px;
   padding: 13px;
   display: flex;
@@ -123,16 +123,16 @@
   font-size: clamp(17px, 2vw, 25px);
   font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
-  color: #205d59;
+  color: light-dark(#205d59, var(--dark-accent));
 }
 .gt-daily-metrics label {
   font-size: 12px;
-  color: #60767b;
+  color: light-dark(#60767b, var(--dark-text));
 }
 .gt-daily-track {
   height: 7px;
   border-radius: 7px;
-  background: #dce9eb;
+  background: light-dark(#dce9eb, var(--dark-mint));
   overflow: hidden;
 }
 .gt-daily-track span {
@@ -145,7 +145,7 @@
   font-size: clamp(27px, 5vw, 43px);
   font-variant-numeric: tabular-nums;
   letter-spacing: -1.5px;
-  color: #205d59;
+  color: light-dark(#205d59, var(--dark-accent));
 }
 .gt-daily-chart {
   display: grid;
@@ -161,12 +161,12 @@
   min-width: 0;
   padding: 5px 2px;
   background: transparent;
-  color: #526d76;
+  color: light-dark(#526d76, var(--dark-text));
   border-radius: 10px;
   font-size: 11px;
 }
 .gt-daily-chart-day:hover {
-  background: #edf5f5;
+  background: light-dark(#edf5f5, var(--dark-mint));
 }
 .gt-daily-chart-track {
   height: 95px;
@@ -174,20 +174,20 @@
   display: flex;
   align-items: flex-end;
   border-radius: 8px;
-  background: #e2ecee;
+  background: light-dark(#e2ecee, var(--dark-mint));
   overflow: hidden;
 }
 .gt-daily-chart-track i {
   width: 100%;
   display: block;
   border-radius: 8px;
-  background: linear-gradient(0deg, #438b80, #9cd5c6);
+  background: linear-gradient(0deg, #438b80, light-dark(#9cd5c6, var(--dark-mint)));
 }
 .gt-daily-dot {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #c5d5d8;
+  background: light-dark(#c5d5d8, var(--dark-mint));
 }
 .gt-daily-dot.active {
   background: #388c75;
@@ -201,9 +201,9 @@
   font-size: 12px;
   padding: 7px 9px;
   border-radius: 12px;
-  background: #dfefe8;
-  color: #205d59;
-  border: 1px solid white;
+  background: light-dark(#dfefe8, var(--dark-mint));
+  color: light-dark(#205d59, var(--dark-accent));
+  border: 1px solid light-dark(white, var(--dark-border));
 }
 @media (max-width: 600px) {
   .gt-daily-metrics {
@@ -234,10 +234,10 @@
   gap: 12px;
   flex-wrap: wrap;
   padding: 12px;
-  border: 1px solid rgba(89, 137, 128, 0.22);
+  border: 1px solid light-dark(rgba(89, 137, 128, 0.22), var(--dark-border));
   border-radius: 14px;
   margin: 10px 0;
-  background: rgba(228, 244, 238, 0.47);
+  background: light-dark(rgba(228, 244, 238, 0.47), var(--dark-mint));
 }
 .gt6-study-link p {
   margin: 4px 0 0;
@@ -254,8 +254,8 @@
 .gt6-example {
   padding: 14px 16px;
   border-radius: 14px;
-  border: 1px solid rgba(89, 137, 128, 0.25);
-  background: rgba(228, 244, 238, 0.55);
+  border: 1px solid light-dark(rgba(89, 137, 128, 0.25), var(--dark-border));
+  background: light-dark(rgba(228, 244, 238, 0.55), var(--dark-mint));
 }
 .gt6-library {
   display: flex;
@@ -266,7 +266,7 @@
 #gt6-status {
   display: block;
   margin: 8px 0;
-  color: var(--muted, #526567);
+  color: var(--muted, light-dark(#526567, var(--dark-text)));
 }
 
 /* GLOBAL_TRACK_V7 */
@@ -281,7 +281,7 @@
   gap: 12px;
   align-items: center;
   padding: 12px 0;
-  border-top: 1px solid #81999536;
+  border-top: 1px solid light-dark(#81999536, var(--dark-border));
   flex-wrap: wrap;
 }
 .g7task div {
@@ -291,14 +291,14 @@
 }
 .g7task small {
   display: block;
-  color: #54726c;
+  color: light-dark(#54726c, var(--dark-text));
   font-weight: 400;
 }
 .g7stats summary {
   cursor: pointer;
   font-weight: 650;
   padding: 12px 0;
-  color: #125e55;
+  color: light-dark(#125e55, var(--dark-accent));
 }
 .g7stats {
   overflow-wrap: anywhere;
@@ -330,9 +330,13 @@
   min-width: 0;
   gap: 12px;
   padding: clamp(17px, 2vw, 24px);
-  border: 1px solid #dce9e7;
+  border: 1px solid light-dark(#dce9e7, var(--dark-border));
   border-radius: 20px;
-  background: linear-gradient(145deg, #fff, #f7fbfbe8);
+  background: linear-gradient(
+    145deg,
+    light-dark(#fff, var(--dark-raised)),
+    light-dark(#f7fbfbe8, var(--dark-mint))
+  );
   box-shadow: 0 5px 18px #194a4809;
 }
 .gt72-grid > .gt-coach-item > strong {
@@ -354,11 +358,11 @@
 }
 .gt72-grid details,
 .gt72-empty {
-  border-top: 1px solid #dce8e6;
+  border-top: 1px solid light-dark(#dce8e6, var(--dark-border));
   margin-top: 3px;
 }
 .gt72-empty {
-  color: #536c70;
+  color: light-dark(#536c70, var(--dark-text));
   font-size: 13px;
   padding-top: 15px;
 }
@@ -397,15 +401,15 @@
   background:
     linear-gradient(#20675e, #20675e) center/12px 2px no-repeat,
     linear-gradient(#20675e, #20675e) center/2px 12px no-repeat,
-    #e4f3ef;
+    light-dark(#e4f3ef, var(--dark-mint));
 }
 :is(.g7stats, .gt5-detail, .g7stats details)[open] > summary::after {
   background:
     linear-gradient(#20675e, #20675e) center/12px 2px no-repeat,
-    #d8eee8;
+    light-dark(#d8eee8, var(--dark-mint));
 }
 :is(.g7stats, .gt5-detail, .g7stats details) > summary:focus-visible {
-  outline: 2px solid #20857c;
+  outline: 2px solid light-dark(#20857c, var(--dark-border));
   outline-offset: -3px;
   border-radius: 10px;
 }
@@ -416,7 +420,7 @@
 .gt6-lesson > .gt5-detail > p {
   margin: 0;
   padding: 16px 18px 19px;
-  border-top: 1px solid #dce9e7;
+  border-top: 1px solid light-dark(#dce9e7, var(--dark-border));
   line-height: 1.65;
 }
 .gt5-detail-body,
@@ -439,8 +443,8 @@
 }
 #modalBody .gt6-example + .note {
   margin-top: 20px;
-  background: #f0f5fa;
-  border: 1px solid #dfe9f2;
+  background: light-dark(#f0f5fa, var(--dark-blue-surface));
+  border: 1px solid light-dark(#dfe9f2, var(--dark-border));
 }
 .gt6-lesson :is(.gt6-example, .note) > strong {
   display: block;
@@ -458,7 +462,7 @@
 }
 .gt6-lesson + .row {
   margin-top: 24px;
-  border-top: 1px solid #dce9e7;
+  border-top: 1px solid light-dark(#dce9e7, var(--dark-border));
   padding-top: 20px;
 }
 #modalBody > .gt-coach-item + .gt-coach-item,
@@ -518,9 +522,9 @@
 }
 .sh8 .shnav {
   padding: 8px;
-  border: 1px solid #ffffffcf;
+  border: 1px solid light-dark(#ffffffcf, var(--dark-border));
   border-radius: 20px;
-  background: #ffffff85;
+  background: light-dark(#ffffff85, var(--dark-raised));
   gap: 6px;
 }
 .sh8 .shnav button {
@@ -532,7 +536,7 @@
   border-color: transparent;
 }
 .sh8 .shnav .secondary:hover {
-  background: #fff;
+  background: light-dark(#fff, var(--dark-raised));
 }
 .shgrid,
 .shmetrics {
@@ -549,7 +553,11 @@
   overflow-wrap: anywhere;
 }
 .sh8 .gt-coach-item {
-  background: linear-gradient(140deg, #fffffff5, #f8fdfdda);
+  background: linear-gradient(
+    140deg,
+    light-dark(#fffffff5, var(--dark-raised)),
+    light-dark(#f8fdfdda, var(--dark-mint))
+  );
   padding: 21px;
   gap: 14px;
   border-radius: 20px;
@@ -557,7 +565,7 @@
 }
 .sh8 .gt-coach-item > strong,
 .sh8 small {
-  color: #436462;
+  color: light-dark(#436462, var(--dark-text));
 }
 .sh8 .gt-coach-item .row {
   margin-top: auto;
@@ -569,22 +577,27 @@
 .shmetrics > div {
   border-radius: 16px;
   padding: 16px;
-  background: #f5fbfbdf;
-  color: #46615e;
+  background: light-dark(#f5fbfbdf, var(--dark-mint));
+  color: light-dark(#46615e, var(--dark-text));
   font-size: 13px;
-  border: 1px solid #dcebe9;
+  border: 1px solid light-dark(#dcebe9, var(--dark-border));
 }
 .shmetrics strong {
   display: block;
   font-size: 19px;
   margin: 6px 0 10px;
-  color: #154e48;
+  color: light-dark(#154e48, var(--dark-accent));
 }
 .shhero {
   padding: clamp(18px, 3vw, 36px);
-  border: 1px solid white;
+  border: 1px solid light-dark(white, var(--dark-border));
   border-radius: 22px;
-  background: linear-gradient(120deg, #f5fffa, #d6f1e9 60%, #deeaf9);
+  background: linear-gradient(
+    120deg,
+    light-dark(#f5fffa, var(--dark-mint)),
+    light-dark(#d6f1e9, var(--dark-mint)) 60%,
+    light-dark(#deeaf9, var(--dark-blue-surface))
+  );
   display: grid;
   justify-items: start;
   gap: 14px;
@@ -603,10 +616,10 @@
   margin-top: 6px;
   max-width: 100%;
   padding: 11px;
-  border: 1px solid #cededc;
+  border: 1px solid light-dark(#cededc, var(--dark-border));
   border-radius: 12px;
-  background: white;
-  color: #204244;
+  background: light-dark(white, var(--dark-raised));
+  color: light-dark(#204244, var(--dark-accent));
 }
 .sh8 label,
 .shsound label {
@@ -627,7 +640,7 @@
   width: 18px;
   height: 18px;
   vertical-align: middle;
-  accent-color: #15665f;
+  accent-color: light-dark(#15665f, var(--dark-accent));
 }
 @media (max-width: 600px) {
   .sh8 {

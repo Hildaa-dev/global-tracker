@@ -10,10 +10,11 @@ export function initTheme() {
   function sync() {
     document.documentElement.dataset.theme =
       mode === 'system' ? (system.matches ? 'dark' : 'light') : mode;
-    holder.innerHTML = themeButton(mode);
+    holder.innerHTML = themeButton(document.documentElement.dataset.theme);
   }
-  holder.addEventListener('change', (e) => {
-    mode = e.target.value;
+  holder.addEventListener('click', (e) => {
+    if (!e.target.closest('button')) return;
+    mode = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     storePreference(pref, mode);
     sync();
   });

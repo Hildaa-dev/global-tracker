@@ -62,7 +62,8 @@ try {
       await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1),
       key + ' overflows',
     );
-  await page.selectOption('.g-theme select', 'dark');
+  if ((await page.locator('html').getAttribute('data-theme')) !== 'dark')
+    await page.click('.theme-icon');
   await screenshot('weekly12');
   await page.click('[data-tab="lab9"]');
   await screenshot('home');
