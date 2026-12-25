@@ -140,6 +140,24 @@ function cardAction(action, key) {
 }
 
 function initVocabularyActions() {
+  document.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-pronounce]');
+    if (!button) return;
+    if (!globalThis.speechSynthesis || !globalThis.SpeechSynthesisUtterance)
+      return toast('Audio pengucapan tidak tersedia di browser ini.');
+    const lang = button.dataset.pronounce;
+    const utterance = new SpeechSynthesisUtterance(button.dataset.term);
+    const voice = speechSynthesis
+      .getVoices()
+      .find((v) => v.lang.replace('_', '-').toLowerCase() === lang.toLowerCase());
+    utterance.lang = lang;
+    if (voice) utterance.voice = voice;
+    else toast('Voice aksen pilihan belum tersedia; browser akan mencoba voice bawaan.');
+    utterance.rate = Number($('#pronunciationRate')?.value || 1);
+    utterance.onerror = () => toast('Audio belum bisa diputar.');
+    speechSynthesis.cancel();
+    speechSynthesis.speak(utterance);
+  });
   document.addEventListener('change', ({ target }) => {
     const filter = target.dataset.pick;
     if (!['lv', 'cat', 'kind'].includes(filter)) return;
@@ -148,7 +166,16 @@ function initVocabularyActions() {
     resetDeck();
   });
   document.addEventListener('keydown', (event) => {
-    if (event.key !== 'Enter' || event.isComposing) return;
+    if (
+      event.repeat ||
+      event.shiftKey ||
+      event.ctrlKey ||
+      event.altKey ||
+      event.metaKey ||
+      event.key !== 'Enter' ||
+      event.isComposing
+    )
+      return;
     const field = event.target.id;
     if (field !== 'qWrite' && field !== 'find92') return;
     event.preventDefault();

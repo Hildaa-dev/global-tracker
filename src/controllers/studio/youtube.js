@@ -1,4 +1,7 @@
 import {
+  clipNote,
+  activeCue,
+  guidedCues,
   importCues,
   selectCue,
   resultText,
@@ -14,6 +17,7 @@ import {
   updateNote,
   youtubeState,
 } from '../../models/studio/youtube.js';
+import { warmTranscript } from '../../models/listening/transcripts.js';
 import { render } from '../core/controller.js';
 import { save } from '../core/store.js';
 import { $ } from '../../views/shared/dom.js';
@@ -25,8 +29,12 @@ function persist() {
 export function initYouTube() {
   let debounce;
   function showResult(details = false) {
+    clearTimeout(debounce);
     if (!$('#ytResult')) return;
-    gradeClip();
+    const graded = gradeClip();
+    const script = $('#ytScript');
+    if (script) script.hidden = !details || !graded || clipNote().reference !== activeCue()?.en;
+    if (graded && activeCue()) warmTranscript(selectedVideo().id);
     $('#ytResult').textContent = resultText(undefined, details);
     persist();
   }
@@ -39,6 +47,7 @@ export function initYouTube() {
       return toast('Batas catatan YouTube tercapai. Simpan backup.');
     persist();
     if (field !== 'notes') {
+      if ($('#ytScript')) $('#ytScript').hidden = true;
       clearTimeout(debounce);
       const key = clipKey();
       debounce = setTimeout(() => {
@@ -74,6 +83,7 @@ export function initYouTube() {
     if (event.target.id !== 'ytSelect' || !allVideos().some((v) => v.id === event.target.value))
       return;
     youtubeState().selected = event.target.value;
+    warmTranscript(event.target.value);
     persist();
     render();
   });
@@ -84,6 +94,19 @@ export function initYouTube() {
       value = button.dataset.value,
       state = youtubeState();
     switch (action) {
+      case 'guided':
+        state.selected = allVideos().find((v) => guidedCues(v.id).length).id;
+        state.ranges[state.selected] = { start: guidedCues()[0].start, end: guidedCues()[0].end };
+        break;
+      case 'full':
+        state.ranges[selectedVideo().id] = { start: 0, end: null };
+        break;
+      case 'cue': {
+        const cue = guidedCues()[+value];
+        if (!cue) return;
+        state.ranges[selectedVideo().id] = { start: cue.start, end: cue.end };
+        break;
+      }
       case 'mode':
         state.enabled = value === 'youtube';
         break;
@@ -120,6 +143,7 @@ export function initYouTube() {
       default:
         return;
     }
+    clearTimeout(debounce);
     persist();
     render();
   });

@@ -1,11 +1,7 @@
+import { transcript } from '../listening/transcripts.js';
 import { compareTranscript, tokenize } from '../listening/compare.js';
 import { screen, studio } from './state.js';
 
-const campus = [
-  [0, 3.36, 'The workshop was originally scheduled for nine,'],
-  [3.36, 5.65, "but we've moved it to half past ten."],
-  [5.65, 10.1, 'Please bring your laptop and meet us outside the library.'],
-];
 export const media = {
   local: null,
   source: '',
@@ -15,7 +11,7 @@ export const media = {
   seconds: 0,
   loop: false,
 };
-export const segments = () => media.local ?? campus;
+export const segments = () => media.local ?? transcript(media.key || 'campus').cues;
 export const segment = () => segments()[screen.part];
 export const clipKey = () => [media.key || 'campus', screen.mode, screen.part].join('-');
 export const draft = () => (studio().video[clipKey()] ??= { text: '', hints: [] });

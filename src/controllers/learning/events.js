@@ -1,3 +1,4 @@
+import { warmTranscript } from '../../models/listening/transcripts.js';
 import {
   player,
   practiceSelection,
@@ -148,6 +149,7 @@ function initLearningEvents() {
       const s = clips.find((x) => x.id === studyUI.recordingId),
         text = $('#nText').value;
       if (!tokenize(text).length) return toast('Ketik dulu yang lo dengar.');
+      warmTranscript(s.id);
       const { hits, n } = compareTranscript(s.audio, text);
       learningState().drafts[studyUI.recordingId] = text;
       if (

@@ -190,6 +190,11 @@ test('Built Worker keeps studio routes behind the existing login', async () => {
     },
   };
   const endpoint = url + '/api/studio/usage';
+  assert.ok(
+    [401, 302, 303, 403].includes(
+      (await worker.fetch(new Request(url + '/api/studio/transcript/fieldwork'), env)).status,
+    ),
+  );
   const rejected = await worker.fetch(new Request(endpoint), env);
   assert.ok([401, 302, 303, 403].includes(rejected.status));
   let headers;
@@ -208,4 +213,16 @@ test('Built Worker keeps studio routes behind the existing login', async () => {
   const response = await worker.fetch(new Request(endpoint, { headers }), env);
   assert.equal(response.status, 200);
   assert.equal((await response.json()).state.enabled, false);
+});
+
+test('Transcript cache uses only known lessons and works without AI or D1', async () => {
+  const env = { DB: memory() };
+  const route = 'transcript/fieldwork';
+  assert.equal((await query(env, route)).cache, 'updated');
+  assert.equal((await query(env, route)).cache, 'hit');
+  env.DB.prepare("UPDATE gt_transcript_v15 SET payload='stale'").run();
+  assert.equal((await query(env, route)).cache, 'updated');
+  assert.equal((await query({}, route)).cache, 'bundled');
+  assert.equal((await query(env, 'transcript/unknown')).code, 'unknown');
+  assert.equal((await query(env, route, {})).code, 'method');
 });

@@ -1,6 +1,6 @@
 {
   "name": "global-track",
-  "version": "14.0.0",
+  "version": "15.1.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,7 +9,7 @@
     "dev": "npm run build && npx wrangler dev",
     "lint": "eslint src server scripts/build.mjs scripts/compose.mjs tests",
     "test": "node --test tests/*.test.mjs",
-    "test:browser": "npm run build && node tests/browser.mjs && node tests/studio-browser.mjs && node tests/theme-browser.mjs && node tests/v14-browser.mjs",
+    "test:browser": "npm run build && node tests/browser.mjs && node tests/studio-browser.mjs && node tests/theme-browser.mjs && node tests/v14-browser.mjs && node tests/v15-browser.mjs",
     "format": "prettier --write src server scripts/build.mjs scripts/compose.mjs tests public/index.html",
     "check": "npm run lint && npm test && npm run build"
   },

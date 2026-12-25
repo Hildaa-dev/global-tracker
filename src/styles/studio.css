@@ -1307,3 +1307,73 @@ html[data-theme='dark'] .guide-toggle button {
   color: var(--muted);
   white-space: nowrap;
 }
+
+/* Short answers and guided listening share the Studio palette. */
+.studio .answer-compact,
+.studio #qWrite,
+.question input[data-answer][type='text'] {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding-inline: 12px;
+  border-radius: 12px;
+}
+.studio .gt-audio,
+.studio .gt-script,
+.studio .gt-guided {
+  padding: clamp(16px, 3vw, 24px);
+  border-radius: 18px;
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  background: color-mix(in srgb, #269989 9%, transparent);
+  margin-block: 16px;
+  overflow-wrap: anywhere;
+}
+.studio .gt-audio {
+  display: grid;
+  align-content: center;
+  min-height: 180px;
+  gap: 10px;
+}
+.studio .gt-audio strong {
+  font-size: 1.35rem;
+}
+.studio .gt-script p,
+.studio .gt-guided p {
+  line-height: 1.65;
+  margin: 8px 0 14px;
+}
+.studio .gt-guided a {
+  color: inherit;
+  text-decoration: underline;
+}
+.studio [data-pronounce] {
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 14px;
+}
+.studio .gt-ipa {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 16px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.studio .gt-ipa span {
+  font-size: 1rem;
+}
+.studio .gt-ipa small {
+  margin: 0;
+}
+.studio .s-side [hidden] {
+  display: none !important;
+}
+.studio #drills + .s-row {
+  flex-wrap: wrap;
+}
+@media (max-width: 600px) {
+  .studio .s-field input,
+  .studio .s-field textarea {
+    font-size: 16px;
+  }
+}

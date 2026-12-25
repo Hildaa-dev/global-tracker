@@ -1,6 +1,6 @@
 import { filterGrammarList } from '../../views/studio/grammar.js';
 import { choosePage, screen } from '../../models/studio/state.js';
-import { conversation, draft, media } from '../../models/studio/media.js';
+import { conversation, draft, media, assess, segment } from '../../models/studio/media.js';
 import { writing } from '../../models/studio/writing.js';
 import { progress, activeLesson } from '../../models/studio/grammar.js';
 import { workspace, studyUI } from '../../models/core/runtime.js';
@@ -50,6 +50,7 @@ async function dispatch(action, key) {
   render();
   if (['answerG', 'level', 'restart'].includes(action))
     document.querySelector('#drills')?.scrollIntoView({ block: 'start' });
+  if (action === 'answerG') $('#sGrammar')?.focus({ preventScroll: true });
   if (action === 'lesson' || action === 'topic') window.scrollTo(0, 0);
   if (action === 'essay') $('#sEssay').closest('details').open = true;
 }
@@ -76,6 +77,11 @@ function onInput({ target: { id, value } }) {
       break;
     case 'sDict':
       Object.assign(draft(), { text: value, result: null });
+      $('#sGraded').hidden = true;
+      $('#sLive').textContent =
+        screen.mode !== 'Exam' && value.trim()
+          ? 'Kecocokan sementara · ' + assess(segment()[2], value, draft().hints).score + '%'
+          : '';
       break;
     case 'sVoice':
       Object.assign(conversation(), { draft: value, ai: '', follow: '' });
@@ -145,6 +151,34 @@ export function initStudio() {
       console.error(err);
       toast('Aksi belum berhasil. Coba lagi.');
     });
+  });
+  document.addEventListener('keydown', (event) => {
+    if (
+      event.defaultPrevented ||
+      event.keyCode === 229 ||
+      event.key !== 'Enter' ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.altKey
+    )
+      return;
+    const selector = {
+      sAnswer: '[data-studio="read"][data-val=""]',
+      sLine: '[data-studio="line"]',
+      sGuess: '[data-studio="guess"]',
+      sGrammar: '[data-studio="answerG"][data-val=""]',
+      sDict: '[data-studio="dictate"]',
+      ytAnswer: '[data-youtube="grade"]',
+      nText: '[data-nine="check"]',
+    }[event.target.id];
+    if (!selector) return;
+    const button = document.querySelector(selector);
+    if (!button || button.disabled) return;
+    event.preventDefault();
+    button.click();
   });
   document.addEventListener('input', onInput);
   document.addEventListener('change', onChange);

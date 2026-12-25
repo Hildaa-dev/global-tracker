@@ -113,7 +113,7 @@ export function enrich(existing) {
 }
 export function curriculumExercise(lesson, index, stage, round) {
   const pattern = lesson.questions[(index + round + stage) % lesson.questions.length];
-  const name = names[(index + round * 3 + stage * 5) % names.length];
+  const name = names[(index * 7 + round * 3 + stage * 5) % names.length];
   const base = pattern.sentence.replaceAll('@', name);
   const choices = [pattern.key, pattern.wrong];
   return {

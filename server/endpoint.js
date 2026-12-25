@@ -1,3 +1,4 @@
+import { cachedTranscript } from './transcripts.js';
 import { prepare, snapshot, reserve, settle, boundaries } from './ledger.js';
 import { plan, resultOf } from './coach.js';
 
@@ -11,6 +12,12 @@ const ready = new WeakSet();
 export async function studioEndpoint(request, env) {
   const url = new URL(request.url);
   const db = env.global_track_ink ?? env.DB;
+  const prefix = '/api/studio/transcript/';
+  if (url.pathname.startsWith(prefix)) {
+    if (request.method !== 'GET') return error('method', 405);
+    const result = await cachedTranscript(db, url.pathname.slice(prefix.length));
+    return result ? reply(result) : error('unknown', 404);
+  }
   if (!db?.prepare || !env.AI?.run) return error('configuration', 503);
   try {
     if (!ready.has(db)) {

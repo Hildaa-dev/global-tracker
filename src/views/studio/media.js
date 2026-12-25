@@ -27,10 +27,14 @@ export function listeningView() {
     exam = screen.mode === 'Exam',
     easy = screen.mode === 'Easy';
   const r = d.result;
+  const translation = segment()[3];
+  const audioOnly = media.key === 'fieldwork';
   return `<section class="s-paper">${title('Listening · video', 'Dengar, tulis, ucapkan')}
  ${listeningTabs()}
+ ${row(button('Campus · 3 segmen', 'track', 'campus', !media.local && !audioOnly ? 'main' : ''), button('Fieldwork · 12 segmen', 'track', 'fieldwork', audioOnly ? 'main' : ''))}
+ <small>Global Track · Naskah orisinal dan suara sintetis. Enter untuk periksa, Shift + Enter untuk baris baru.</small>
  ${row(`<select id="sMode" aria-label="Tingkat dikte">${options(['Easy', 'Medium', 'Hard', 'Exam'], screen.mode)}</select>`, goButton('Koleksi dikte', 3))}
- <div class="s-split"><div><video id="sVideo" playsinline preload="auto" aria-label="Video latihan"></video>
+ <div class="s-split"><div>${audioOnly ? '<div class="gt-audio"><strong>Research briefing</strong><p>Fieldwork · B1–B2</p><audio id="sVideo" preload="auto"></audio><progress id="gtTime" aria-label="Progres audio" max="5" value="0"></progress></div>' : '<video id="sVideo" playsinline preload="auto" aria-label="Video latihan"></video>'}
  ${row(
    button('Putar segmen', 'play', '', 'main'),
    button('Jeda', 'pause'),
@@ -48,7 +52,7 @@ export function listeningView() {
  <label>Subtitle<input type="file" id="sSub" accept=".vtt,.srt"></label>
  ${row(button('Buka video', 'openVideo'), button('Video bawaan', 'resetVideo'))}</details></div>
  <div class="s-side"><span class="s-kicker">Segmen ${screen.part + 1} / ${segments().length}</span>
- ${field('Ketik yang lo dengar', 'sDict', d.text, 'Coba tanpa membuka kata…', 650)}
+ ${field('Ketik yang lo dengar', 'sDict', d.text, 'Coba tanpa membuka kata…', 650)}<small id="sLive" role="status"></small>
  ${
    !exam && screen.mode !== 'Hard' && !r
      ? `<div class="s-masks">${tokenize(text)
@@ -67,8 +71,27 @@ export function listeningView() {
      : `<small>${exam ? 'Satu kali putar pada 1× per percobaan, tanpa petunjuk.' : 'Tanpa petunjuk kata.'}</small>`
  }
  ${row(button('Periksa', 'dictate', '', 'main'), button('Coba lagi', 'retryVideo'))}
- ${r ? output(r.score + '% · ' + text + '\nTerlewat · ' + (r.miss.join(', ') || 'tidak ada') + '\nTambahan · ' + (r.extra.join(', ') || 'tidak ada') + '\nPetunjuk · ' + d.hints.length + ' kata') : ''}
- ${row(screen.part ? button('Sebelumnya', 'part', screen.part - 1) : '', screen.part + 1 < segments().length ? button('Selanjutnya', 'part', screen.part + 1) : goButton('Latihan dikte lain', 3))}</div></div>
+ <div id="sGraded">${r ? output(r.score + '% · ' + text + '\nTerlewat · ' + (r.miss.join(', ') || 'tidak ada') + '\nTambahan · ' + (r.extra.join(', ') || 'tidak ada') + '\nPetunjuk · ' + d.hints.length + ' kata') : ''}
+ ${r && translation ? `<div class="s-info"><strong>Terjemahan Indonesia</strong><p>${esc(translation)}</p><small>Naskah Global Track · Latihan dikte</small></div>` : ''}
+ ${
+   !media.local && r
+     ? '<details><summary>Semua segmen dan terjemahan</summary>' +
+       segments()
+         .map(
+           ([a, b, t, id], i) =>
+             '<article>' +
+             button(a.toFixed(2) + '–' + b.toFixed(2) + ' s', 'seekPart', i) +
+             '<p lang="en">' +
+             esc(t) +
+             '</p><p>' +
+             esc(id) +
+             '</p></article>',
+         )
+         .join('') +
+       '</details>'
+     : ''
+ }
+ </div>${row(screen.part ? button('Sebelumnya', 'part', screen.part - 1) : '', screen.part + 1 < segments().length ? button('Selanjutnya', 'part', screen.part + 1) : goButton('Latihan dikte lain', 3))}</div></div>
  <h3>Shadowing</h3><p>Tirukan satu segmen. Putar ulang rekaman lo dan bandingkan jeda serta tekanannya.</p>${recorder()}</section>`;
 }
 function turns(items) {

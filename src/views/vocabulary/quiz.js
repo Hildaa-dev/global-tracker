@@ -85,7 +85,9 @@ function renderQuiz() {
             true,
           )
         : q.typed
-          ? '<input id="qWrite" placeholder="Ketik jawaban…" aria-label="Jawaban kuis" autocomplete="off" spellcheck="false">' +
+          ? '<input style="width:' +
+            (w.term.includes(' ') ? 32 : 16) +
+            'ch;max-width:100%" id="qWrite" placeholder="Ketik jawaban…" aria-label="Jawaban kuis" autocomplete="off" spellcheck="false">' +
             learningButton('Periksa', 'answer', 'write', true)
           : q.options.map((x, i) => learningButton(x, 'answer', i)).join('')) +
       learningButton('Tutup kuis', 'cards'),

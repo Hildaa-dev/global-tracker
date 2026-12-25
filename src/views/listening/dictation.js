@@ -1,3 +1,4 @@
+import { transcript } from '../../models/listening/transcripts.js';
 import { studyUI } from '../../models/core/runtime.js';
 import { learningState } from '../../models/learning/store.js';
 import { compareTranscript, tokenize } from '../../models/listening/compare.js';
@@ -80,6 +81,11 @@ function dictationFeedback(s, z) {
   const a = compareTranscript(s.audio, z.text),
     x = tokenize(s.audio);
   return (
+    '<div class="gt-script"><strong>Naskah Global Track</strong><p lang="en">' +
+    esc(s.audio) +
+    '</p><strong>Terjemahan Indonesia</strong><p>' +
+    esc(transcript(s.id)?.id) +
+    '</p></div>' +
     '<h3>' +
     a.hits +
     '/' +

@@ -87,7 +87,9 @@ function practiceTest(s) {
                     )
                     .join('') +
                   '</div>'
-                : '<input type="text" aria-label="Jawaban soal ' +
+                : '<input type="text" style="width:' +
+                  (q.answer?.[0]?.trim().split(/\s+/).length === 1 ? '16ch' : '32ch') +
+                  ';max-width:100%" aria-label="Jawaban soal ' +
                   (i + 1) +
                   '" data-answer="' +
                   i +

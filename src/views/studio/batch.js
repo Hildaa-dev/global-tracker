@@ -17,7 +17,7 @@ export function batchView() {
  ${
    card
      ? `<div class="s-info"><b>${screen.wordAt + 1}/${screen.batch.length} · ${esc(card.lv)} · ${esc(card.meaning)}</b><p>${esc(card.example.replace(new RegExp(card.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), '____'))}</p>
- ${r ? output((r.correct ? 'Tepat' : 'Masuk review · jawaban lo “' + r.value + '”') + '\n' + card.term + ' · ' + card.example) + row(button('Lanjut', 'wordNext', '', 'main'), runAI('Contoh lain dari AI', 'askV')) + output(screen.wordAI) : `<input aria-label="Tebak frasa" placeholder="Isi bagian yang hilang" id="sGuess" maxlength="240">${row(button('Periksa', 'guess', '', 'main'), button('Belum tahu', 'skip'))}`}</div>`
+ ${r ? output((r.correct ? 'Tepat' : 'Masuk review · jawaban lo “' + r.value + '”') + '\n' + card.term + ' · ' + card.example) + row(button('Lanjut', 'wordNext', '', 'main'), runAI('Contoh lain dari AI', 'askV')) + output(screen.wordAI) : `<input class="answer-compact" style="width:${card.term.includes(' ') ? 32 : 16}ch;max-width:100%" aria-label="Tebak frasa" placeholder="Isi bagian yang hilang" id="sGuess" maxlength="240">${row(button('Periksa', 'guess', '', 'main'), button('Belum tahu', 'skip'))}`}</div>`
      : `<p>${count ? count + ' kartu tersisa dalam kategori ini. Jawab tanpa melihat kartu. Yang sulit masuk Review.' : 'Kategori ini selesai. Pilih kategori lain, buka Review, atau tambahkan kata dari bacaan lo.'}</p>`
  }
  <small>Gunakan idiom secara natural saat Speaking. Untuk Writing akademik, mulai dari kolokasi. Level adalah panduan belajar, tanpa jaminan kemunculan di ujian.</small></section>`;

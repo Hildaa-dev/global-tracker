@@ -10,13 +10,24 @@ import {
   levels,
   passed,
 } from '../../models/studio/grammar.js';
-import { esc, button, options, field, meter, output, row, title, runAI } from './common.js';
+import {
+  esc,
+  button,
+  options,
+  field,
+  shortField,
+  meter,
+  output,
+  row,
+  title,
+  runAI,
+} from './common.js';
 
 const council = 'https://learnenglish.britishcouncil.org/grammar';
 const cambridge = 'https://dictionary.cambridge.org/grammar/british-grammar/';
 const feedback = (q, l) =>
   q
-    ? `<div class="s-info ${q.correct ? '' : 'retry'}"><strong>${q.correct ? 'Tepat' : 'Coba perhatikan'} · ${esc(q.key)}</strong><p>Jawaban lo: ${esc(q.value)}</p><p lang="en">${esc(fillBlank(q.sentence, q.key))}</p><p>${esc(q.explain || l.rule)}</p></div>`
+    ? `<div class="s-info ${q.correct ? '' : 'retry'}"><strong>${q.correct ? 'Tepat' : 'Coba perhatikan · Belum cocok dengan acuan'} · ${esc(q.key)}</strong><p>Jawaban lo: ${esc(q.value)}</p><p lang="en">${esc(q.whole ? q.key : fillBlank(q.sentence, q.key))}</p><p>${esc(q.explain || l.rule)}</p></div>`
     : '';
 
 function list() {
@@ -135,14 +146,14 @@ export function grammar() {
   ${row(button('Daftar materi', 'lesson'), '<span class="s-kicker">' + esc(l.group) + ' · ' + l.level + '</span>')}
   <h2>${esc(l.name)}</h2><a class="g-mobile-guide" href="#gLessonGuide">Panduan & progres materi</a>
   ${notes(l)}
-  <div id="drills" tabindex="-1"><h3>Latihan · 15 soal</h3><p class="small muted">Easy: pilih jawaban · Medium: isi bagian kosong · Hard: koreksi bentuk dalam kurung. Ulangi pola dengan variasi konteks untuk menguatkan pemahaman.</p></div>
+  <div id="drills" tabindex="-1"><h3>Latihan · 15 soal</h3><p class="small muted">Easy: pilih jawaban · Medium: isi bagian kosong · Hard: koreksi bentuk dalam kurung. Campuran: 15 soal termasuk susun kalimat, penyuntingan dan dua transformasi lintas topik. Skor campuran terpisah dari syarat penguasaan.</p></div>
   ${row(...levels.map((label, i) => button(label, 'level', i, p.stage === i ? 'main' : '')))}
   ${meter(n, 15)}
   ${
     n === 15
       ? `<h3>Hasil ${p.history[0]?.score ?? Math.round((p.answers.filter((a) => a.correct).length / 15) * 100)}% · Review ${esc(p.due || '')}</h3>${button('Tes ulang', 'restart', '', 'main')}`
-      : `<h3>Soal ${n + 1} / 15</h3><p class="s-prompt" lang="en">${esc(q.sentence)}</p>
-  ${p.stage === 0 ? row(...q.choices.map((x) => button(x, 'answerG', x))) : field(p.stage === 2 ? 'Koreksi bagian dalam kurung siku' : 'Lengkapi bagian kosong', 'sGrammar', '', p.stage === 1 ? q.choices.join(' / ') : 'Ketik bentuk yang tepat (atau no article)', 90) + button('Periksa', 'answerG', '', 'main')}`
+      : `<h3>Soal ${n + 1} / 15</h3>${q.kind ? '<strong>' + esc(q.kind) + '</strong><p>' + esc(q.cue || 'Pilih jawaban yang benar.') + '</p>' : ''}${q.source ? '<p lang="en">' + esc(q.source) + '</p>' : ''}<p class="s-prompt" lang="en">${esc(q.sentence)}</p>
+  ${p.stage === 0 || q.select ? row(...q.choices.map((x) => button(x, 'answerG', x))) : shortField(p.stage === 2 ? 'Koreksi bagian dalam kurung siku' : q.whole ? 'Kalimat lengkap' : 'Jawaban', 'sGrammar', '', p.stage === 1 ? q.choices.join(' / ') : 'Ketik jawaban', 420, q.whole ? 99 : q.key.trim().split(/\s+/).length) + button('Periksa', 'answerG', '', 'main') + '<small>Enter untuk periksa. Untuk artikel kosong, ketik no article.</small>'}`
   }
   ${feedback(p.answers.at(-1), l)}
   <details><summary>Lihat jawaban yang keliru</summary>${
@@ -153,7 +164,7 @@ export function grammar() {
   }</details>
   ${field('Pakai pola ini dalam kalimat sendiri', 'sOwn', p.own, 'Tulis minimal empat kata', 500)}
   ${row(button('Sudah gue cek', 'own'), runAI('Bahas bersama AI', 'askG'))}
-  ${output(p.ai)}<small>${passed(p) ? 'Dikuasai' : p.checked ? 'Kalimat sudah dicek sendiri' : 'Target penguasaan'} · Minimal 85% dua kali berturut-turut dan satu contoh yang lo cek sendiri.</small>
+  ${output(p.ai)}<small>${passed(p) ? 'Dikuasai' : p.checked ? 'Kalimat sudah dicek sendiri' : 'Target penguasaan'} · Minimal 85% dua kali berturut-turut di Easy, Medium atau Hard dan satu contoh yang lo cek sendiri. Campuran untuk latihan tambahan.</small>
   ${p.v11Answers ? `<details><summary>Arsip V11 · ${p.v11Answers.length} jawaban</summary>${p.v11Answers.map((a) => feedback(a, l)).join('')}</details>` : ''}
   </section><aside class="s-paper g-guide" id="gLessonGuide">
   <strong>Progres materi · ${idx + 1}/${lessons.length}</strong><small>${n} / 15 dijawab · ${p.answers.filter((x) => x.correct).length} benar</small>${meter(n, 15)}

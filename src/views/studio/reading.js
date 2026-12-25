@@ -33,7 +33,7 @@ export function readingView() {
  <div id="sPassage" lang="en">${p.passage.map(([label, text]) => `<p><b>${esc(label)}</b> ${marked(text, r.evidence)}</p>`).join('')}</div></div>
  <div class="s-side"><span class="s-kicker">${esc(q.topic)} · ${r.i + 1} / ${total}</span>
  ${meter(n, total)}<p class="s-prompt">${esc(q.prompt)}</p>
- ${q.options?.length ? row(...q.options.map((x) => button(x, 'read', x, a?.value === x ? 'active' : ''))) : `<input id="sAnswer" aria-label="Jawaban" value="${esc(a?.value)}" placeholder="Ketik jawaban">${button('Periksa', 'read', '', 'main')}`}
+ ${q.options?.length ? row(...q.options.map((x) => button(x, 'read', x, a?.value === x ? 'active' : ''))) : `<input class="answer-compact" style="width:${q.answer.some((a) => String(a).includes(' ')) ? 32 : 16}ch;max-width:100%" id="sAnswer" aria-label="Jawaban" value="${esc(a?.value)}" placeholder="Ketik jawaban">${button('Periksa', 'read', '', 'main')}`}
  ${a ? output((a.ok ? 'Tepat' : 'Cek lagi') + ' · ' + q.answer.join(' / ') + '\n' + q.explain) : ''}
  ${row(r.i ? button('Sebelumnya', 'question', r.i - 1) : '', r.i < total - 1 ? button('Selanjutnya', 'question', r.i + 1, 'main') : button('Ulang bacaan', 'readAgain'))}
  <small>${Object.values(r.answers).filter((x) => x.ok).length} benar · ${n} dijawab</small>

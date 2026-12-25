@@ -1,7 +1,8 @@
+import { mix, matches } from './mixed.js';
 import guide from '../../data/studio/guide.json' with { type: 'json' };
 export { guide };
 import variations from '../../data/studio/contrasts.json' with { type: 'json' };
-import { enrich, curriculumExercise, normalizeAnswer } from './curriculum.js';
+import { enrich, curriculumExercise } from './curriculum.js';
 import { screen, studio, mark } from './state.js';
 import { today, shift } from '../shared/date.js';
 
@@ -231,7 +232,7 @@ const originals = [
   pair,
 }));
 export const lessons = enrich(originals);
-export const levels = ['Easy', 'Medium', 'Hard'];
+export const levels = ['Easy', 'Medium', 'Hard', 'Campuran'];
 export function activeLesson() {
   return lessons.find((l) => l.id === screen.grammar) || lessons[0];
 }
@@ -255,6 +256,8 @@ export function progress(id) {
   return p;
 }
 export function exercise(lesson, index, stage = 0, round = 0) {
+  if (stage === 3)
+    return mix(exercise(lesson, index, 0, round), index, 2 * (lessons.indexOf(lesson) + round));
   if (lesson.questions) return curriculumExercise(lesson, index, stage, round);
   const variant = (index + stage * 2 + round) % 5;
   if (variant) {
@@ -301,7 +304,7 @@ export function submitGrammar(lesson, value) {
   const p = progress(lesson.id),
     q = exercise(lesson, p.answers.length, p.stage, p.round);
   if (!value.trim() || p.answers.length >= 15) return;
-  const correct = normalizeAnswer(value) === normalizeAnswer(q.key);
+  const correct = matches(q, value);
   p.answers.push({ ...q, correct, value });
   if (p.answers.length % 5 === 0)
     mark(
@@ -319,7 +322,11 @@ export function submitGrammar(lesson, value) {
 export function passed(p) {
   return (
     p.history.length >= 2 &&
-    p.history.slice(0, 2).every((h) => h.score >= 85) &&
+    p.history.filter((h) => h.stage !== 3).length >= 2 &&
+    p.history
+      .filter((h) => h.stage !== 3)
+      .slice(0, 2)
+      .every((h) => h.score >= 85) &&
     p.checked &&
     p.own.trim().split(/\s+/).length >= 4
   );

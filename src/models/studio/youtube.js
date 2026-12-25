@@ -1,10 +1,11 @@
+import { transcript } from '../listening/transcripts.js';
 import { studio, mark } from './state.js';
 import { assess, parseCues } from './media.js';
 import { tokenize } from '../listening/compare.js';
 import { today } from '../shared/date.js';
 
 // Public, spoken-language learning videos published by the channels shown.
-// No media files or captions are fetched or re-hosted.
+// External players stay on YouTube. The guided clips use short attributed excerpts.
 export const catalog = [
   {
     id: 'P2jvBE6DiHo',
@@ -250,16 +251,50 @@ export function allVideos() {
 export function selectedVideo() {
   return allVideos().find((v) => v.id === youtubeState().selected) || catalog[0];
 }
+export function guidedCues(id = selectedVideo().id) {
+  const item = transcript(id);
+  if (!item?.source) return [];
+  // The two VOA prompts cover only the first speaker, within a longer playback interval.
+  const rows = item.cues || [[0, 60, item.en, item.id]];
+  return rows.map(([from, to, en, translation]) => ({
+    from,
+    to,
+    en,
+    translation,
+    source: item.source,
+    opening: !item.cues,
+    start: Math.floor(from),
+    end: Math.ceil(to),
+  }));
+}
 export function clipRange() {
-  return youtubeState().ranges[selectedVideo().id] || { start: 0, end: null };
+  const state = youtubeState(),
+    id = selectedVideo().id;
+  if (state.ranges[id]) return state.ranges[id];
+  const first = guidedCues(id)[0];
+  if (first && !state.entries[id + ':0:end']) return { start: first.start, end: first.end };
+  return { start: 0, end: null };
+}
+export function activeCue() {
+  const { start, end } = clipRange();
+  return guidedCues().find((c) => c.start === start && c.end === end);
 }
 export function clipKey(id = selectedVideo().id, range = clipRange()) {
   return [id, range.start, range.end ?? 'end'].join(':');
 }
 export function clipNote() {
   const key = clipKey();
+  const saved = youtubeState().entries[key];
+  if (saved && !saved.reference && !saved.manual && activeCue()) saved.reference = activeCue().en;
   // Empty views do not allocate permanent records.
-  return youtubeState().entries[key] || { answer: '', reference: '', notes: '', result: null };
+  return (
+    youtubeState().entries[key] || {
+      answer: '',
+      reference: activeCue()?.en || '',
+      notes: '',
+      result: null,
+    }
+  );
 }
 export function updateNote(field, value) {
   if (!['answer', 'reference', 'notes'].includes(field)) return false;
@@ -267,6 +302,7 @@ export function updateNote(field, value) {
     key = clipKey();
   if (!state.entries[key] && Object.keys(state.entries).length >= 300) return false;
   const note = (state.entries[key] ??= clipNote());
+  if (field === 'reference') note.manual = true;
   note[field] = String(value).slice(0, field === 'notes' ? 6000 : 2000);
   if (field !== 'notes') note.result = null;
   return true;

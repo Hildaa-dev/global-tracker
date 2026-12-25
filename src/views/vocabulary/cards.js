@@ -1,3 +1,4 @@
+import { pronunciationFor } from '../../models/vocabulary/pronunciation.js';
 import { studyUI } from '../../models/core/runtime.js';
 import { learningState, savedWords } from '../../models/learning/store.js';
 import { findSavedCard } from '../../models/vocabulary/cards.js';
@@ -153,6 +154,18 @@ function renderFlashcards() {
       <small>${esc(card.source || 'Koleksi pribadi')}</small>
     </div>
     ${cardFace(card, speak)}
+    ${
+      !speak || studyUI.showAnswer
+        ? `<div class="row"><button type="button" data-pronounce="en-GB" data-term="${esc(card.term)}">🔊 UK</button><button type="button" data-pronounce="en-US" data-term="${esc(card.term)}">🔊 US</button><label>Kecepatan <select id="pronunciationRate"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select></label></div><div class="gt-ipa">${
+            pronunciationFor(card.term)
+              ?.map(
+                (phonemes, index) =>
+                  '<span lang="en">' + (index ? 'US' : 'UK') + ' /' + esc(phonemes) + '/</span>',
+              )
+              .join('') || 'IPA belum tersedia untuk kata ini.'
+          }<small>IPA perkiraan eSpeak NG · ˈ menandai tekanan utama.</small></div>`
+        : ''
+    }
     ${speak ? speakingPractice(card, cards) : ''}
     ${cardActions(saved, cards.length)}
     <details>

@@ -1,5 +1,7 @@
 import { save } from '../core/store.js';
 import { quota } from '../../models/studio/quota.js';
+import fieldwork from '../../../public/audio/fieldwork.mp3';
+import { warmTranscript } from '../../models/listening/transcripts.js';
 import campusMP4 from '../../../public/audio/campus.mp4';
 import campusWebM from '../../../public/audio/campus.webm';
 import {
@@ -53,13 +55,16 @@ export function attachMedia() {
   screen.recordMode = v ? 'shadow' : 'voice';
   if (!$('#sRecTime') || media.owner !== owner()) discard();
   if (!v) return;
+  if (!media.local) warmTranscript(media.key || 'campus');
   v.src =
-    media.source || (v.canPlayType('video/mp4; codecs="avc1.42E01E"') ? campusMP4 : campusWebM);
+    media.key === 'fieldwork'
+      ? fieldwork
+      : media.source || (v.canPlayType('video/mp4; codecs="avc1.42E01E"') ? campusMP4 : campusWebM);
   v.onloadedmetadata = () => {
     v.currentTime = segment()[0];
   };
   v.onerror = () => {
-    if (!media.source && v.src === campusMP4) v.src = campusWebM;
+    if (media.key !== 'fieldwork' && !media.source && v.src === campusMP4) v.src = campusWebM;
     else $('#sPlayback').textContent = 'Video tidak didukung di browser ini.';
   };
 }
@@ -159,6 +164,8 @@ async function play() {
     }
     d.played = true;
     playTimer = setInterval(() => {
+      const clock = $('#gtTime');
+      if (clock) clock.value = v.currentTime - from;
       if (v.currentTime >= to || v.ended) {
         if (media.loop && !exam) {
           v.currentTime = from;
@@ -246,8 +253,16 @@ export async function mediaAction(action, key) {
     media.loop = !media.loop;
     return true;
   }
-  if (action === 'part') {
+  if (action === 'part' || action === 'seekPart') {
     screen.part = +key;
+    return true;
+  }
+  if (action === 'track') {
+    if (!['campus', 'fieldwork'].includes(key)) return false;
+    await readVideo(false);
+    media.key = key;
+    media.name = key === 'fieldwork' ? 'Fieldwork · Research briefing' : 'Campus · Workshop';
+    media.loop = false;
     return true;
   }
   if (action === 'resetVideo' || action === 'openVideo') {
@@ -264,6 +279,7 @@ export async function mediaAction(action, key) {
         toast('Ketik jawaban dahulu.');
         return false;
       }
+      if (d.result) return false;
       d.result = assess(segment()[2], d.text, d.hints);
       mark(7, d.result.score, screen.mode + ' · segmen ' + (screen.part + 1));
     }

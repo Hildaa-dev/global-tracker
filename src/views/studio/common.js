@@ -15,6 +15,8 @@ export const title = (label, text) =>
   `<span class="s-kicker">${esc(label)}</span><h2>${esc(text)}</h2>`;
 export const field = (label, id, value = '', placeholder = '', max = 6000) =>
   `<label class="s-field">${esc(label)}<textarea id="${id}" rows="4" maxlength="${max}" placeholder="${esc(placeholder)}" lang="en" spellcheck="false">${esc(value)}</textarea></label>`;
+export const shortField = (label, id, value = '', placeholder = '', max = 90, words = 1) =>
+  `<label class="s-field">${esc(label)}<input class="answer-compact" style="width:${words === 1 ? '16ch' : words > 6 ? '60ch' : '32ch'};max-width:100%" id="${id}" type="text" maxlength="${max}" value="${esc(value)}" placeholder="${esc(placeholder)}" lang="en" autocomplete="off" spellcheck="false"></label>`;
 export const meter = (n, max) =>
   `<progress value="${Math.min(n, max)}" max="${max || 1}"></progress>`;
 export const output = (text) => (text ? `<div class="s-reply">${esc(text)}</div>` : '');

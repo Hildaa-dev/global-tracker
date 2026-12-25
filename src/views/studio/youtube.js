@@ -1,4 +1,6 @@
 import {
+  guidedCues,
+  activeCue,
   channels,
   resultText,
   allVideos,
@@ -26,29 +28,42 @@ export function youtubeView() {
     range = clipRange(),
     note = clipNote(),
     state = youtubeState();
+  const cue = activeCue(),
+    cues = guidedCues(),
+    ready = cue && cue.en === note.reference;
   const watch = 'https://www.youtube.com/watch?v=' + video.id + '&t=' + range.start + 's';
   const saved = Object.entries(state.entries).filter(([, n]) => n.answer || n.notes || n.completed);
   return `<section class="s-paper yt-workspace">${title('Listening · video', 'Dengar, tulis, ucapkan')}
     ${listeningTabs()}
-    <p class="small muted">Pilih video → tentukan segmen → siapkan acuan → dengarkan tanpa CC → ketik dan cek hasil.</p>
+    <p class="small muted">Pilih video bertanda Dikte siap. Putar tanpa CC, ketik yang lo dengar, lalu tekan Enter. Shift + Enter untuk baris baru.</p>
     <div class="s-split yt-layout">
       <div>
         <label for="ytSelect">Pilih video belajar</label>
         <select id="ytSelect">${options(
-          allVideos().map((v) => [v.id, v.title + ' · ' + v.channel]),
+          allVideos()
+            .slice()
+            .sort((a, b) => Number(!!guidedCues(b.id).length) - Number(!!guidedCues(a.id).length))
+            .map((v) => [
+              v.id,
+              (guidedCues(v.id).length ? 'Dikte siap · ' : 'Latihan bebas · ') +
+                v.title +
+                ' · ' +
+                v.channel,
+            ]),
           video.id,
         )}</select>
+        ${cues.length ? '<div class="s-row">' + cues.map((c, i) => action(c.opening ? 'Dialog pembuka' : 'Segmen ' + (i + 1), 'cue', i, cue?.from === c.from)).join('') + action('Video penuh', 'full') + '</div>' : ''}
         <div class="yt-player"><iframe title="${esc(video.title)}" id="ytPlayer" src="${esc(embedURL(video.id, range))}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
         <div class="yt-meta"><strong>${esc(video.title)}</strong><span class="small muted">${esc(video.channel)} · ${esc(video.level)}</span></div>
         <div class="s-row">${action('Muat ulang segmen', 'reload')}<a class="s-btn" href="${esc(watch)}" target="_blank" rel="noopener">Buka di YouTube</a></div>
         ${video.referencePage ? '<p><a href="' + esc(video.referencePage) + '" target="_blank" rel="noopener noreferrer">Buka transkrip dari penerbit video</a></p>' : ''}
         <small>Putar, jeda, replay, subtitle dan kecepatan lewat kontrol asli YouTube (jika tersedia). Jika video tidak mengizinkan embed, buka lewat tombol YouTube.</small>
-        <div class="yt-range">
+        <details><summary>Atur waktu sendiri</summary><div class="yt-range">
           <label>Mulai<input id="ytStart" value="${esc(timeLabel(range.start))}" inputmode="numeric" placeholder="0:00" maxlength="8"></label>
           <label>Selesai (opsional)<input id="ytEnd" value="${esc(timeLabel(range.end))}" inputmode="numeric" placeholder="0:30" maxlength="8"></label>
           ${action('Terapkan segmen', 'range', '', true)}
         </div>
-        <small>Format menit:detik atau detik. Contoh 1:20 sampai 1:40. Batas durasi mengikuti video. Tiap rentang punya catatan terpisah.</small>
+        <small>Format menit:detik atau detik. Contoh 1:20 sampai 1:40. Batas durasi mengikuti video. Tiap rentang punya catatan terpisah.</small></details>
         <details><summary>Tambah video YouTube sendiri</summary>
           <label>Link video atau ID<input id="ytURL" type="text" placeholder="https://youtu.be/..." maxlength="300"></label>
           <label>Judul (opsional)<input id="ytName" placeholder="Misalnya: Academic lecture" maxlength="110"></label>
@@ -58,9 +73,10 @@ export function youtubeView() {
       <div class="s-side">
         <span class="s-kicker">LATIHAN LISTENING</span>
         <h3>${esc(timeLabel(range.start))}${range.end == null ? ' – akhir video' : ' – ' + esc(timeLabel(range.end))}</h3>
-        <p>${esc(video.task)}</p>
+        ${ready ? '<p>' + (cue.opening ? 'Tulis ucapan pembicara pertama saja, lalu jeda. Pemutar menyediakan satu menit pembuka.' : 'Tulis cuplikan ' + cue.from + '–' + cue.to + ' detik. Abaikan bunyi tambahan akibat pembulatan pemutar.') + '</p>' : '<p>' + esc(video.task) + '</p>' + action('Buka dikte siap pakai', 'guided')}
+
         ${field('Ketik yang lo dengar', 'ytAnswer', note.answer, 'Dengarkan satu bagian, lalu tulis tanpa melihat CC…', 2000)}
-        <details ${note.reference ? '' : 'open'}><summary>Siapkan teks acuan agar bisa dinilai</summary>
+        <details><summary>${ready ? 'Ganti acuan (opsional)' : 'Teks acuan sendiri (opsional)'}</summary>
           <label>Impor subtitle (SRT/VTT, maksimal 1 MB)<input id="ytCueFile" type="file" accept=".srt,.vtt"></label>
           ${
             state.cues[video.id]?.length
@@ -80,14 +96,15 @@ export function youtubeView() {
               : ''
           }
           
-          <p>Tempel teks yang benar dari subtitle/transkrip yang boleh lo gunakan, sesuai rentang waktu ini. Referensi tidak diambil otomatis dari YouTube.</p>
+          <p>Untuk video lain, cari “Tampilkan transkrip” di deskripsi YouTube jika tersedia. Salin bagian yang sesuai dan boleh lo gunakan, atau pakai SRT/VTT dari pembuat video. Untuk latihan tanpa unggah, pilih Dikte siap dan pilih segmen.</p>
           ${field('Teks acuan', 'ytReference', note.reference, 'Tempel transkrip segmen di sini…', 2000)}
         </details>
         ${action('Periksa dikte', 'grade', '', true)}
         <div id="ytResult" class="s-reply" role="status" aria-live="polite">${esc(resultText(note))}</div>
+        ${ready ? '<div id="ytScript" class="gt-guided" ' + (note.result ? '' : 'hidden') + '><strong>Transkrip cuplikan</strong><p lang="en">' + esc(cue.en) + '</p><strong>Terjemahan</strong><p>' + esc(cue.translation) + '</p><a href="' + esc(cue.source) + '" target="_blank" rel="noopener noreferrer">Sumber teks · ' + esc(video.channel) + '</a></div>' : ''}
         ${field('Catatan & vocabulary baru', 'ytNotes', note.notes, 'Ide utama, kata baru, atau bagian yang susah didengar…', 6000)}
         ${note.completed ? '<p class="small yt-done">✓ Latihan tercatat · ' + esc(note.completed) + '</p>' : action('Catat latihan selesai', 'complete', '', true)}
-        <small>Jawaban dan catatan tersimpan di perangkat ini. Skor dikte berasal dari teks acuan yang lo masukkan, bukan penilaian resmi IELTS.</small>
+        <small>Jawaban dan catatan tersimpan di perangkat ini. Skor mengukur kecocokan dengan acuan segmen dan tidak dikonversi ke band IELTS.</small>
       </div>
     </div>
     <details><summary>Temukan lebih banyak video · sumber pilihan</summary><div class="yt-channels">${channels.map(([name, url, desc]) => '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer"><strong>' + esc(name) + '</strong><span>' + esc(desc) + '</span></a>').join('')}</div><p class="small muted">Pilih video dari kanal atau hasil pencarian, lalu salin link video ke kolom tambah video. Hanya video dengan izin embed yang dapat diputar di sini.</p></details>
