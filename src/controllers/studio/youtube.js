@@ -1,4 +1,8 @@
 import {
+  playlist,
+  openLesson,
+  catalog,
+  completedVideo,
   clipNote,
   activeCue,
   guidedCues,
@@ -82,7 +86,7 @@ export function initYouTube() {
     }
     if (event.target.id !== 'ytSelect' || !allVideos().some((v) => v.id === event.target.value))
       return;
-    youtubeState().selected = event.target.value;
+    if (!openLesson(event.target.value)) youtubeState().selected = event.target.value;
     warmTranscript(event.target.value);
     persist();
     render();
@@ -94,6 +98,18 @@ export function initYouTube() {
       value = button.dataset.value,
       state = youtubeState();
     switch (action) {
+      case 'level': {
+        const list = playlist(value);
+        if (!list.length) return;
+        openLesson((list.find((v) => !completedVideo(v.id)) || list[0]).id);
+        break;
+      }
+      case 'lesson':
+        if (!openLesson(value)) return;
+        break;
+      case 'free':
+        state.selected = catalog[0].id;
+        break;
       case 'guided':
         state.selected = allVideos().find((v) => guidedCues(v.id).length).id;
         state.ranges[state.selected] = { start: guidedCues()[0].start, end: guidedCues()[0].end };

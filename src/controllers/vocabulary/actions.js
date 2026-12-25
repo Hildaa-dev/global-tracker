@@ -140,6 +140,23 @@ function cardAction(action, key) {
 }
 
 function initVocabularyActions() {
+  document.addEventListener('input', ({ target }) => {
+    if (target.id !== 'sentenceTry') return;
+    const clean = (s) =>
+      ' ' +
+      s
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, ' ')
+        .trim() +
+      ' ';
+    const text = clean(target.value),
+      term = clean(target.dataset.term);
+    $('#sentenceHint').textContent = !text.includes(term)
+      ? 'Coba masukkan frasa persis seperti di kartu.'
+      : text === term
+        ? 'Tambahkan siapa atau kapan.'
+        : 'Frasa ditemukan. Cek sendiri subjek dan kata kerja, lalu ucapkan tanpa melihat contoh.';
+  });
   document.addEventListener('click', (event) => {
     const button = event.target.closest('[data-pronounce]');
     if (!button) return;

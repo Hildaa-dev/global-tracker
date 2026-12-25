@@ -1,3 +1,24 @@
+import videos from '../../data/studio/course.json' with { type: 'json' };
+export const levels = ['B1', 'B2', 'C1', 'C2'];
+export function playlist(level) {
+  return videos.filter((v) => v.level === level);
+}
+export function currentLevel() {
+  return videos.find((v) => v.id === youtubeState().selected)?.level;
+}
+export function openLesson(id) {
+  const item = videos.find((v) => v.id === id);
+  if (!item) return false;
+  const state = youtubeState(),
+    cue = guidedCues(id)[0];
+  state.selected = id;
+  state.ranges[id] = { start: cue.start, end: cue.end };
+  return true;
+}
+export function completedVideo(id) {
+  const cue = guidedCues(id)[0];
+  return !!youtubeState().entries[clipKey(id, cue)]?.completed;
+}
 import { transcript } from '../listening/transcripts.js';
 import { studio, mark } from './state.js';
 import { assess, parseCues } from './media.js';
@@ -237,16 +258,20 @@ export function embedURL(id, range) {
 export function youtubeState() {
   const state = (studio().youtube ??= {
     enabled: true,
-    selected: catalog[0].id,
+    selected: videos[0].id,
     custom: [],
     ranges: {},
     entries: {},
   });
+  if (!state.courseStarted) {
+    state.courseStarted = true;
+    state.selected = videos[0].id;
+  }
   state.cues ??= {};
   return state;
 }
 export function allVideos() {
-  return [...catalog, ...youtubeState().custom.filter((v) => idPattern.test(v.id))];
+  return [...videos, ...catalog, ...youtubeState().custom.filter((v) => idPattern.test(v.id))];
 }
 export function selectedVideo() {
   return allVideos().find((v) => v.id === youtubeState().selected) || catalog[0];

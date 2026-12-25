@@ -97,6 +97,7 @@ try {
   await pane(7);
   assert.match(await page.locator('#ytPlayer').getAttribute('src'), /youtube-nocookie\.com\/embed/);
   assert.ok((await page.locator('#ytSelect option').count()) >= 18);
+  await click('[data-youtube=free]');
   await click('[data-youtube=full]');
   await click('.yt-workspace details:has(#ytReference) summary');
   await page.fill('#ytAnswer', 'I teach');

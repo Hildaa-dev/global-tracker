@@ -1,4 +1,8 @@
 import {
+  levels,
+  playlist,
+  currentLevel,
+  completedVideo,
   guidedCues,
   activeCue,
   channels,
@@ -31,25 +35,35 @@ export function youtubeView() {
   const cue = activeCue(),
     cues = guidedCues(),
     ready = cue && cue.en === note.reference;
+  const level = currentLevel(),
+    list = playlist(level),
+    index = list.findIndex((v) => v.id === video.id);
   const watch = 'https://www.youtube.com/watch?v=' + video.id + '&t=' + range.start + 's';
   const saved = Object.entries(state.entries).filter(([, n]) => n.answer || n.notes || n.completed);
   return `<section class="s-paper yt-workspace">${title('Listening · video', 'Dengar, tulis, ucapkan')}
     ${listeningTabs()}
-    <p class="small muted">Pilih video bertanda Dikte siap. Putar tanpa CC, ketik yang lo dengar, lalu tekan Enter. Shift + Enter untuk baris baru.</p>
+    <div class="s-row">${levels.map((l) => action(l + ' · ' + playlist(l).filter((v) => completedVideo(v.id)).length + '/20', 'level', l, l === level)).join('')}${action('Video bebas', 'free', '', !level)}</div>
+    <p class="small muted">${level ? level + ' · Latihan ' + (index + 1) + ' dari 20 · Level perkiraan untuk cuplikan. Putar tanpa CC, ketik lalu tekan Enter. Shift + Enter untuk baris baru.' : 'Koleksi lama dan video sendiri. Untuk latihan dengan transkrip, pilih B1 sampai C2.'}</p>
     <div class="s-split yt-layout">
       <div>
         <label for="ytSelect">Pilih video belajar</label>
         <select id="ytSelect">${options(
-          allVideos()
-            .slice()
-            .sort((a, b) => Number(!!guidedCues(b.id).length) - Number(!!guidedCues(a.id).length))
-            .map((v) => [
-              v.id,
-              (guidedCues(v.id).length ? 'Dikte siap · ' : 'Latihan bebas · ') +
-                v.title +
-                ' · ' +
-                v.channel,
-            ]),
+          (level
+            ? list
+            : allVideos().filter(
+                (v) => !levels.includes(v.level) || !playlist(v.level).some((x) => x.id === v.id),
+              )
+          ).map((v, i) => [
+            v.id,
+            (level
+              ? (completedVideo(v.id) ? '✓ ' : '') + (i + 1) + '. '
+              : guidedCues(v.id).length
+                ? 'Dikte siap · '
+                : 'Latihan bebas · ') +
+              v.title +
+              ' · ' +
+              v.channel,
+          ]),
           video.id,
         )}</select>
         ${cues.length ? '<div class="s-row">' + cues.map((c, i) => action(c.opening ? 'Dialog pembuka' : 'Segmen ' + (i + 1), 'cue', i, cue?.from === c.from)).join('') + action('Video penuh', 'full') + '</div>' : ''}
@@ -72,6 +86,7 @@ export function youtubeView() {
       </div>
       <div class="s-side">
         <span class="s-kicker">LATIHAN LISTENING</span>
+        ${level&&ready?'<small>'+({B1:'Dengar dua kali. Tangkap kata kerja dulu, lalu lengkapi kalimat.',B2:'Tangkap frasa yang terdengar menyambung. Ulang sekali untuk cek detail.',C1:'Tulis dalam sekali putar. Setelah memeriksa, parafrasekan inti ucapan di catatan.',C2:'Dikte sekali putar dengan kecepatan asli. Di catatan, jelaskan nuansa atau asumsi pembicara lalu tulis ulang dengan ragam berbeda.'})[level]+'</small>':''}
         <h3>${esc(timeLabel(range.start))}${range.end == null ? ' – akhir video' : ' – ' + esc(timeLabel(range.end))}</h3>
         ${ready ? '<p>' + (cue.opening ? 'Tulis ucapan pembicara pertama saja, lalu jeda. Pemutar menyediakan satu menit pembuka.' : 'Tulis cuplikan ' + cue.from + '–' + cue.to + ' detik. Abaikan bunyi tambahan akibat pembulatan pemutar.') + '</p>' : '<p>' + esc(video.task) + '</p>' + action('Buka dikte siap pakai', 'guided')}
 
@@ -104,6 +119,7 @@ export function youtubeView() {
         ${ready ? '<div id="ytScript" class="gt-guided" ' + (note.result ? '' : 'hidden') + '><strong>Transkrip cuplikan</strong><p lang="en">' + esc(cue.en) + '</p><strong>Terjemahan</strong><p>' + esc(cue.translation) + '</p><a href="' + esc(cue.source) + '" target="_blank" rel="noopener noreferrer">Sumber teks · ' + esc(video.channel) + '</a></div>' : ''}
         ${field('Catatan & vocabulary baru', 'ytNotes', note.notes, 'Ide utama, kata baru, atau bagian yang susah didengar…', 6000)}
         ${note.completed ? '<p class="small yt-done">✓ Latihan tercatat · ' + esc(note.completed) + '</p>' : action('Catat latihan selesai', 'complete', '', true)}
+        ${level ? '<div class="s-row">' + (index ? action('Sebelumnya', 'lesson', list[index - 1].id) : '') + (list[index + 1] ? action('Latihan berikutnya →', 'lesson', list[index + 1].id, true) : '<strong>Akhir daftar ' + level + '</strong>') + '</div>' : ''}
         <small>Jawaban dan catatan tersimpan di perangkat ini. Skor mengukur kecocokan dengan acuan segmen dan tidak dikonversi ke band IELTS.</small>
       </div>
     </div>

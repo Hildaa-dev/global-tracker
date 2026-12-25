@@ -67,7 +67,7 @@ function cardFace(card, speak) {
     <span>${esc([card.pattern, card.syn].filter(Boolean).join(' · '))}</span>`
     : '';
   return `
-    <button type="button" data-nine="turn" aria-pressed="${revealed}" class="fc9 ${revealed ? 'back9' : ''}">
+    <button type="button" data-nine="turn" aria-pressed="${revealed}" class="flip-face">
       <small>${revealed ? 'JAWABAN & CONTOH' : prompt}</small>
       <strong>${esc(revealed === speak ? card.term : card.meaning)}</strong>
       ${details}
@@ -153,17 +153,41 @@ function renderFlashcards() {
       <small>KARTU ${cards.indexOf(card) + 1} / ${cards.length}</small>
       <small>${esc(card.source || 'Koleksi pribadi')}</small>
     </div>
+    <div class="fc9 ${studyUI.showAnswer ? 'back9' : ''}">
     ${cardFace(card, speak)}
     ${
       !speak || studyUI.showAnswer
-        ? `<div class="row"><button type="button" data-pronounce="en-GB" data-term="${esc(card.term)}">🔊 UK</button><button type="button" data-pronounce="en-US" data-term="${esc(card.term)}">🔊 US</button><label>Kecepatan <select id="pronunciationRate"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select></label></div><div class="gt-ipa">${
-            pronunciationFor(card.term)
-              ?.map(
-                (phonemes, index) =>
-                  '<span lang="en">' + (index ? 'US' : 'UK') + ' /' + esc(phonemes) + '/</span>',
-              )
-              .join('') || 'IPA belum tersedia untuk kata ini.'
-          }<small>IPA perkiraan eSpeak NG · ˈ menandai tekanan utama.</small></div>`
+        ? `<div class="gt-ipa">
+    ${['UK', 'US']
+      .map((label, i) => {
+        const ipa = pronunciationFor(card.term)?.[i];
+        return (
+          '<button type="button" data-pronounce="' +
+          (i ? 'en-US' : 'en-GB') +
+          '" data-term="' +
+          esc(card.term) +
+          '"><b>🔊 ' +
+          label +
+          '</b> <span lang="en">' +
+          (ipa ? '/' + esc(ipa) + '/' : 'Dengarkan') +
+          '</span></button>'
+        );
+      })
+      .join('')}
+    <label>Kecepatan<select id="pronunciationRate"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select></label>
+    <small>IPA perkiraan · ˈ menandai tekanan utama</small></div>`
+        : ''
+    }
+    </div>
+    ${
+      studyUI.showAnswer
+        ? `<details class="sentence-step"><summary>Latihan bikin kalimat</summary>
+    <p>Mulai dari satu kejadian nyata. Siapa yang melakukan apa?</p>
+    <p lang="en">I teach Python. → I teach Python online. → I teach Python online every evening.</p>
+    <p>Giliran lo. Baca contoh di kartu, lalu ubah satu detail seperti orang, tempat atau waktu. Pertahankan “${esc(card.term)}”.</p>
+    <label>Kalimat lo<textarea rows="2" id="sentenceTry" data-term="${esc(card.term)}" placeholder="Mulai dari I, My students, atau We…"></textarea></label>
+    <small id="sentenceHint" role="status">Cek frasa saja. Coba ucapkan hasilnya tanpa melihat kartu.</small>
+    </details>`
         : ''
     }
     ${speak ? speakingPractice(card, cards) : ''}

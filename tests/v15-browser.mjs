@@ -1,4 +1,4 @@
-import { guidedCues, catalog } from '../src/models/studio/youtube.js';
+import { guidedCues, playlist } from '../src/models/studio/youtube.js';
 import { transcript } from '../src/models/listening/transcripts.js';
 import { exercise, lessons } from '../src/models/studio/grammar.js';
 import { chromium } from 'playwright-core';
@@ -56,7 +56,12 @@ try {
     );
   await click('.v14-start [data-tab=lab9]');
   await pane(7);
-  const cue = guidedCues(catalog[0].id)[0];
+  for (const level of ['B2', 'C1', 'C2', 'B1']) {
+    await click('[data-youtube=level][data-value="' + level + '"]');
+    assert.equal(await page.locator('#ytSelect option').count(), 20);
+    assert.equal(await page.inputValue('#ytSelect'), playlist(level)[0].id);
+  }
+  const cue = guidedCues(playlist('B1')[0].id)[0];
   await page.fill('#ytAnswer', 'wrong');
   await page.press('#ytAnswer', 'Shift+Enter');
   assert.ok((await page.inputValue('#ytAnswer')).includes('\n'));
@@ -102,6 +107,13 @@ try {
   assert.equal(await page.locator('[data-pronounce]').count(), 2);
   assert.equal(await page.locator('.gt-ipa span').count(), 2);
   await fit('Vocabulary');
+  assert.equal(await page.locator('.fc9 [data-pronounce]').count(), 2);
+  await click('.sentence-step summary');
+  await page.fill('#sentenceTry', 'I teach');
+  await click('[data-nine=quiz]');
+  await page.waitForSelector('.quiz-exit [data-nine=cards]');
+  await click('.quiz-exit [data-nine=cards]');
+  await page.waitForSelector('.fc9');
   assert.deepEqual(errors, []);
   assert.deepEqual(calls, []);
   console.log(

@@ -8,6 +8,8 @@ import { clips } from '../src/models/listening/dictation.js';
 import { transcript } from '../src/models/listening/transcripts.js';
 import { assess } from '../src/models/studio/media.js';
 import {
+  playlist,
+  openLesson,
   catalog,
   guidedCues,
   clipNote,
@@ -65,4 +67,24 @@ test('Guided YouTube clips have individual references and respect saved user edi
     }
   }
   assert.equal(n, 18);
+});
+
+test('80 distinct captioned lessons open and grade without uploading files', () => {
+  workspace.state = {};
+  const ids = new Set();
+  for (const level of ['B1', 'B2', 'C1', 'C2']) {
+    const list = playlist(level);
+    assert.equal(list.length, 20);
+    for (const { id } of list) {
+      ids.add(id);
+      assert.ok(openLesson(id));
+      const c = guidedCues(id)[0];
+      assert.ok(c.translation && c.en && c.end > c.start && c.source.endsWith(id));
+      assert.equal(clipNote().reference, c.en);
+      updateNote('answer', c.en);
+      assert.ok(gradeClip());
+      assert.equal(clipNote().result.score, 100);
+    }
+  }
+  assert.equal(ids.size, 80);
 });

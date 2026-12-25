@@ -60,6 +60,7 @@ test('YouTube native embed validates URLs, imports a supplied cue, computes dict
     embedURL(catalog[0].id, { start: 10, end: 20 }),
     /youtube-nocookie\.com\/embed\/.+start=10&end=20/,
   );
+  youtubeState().selected = catalog[0].id;
   youtubeState().ranges[catalog[0].id] = { start: 0, end: null };
   updateNote('answer', 'I teach English');
   assert.equal(gradeClip(), false);

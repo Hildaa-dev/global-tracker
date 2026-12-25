@@ -37,7 +37,7 @@ function renderQuiz() {
   }
   return sectionCard(
     'Kuis · ' + (q.i + 1) + ' dari ' + q.items.length,
-    '<p>' +
+    '<div class="quiz-exit"><button type="button" data-nine="cards" data-key="">× Keluar dari kuis</button></div><p>' +
       (q.typed
         ? 'Ketik kata atau frasa Inggris sesuai kartu.'
         : 'Pilih arti yang sesuai dengan kartu lo.') +
@@ -89,8 +89,7 @@ function renderQuiz() {
             (w.term.includes(' ') ? 32 : 16) +
             'ch;max-width:100%" id="qWrite" placeholder="Ketik jawaban…" aria-label="Jawaban kuis" autocomplete="off" spellcheck="false">' +
             learningButton('Periksa', 'answer', 'write', true)
-          : q.options.map((x, i) => learningButton(x, 'answer', i)).join('')) +
-      learningButton('Tutup kuis', 'cards'),
+          : q.options.map((x, i) => learningButton(x, 'answer', i)).join('')),
   );
 }
 
