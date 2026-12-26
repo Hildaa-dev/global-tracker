@@ -1448,3 +1448,7 @@ html[data-theme='dark'] .guide-toggle button {
   max-width: 100%;
   min-width: 0;
 }
+.studio .book-path{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;overflow-wrap:anywhere;padding:clamp(14px,3vw,26px)}
+.studio .book-path :is(label,select,input,textarea){min-width:0;max-width:100%;width:100%}
+.studio .book-path p{margin:0}
+.studio .book-path a{text-decoration:underline;text-underline-offset:3px}

@@ -1,3 +1,4 @@
+import { bookPath } from './bookPath.js';
 import { topics, tasks, writing, source, dueTexts } from '../../models/studio/writing.js';
 import { screen } from '../../models/studio/state.js';
 import { lessons } from '../../models/studio/grammar.js';
@@ -49,6 +50,7 @@ export function writingView() {
     n = Object.keys(w.checked).length;
   const reviews = dueTexts();
   return `<section class="s-paper">${title('Writing · terjemahan terpandu', 'Dari kalimat ke paragraf')}
+ ${bookPath()}
  ${reviews.map(([id]) => button('Tes ulang · ' + topics[id][0], 'topic', id)).join('')}
  ${row(
    `<select id="sTopic" aria-label="Topik tulisan">${options(

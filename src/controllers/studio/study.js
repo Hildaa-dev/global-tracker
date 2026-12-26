@@ -1,3 +1,4 @@
+import { entry, notebook, countWords, path } from '../../models/studio/bookPath.js';
 import { today } from '../../models/shared/date.js';
 import {
   activeLesson,
@@ -22,6 +23,14 @@ export async function writeAction(action, key) {
   const w = writing(),
     i = screen.step;
   switch (action) {
+    case 'bookDone':
+      if (!entry().done && countWords(entry().draft) < path[notebook().index][6])
+        return toast('Lengkapi jumlah kata minimum dulu.');
+      entry().done = !entry().done;
+      break;
+    case 'bookNext':
+      notebook().index = Math.min(path.length - 1, notebook().index + 1);
+      break;
     case 'step':
       step(+key);
       break;

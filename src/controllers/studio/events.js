@@ -1,3 +1,4 @@
+import { entry, notebook, countWords, path } from '../../models/studio/bookPath.js';
 import { filterGrammarList } from '../../views/studio/grammar.js';
 import { choosePage, screen } from '../../models/studio/state.js';
 import { conversation, draft, media, assess, segment } from '../../models/studio/media.js';
@@ -14,7 +15,7 @@ import { switchAI, refresh, watchUsage } from './quota.js';
 import { mediaAction, clearMedia } from './media.js';
 import { batchAction, readAction, grammarAction, writeAction, step } from './study.js';
 const groups = [
-  ['step topic stage line revision askW hint example rewrite essay', writeAction],
+  ['bookDone bookNext step topic stage line revision askW hint example rewrite essay', writeAction],
   ['scheduleG lesson level restart answerG own askG', grammarAction],
   ['question read timed readAgain highlight capture undo', readAction],
   ['batch wordNext skip guess askV', batchAction],
@@ -60,6 +61,18 @@ function onInput({ target: { id, value } }) {
       screen.grammarQuery = value;
       filterGrammarList();
       return;
+    case 'bookPage':
+      entry().page = value;
+      break;
+    case 'bookDraft':
+      entry().draft = value;
+      $('#bookCount').textContent =
+        countWords(value) + ' / ' + path[notebook().index][6] + ' kata minimum';
+      if (entry().done) {
+        entry().done = false;
+        document.querySelector('[data-studio=bookDone]').textContent = 'Sudah gue cek';
+      }
+      break;
     case 'sLine':
       writing().lines[screen.step] = value;
       delete writing().checked[screen.step];
@@ -93,6 +106,11 @@ function onInput({ target: { id, value } }) {
 }
 function onChange({ target: { id, value } }) {
   switch (id) {
+    case 'bookIndex':
+      notebook().index = Number(value);
+      save(false);
+      render();
+      return;
     case 'sTopic':
       screen.write = +value;
       step(0);

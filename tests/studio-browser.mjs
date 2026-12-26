@@ -107,6 +107,11 @@ try {
   await click('play');
   await page.waitForFunction(() => document.querySelector('#sVideo').currentTime > 3.5);
   await pane(9);
+  await page.fill('#bookDraft', 'I teach Python. I share examples. I check answers.');
+  await click('bookDone');
+  await click('bookNext');
+  await page.selectOption('#bookIndex', '0');
+  assert.match(await page.inputValue('#bookDraft'), /I teach Python/);
   await screenshot('writing');
   for (let i = 0; i < 6; i++) {
     await click('step', i);
