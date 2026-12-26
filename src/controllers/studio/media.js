@@ -1,3 +1,4 @@
+import { attachCam, clearCam } from './cam.js';
 import { attachDaily, clearDaily } from './daily.js';
 import { attachLab, clearLab } from './lab.js';
 import { save } from '../core/store.js';
@@ -48,6 +49,7 @@ function pause() {
   $('#sVideo')?.pause();
 }
 export function clearMedia() {
+  clearCam();
   clearDaily();
   clearLab();
   generation++;
@@ -55,7 +57,8 @@ export function clearMedia() {
   stop();
 }
 export function attachMedia() {
-  attachDaily();
+  attachCam();
+  if (!document.querySelector('[data-camdesk]')) attachDaily();
   attachLab();
   const v = $('#sVideo');
   screen.recordMode = v ? 'shadow' : 'voice';

@@ -24,7 +24,7 @@ function action(label, key, value = '', main = false) {
 export function listeningTabs() {
   const active = youtubeState().enabled;
   return `<div class="s-row yt-tabs" aria-label="Sumber latihan Listening">
-    ${['dict', 'shadow'].map((m, i) => `<button type="button" data-lab="mode" data-value="${m}" class="s-btn ${lab().mode === m ? 'main' : ''}">${i ? 'Shadowing' : 'Dikte'}</button>`).join('')}
+    ${['dict', 'cam', 'shadow'].map((m, i) => `<button type="button" data-lab="mode" data-value="${m}" class="s-btn ${lab().mode === m ? 'main' : ''}">${['Dikte', 'Cambridge', 'Shadowing'][i]}</button>`).join('')}
     ${action('Dikte bawaan', 'mode', 'local', lab().mode === 'archive' && !active)}
     ${action('Arsip video', 'mode', 'youtube', lab().mode === 'archive' && active)}
   </div>`;
