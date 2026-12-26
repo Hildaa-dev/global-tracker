@@ -343,3 +343,170 @@ body .n9 .nGrid {
     max-height: 36dvh;
   }
 }
+#dailyDesk {
+  display: grid;
+  gap: 16px;
+  max-width: 960px;
+  margin-inline: auto;
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr);
+  color: var(--ink);
+}
+#dailyDesk :is(h2, p, .s-row, details, textarea) {
+  margin: 0;
+}
+#dailyDesk small,
+#ddTime {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.dd-head,
+.dd-find,
+.dd-player,
+#dailyDesk label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.dd-head {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+#dailyDesk select {
+  width: auto;
+  min-width: 0;
+}
+#dailyDesk :is(input, audio, button) {
+  min-width: 0;
+}
+#dailyDesk audio {
+  flex: 1;
+  width: 100%;
+  height: 42px;
+}
+#dailyDesk summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+  font-size: 18px;
+  font-weight: 650;
+}
+#dailyDesk summary::after {
+  content: '＋';
+  margin-left: auto;
+  color: var(--teal);
+}
+#dailyDesk details[open] summary::after {
+  content: '−';
+}
+.dd-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+#dailyDesk .dd-list button:not([hidden]) {
+  display: grid;
+  align-content: start;
+  gap: 7px;
+  grid-template-rows: auto 1fr auto;
+  white-space: normal;
+  text-align: left;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-raised);
+  color: var(--ink);
+  line-height: 1.5;
+}
+#dailyDesk .dd-list button:hover {
+  border-color: var(--teal);
+  background: var(--surface-selected);
+}
+.dd-list strong {
+  color: var(--teal);
+}
+#dailyDesk [hidden] {
+  display: none;
+}
+#dailyDesk textarea {
+  font-size: clamp(18px, 2vw, 24px);
+  padding: 16px;
+  line-height: 1.55;
+  resize: vertical;
+}
+#dailyDesk kbd {
+  margin-left: 4px;
+  font: inherit;
+  font-size: 12px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: 1px 4px;
+}
+#dailyDesk input[type='checkbox'] {
+  width: 17px;
+  height: 17px;
+  min-height: 0;
+  accent-color: var(--teal);
+}
+#dailyDesk label {
+  font-size: 14px;
+}
+.dd-script {
+  display: grid;
+  gap: 6px;
+}
+#dailyDesk .dd-script button {
+  white-space: normal;
+  text-align: left;
+  justify-content: start;
+  line-height: 1.5;
+}
+#ddFeedback:not(:empty) {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-left: 3px solid var(--teal);
+  background: var(--surface-raised);
+  overflow-wrap: anywhere;
+}
+.dd-diff {
+  font-size: 20px;
+  line-height: 1.7;
+  color: var(--teal);
+}
+.dd-diff mark {
+  color: var(--ink);
+  background: none;
+  text-decoration: underline #da942e 3px;
+  text-underline-offset: 5px;
+}
+@media (max-width: 900px) {
+  .dd-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .dd-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dd-player {
+    flex-wrap: wrap;
+  }
+  #dailyDesk audio {
+    flex-basis: 100%;
+    order: -1;
+  }
+  #dailyDesk .s-btn {
+    width: auto;
+    min-height: 44px;
+  }
+  #dailyDesk summary {
+    font-size: 15px;
+    flex-wrap: wrap;
+  }
+  .dd-head .s-row {
+    gap: 6px;
+  }
+}

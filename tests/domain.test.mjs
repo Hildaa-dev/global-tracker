@@ -47,7 +47,7 @@ test('One missing word does not shift the rest of the dictation', () => {
     miss: [1],
     extra: ['at'],
   });
-  assert.deepEqual(compareTranscript('very very good', 'very good').miss, [0]);
+  assert.deepEqual(compareTranscript('very very good', 'very good').miss, [1]);
 });
 test('Review follows the original cycle, then closes', () => {
   let card = { step: 0 };
@@ -72,4 +72,11 @@ test('Overdue and forgotten cards never schedule another review today', () => {
     step: 1,
     due: '2027-01-01',
   });
+});
+test('A repeated word fills the earliest valid position without moving later matches', () => {
+  const line = 'in my hometown in England';
+  assert.deepEqual(compareTranscript(line, 'in').miss, [1, 2, 3, 4]);
+  assert.deepEqual(compareTranscript(line, 'in in').miss, [1, 2, 4]);
+  assert.deepEqual(compareTranscript(line, 'my hometown in England').miss, [0]);
+  assert.deepEqual(compareTranscript(line, line).miss, []);
 });

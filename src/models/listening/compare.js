@@ -11,30 +11,31 @@ function compareTranscript(reference, response) {
     { length: expected.length + 1 },
     () => new Uint16Array(actual.length + 1),
   );
-  for (let i = 1; i <= expected.length; i++) {
-    for (let j = 1; j <= actual.length; j++) {
+  // Use suffix lengths so repeated tokens are matched from the start of the answer.
+  for (let i = expected.length - 1; i >= 0; i--) {
+    for (let j = actual.length - 1; j >= 0; j--) {
       lengths[i][j] =
-        expected[i - 1] === actual[j - 1]
-          ? lengths[i - 1][j - 1] + 1
-          : Math.max(lengths[i - 1][j], lengths[i][j - 1]);
+        expected[i] === actual[j]
+          ? 1 + lengths[i + 1][j + 1]
+          : Math.max(lengths[i + 1][j], lengths[i][j + 1]);
     }
   }
   const miss = [],
     extra = [];
-  let i = expected.length,
-    j = actual.length;
-  const hits = lengths[i][j];
-  while (i || j) {
-    if (i && j && expected[i - 1] === actual[j - 1]) {
-      i--;
-      j--;
-    } else if (i && (!j || lengths[i - 1][j] >= lengths[i][j - 1])) {
-      miss.push(--i);
-    } else {
-      extra.push(actual[--j]);
-    }
+  let i = 0,
+    j = 0;
+  while (i < expected.length || j < actual.length) {
+    if (i < expected.length && expected[i] === actual[j]) {
+      i++;
+      j++;
+    } else if (
+      j < actual.length &&
+      (i === expected.length || lengths[i][j + 1] >= lengths[i + 1][j])
+    )
+      extra.push(actual[j++]);
+    else miss.push(i++);
   }
-  return { hits, n: expected.length, miss: miss.reverse(), extra: extra.reverse() };
+  return { hits: lengths[0][0], n: expected.length, miss, extra };
 }
 
 export { compareTranscript, tokenize };

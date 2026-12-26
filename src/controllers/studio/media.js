@@ -1,3 +1,4 @@
+import { attachDaily, clearDaily } from './daily.js';
 import { attachLab, clearLab } from './lab.js';
 import { save } from '../core/store.js';
 import { quota } from '../../models/studio/quota.js';
@@ -47,12 +48,14 @@ function pause() {
   $('#sVideo')?.pause();
 }
 export function clearMedia() {
+  clearDaily();
   clearLab();
   generation++;
   pause();
   stop();
 }
 export function attachMedia() {
+  attachDaily();
   attachLab();
   const v = $('#sVideo');
   screen.recordMode = v ? 'shadow' : 'voice';
