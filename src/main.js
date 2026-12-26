@@ -1,3 +1,4 @@
+import {initLab} from './controllers/studio/lab.js';
 import { initYouTube } from './controllers/studio/youtube.js';
 import { initTheme } from './controllers/studio/theme.js';
 import { initStudio } from './controllers/studio/events.js';
@@ -83,6 +84,7 @@ function startApp() {
   initLearningEvents();
   initStudio();
   initYouTube();
+  initLab();
   initTheme();
   startDailyTracking();
   save(false);

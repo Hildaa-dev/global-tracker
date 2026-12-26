@@ -1,3 +1,5 @@
+import { lab } from '../../models/studio/lab.js';
+import { labView } from './lab.js';
 import { youtubeState } from '../../models/studio/youtube.js';
 import { listeningTabs, youtubeView } from './youtube.js';
 import { screen, studio } from '../../models/studio/state.js';
@@ -21,6 +23,7 @@ function recorder(auto = false) {
  ${media.recording && media.owner === owner() ? `<audio controls src="${media.url}"></audio><a download="latihan.${media.recording.type.includes('mp4') ? 'mp4' : 'webm'}" href="${media.url}">Unduh rekaman</a>` : ''}</div>`;
 }
 export function listeningView() {
+  if (lab().mode !== 'archive') return labView(listeningTabs());
   if (youtubeState().enabled) return youtubeView();
   const d = draft(),
     [start, end, text] = segment(),

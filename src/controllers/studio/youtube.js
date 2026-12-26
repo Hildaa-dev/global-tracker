@@ -1,3 +1,4 @@
+import { lab } from '../../models/studio/lab.js';
 import {
   playlist,
   openLesson,
@@ -124,6 +125,7 @@ export function initYouTube() {
         break;
       }
       case 'mode':
+        lab().mode = 'archive';
         state.enabled = value === 'youtube';
         break;
       case 'add':

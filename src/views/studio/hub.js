@@ -1,3 +1,5 @@
+const format = new Intl.NumberFormat('id-ID', { maximumFractionDigits: 1 });
+const percent = (score) => format.format(Number(score)) + '%';
 import { dueTexts } from '../../models/studio/writing.js';
 import { current, latest, planDay, scheduled, studio } from '../../models/studio/state.js';
 import { studyUI } from '../../models/core/runtime.js';
@@ -13,7 +15,7 @@ const skills = [
   ],
   [
     7,
-    'Dikte lewat video',
+    'Dikte dan shadowing',
     'Dengar dan tulis satu segmen',
     'M3 15v-3a9 9 0 0118 0v3M3 13h4v7H5q-2 0-2-2zM21 13h-4v7h2q2 0 2-2z',
   ],
@@ -68,7 +70,7 @@ export function home(total, saved) {
  <div class="s-grid">${skills
    .map(([id, description, , path]) => {
      const last = latest(id);
-     return `<button data-studio="pane" data-val="${id}" class="s-tile"><i>${icon(path)}</i><strong>${id === 0 ? 'Vocabulary Bank' : skillNames[id]}</strong><span>${description}</span><small>${last ? esc(last.date) + (last.score == null ? ' · Tercatat' : ' · ' + last.score + '%') : 'Belum mulai'}</small></button>`;
+     return `<button data-studio="pane" data-val="${id}" class="s-tile"><i>${icon(path)}</i><strong>${id === 0 ? 'Vocabulary Bank' : skillNames[id]}</strong><span>${description}</span><small>${last ? esc(last.date) + (last.score == null ? ' · Tercatat' : ' · ' + percent(last.score)) : 'Belum mulai'}</small></button>`;
    })
    .join('')}</div>${logView()}`;
 }
@@ -80,7 +82,7 @@ export function logView() {
    .slice(0, 25)
    .map(
      (r) =>
-       `<p>${esc(r.date)} · ${esc(skillNames[r.skill])} · ${esc(r.detail)} ${r.score == null ? '' : '· ' + r.score + '%'}</p>`,
+       `<p>${esc(r.date)} · ${esc(skillNames[r.skill])} · ${esc(r.detail)} ${r.score == null ? '' : '· ' + percent(r.score)}</p>`,
    )
    .join('')}
  <small>25 aktivitas terbaru. Persentase latihan tidak setara dengan band IELTS.</small></details>`;

@@ -53,7 +53,10 @@ function passageHtml(s) {
   return s.passage
     ? '<div class="card passage"><h2>Bacaan</h2>' +
         s.passage
-          .map(([label, p]) => '<p><strong>' + label + '</strong> ' + esc(p) + '</p>')
+          .map(
+            ([label, p]) =>
+              '<div class="reading-row"><span>' + esc(label) + '</span><p>' + esc(p) + '</p></div>',
+          )
           .join('') +
         '</div>'
     : '';

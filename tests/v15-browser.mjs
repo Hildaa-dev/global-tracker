@@ -56,6 +56,7 @@ try {
     );
   await click('.v14-start [data-tab=lab9]');
   await pane(7);
+  await click('[data-youtube=mode][data-value=youtube]');
   for (const level of ['B2', 'C1', 'C2', 'B1']) {
     await click('[data-youtube=level][data-value="' + level + '"]');
     assert.equal(await page.locator('#ytSelect option').count(), 20);

@@ -1,3 +1,4 @@
+import { attachLab, clearLab } from './lab.js';
 import { save } from '../core/store.js';
 import { quota } from '../../models/studio/quota.js';
 import fieldwork from '../../../public/audio/fieldwork.mp3';
@@ -46,11 +47,13 @@ function pause() {
   $('#sVideo')?.pause();
 }
 export function clearMedia() {
+  clearLab();
   generation++;
   pause();
   stop();
 }
 export function attachMedia() {
+  attachLab();
   const v = $('#sVideo');
   screen.recordMode = v ? 'shadow' : 'voice';
   if (!$('#sRecTime') || media.owner !== owner()) discard();

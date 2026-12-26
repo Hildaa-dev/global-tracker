@@ -95,6 +95,7 @@ try {
   await click('.breadcrumb-home');
   await click('.v14-start [data-tab=lab9]');
   await pane(7);
+  await click('[data-youtube=mode][data-value=youtube]');
   assert.match(await page.locator('#ytPlayer').getAttribute('src'), /youtube-nocookie\.com\/embed/);
   assert.ok((await page.locator('#ytSelect option').count()) >= 18);
   await click('[data-youtube=free]');

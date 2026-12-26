@@ -1,3 +1,4 @@
+import { lab } from '../../models/studio/lab.js';
 import {
   levels,
   playlist,
@@ -23,8 +24,9 @@ function action(label, key, value = '', main = false) {
 export function listeningTabs() {
   const active = youtubeState().enabled;
   return `<div class="s-row yt-tabs" aria-label="Sumber latihan Listening">
-    ${action('Dikte bawaan', 'mode', 'local', !active)}
-    ${action('Video YouTube', 'mode', 'youtube', active)}
+    ${['dict', 'shadow'].map((m, i) => `<button type="button" data-lab="mode" data-value="${m}" class="s-btn ${lab().mode === m ? 'main' : ''}">${i ? 'Shadowing' : 'Dikte'}</button>`).join('')}
+    ${action('Dikte bawaan', 'mode', 'local', lab().mode === 'archive' && !active)}
+    ${action('Arsip video', 'mode', 'youtube', lab().mode === 'archive' && active)}
   </div>`;
 }
 export function youtubeView() {
@@ -86,7 +88,7 @@ export function youtubeView() {
       </div>
       <div class="s-side">
         <span class="s-kicker">LATIHAN LISTENING</span>
-        ${level&&ready?'<small>'+({B1:'Dengar dua kali. Tangkap kata kerja dulu, lalu lengkapi kalimat.',B2:'Tangkap frasa yang terdengar menyambung. Ulang sekali untuk cek detail.',C1:'Tulis dalam sekali putar. Setelah memeriksa, parafrasekan inti ucapan di catatan.',C2:'Dikte sekali putar dengan kecepatan asli. Di catatan, jelaskan nuansa atau asumsi pembicara lalu tulis ulang dengan ragam berbeda.'})[level]+'</small>':''}
+        ${level && ready ? '<small>' + { B1: 'Dengar dua kali. Tangkap kata kerja dulu, lalu lengkapi kalimat.', B2: 'Tangkap frasa yang terdengar menyambung. Ulang sekali untuk cek detail.', C1: 'Tulis dalam sekali putar. Setelah memeriksa, parafrasekan inti ucapan di catatan.', C2: 'Dikte sekali putar dengan kecepatan asli. Di catatan, jelaskan nuansa atau asumsi pembicara lalu tulis ulang dengan ragam berbeda.' }[level] + '</small>' : ''}
         <h3>${esc(timeLabel(range.start))}${range.end == null ? ' – akhir video' : ' – ' + esc(timeLabel(range.end))}</h3>
         ${ready ? '<p>' + (cue.opening ? 'Tulis ucapan pembicara pertama saja, lalu jeda. Pemutar menyediakan satu menit pembuka.' : 'Tulis cuplikan ' + cue.from + '–' + cue.to + ' detik. Abaikan bunyi tambahan akibat pembulatan pemutar.') + '</p>' : '<p>' + esc(video.task) + '</p>' + action('Buka dikte siap pakai', 'guided')}
 
