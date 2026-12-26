@@ -59,15 +59,4 @@ function passageHtml(s) {
     : '';
 }
 
-function basicAudioControls(s, d) {
-  return (
-    '<div class="card section"><h2>Audio Listening</h2><p class="subtitle">Audio sintetis dari teks original melalui text-to-speech perangkat. Baca soal sebelum memutar. Untuk simulasi, putar sekali.</p><div class="row" style="margin-top:12px">' +
-    action(d.plays ? 'Putar ulang audio' : 'Putar audio', 'paudio', 'primary') +
-    action('Hentikan', 'pstop') +
-    '<span id="audio-status" class="small muted">' +
-    d.plays +
-    ' kali diputar</span></div><p class="small muted" style="margin-top:10px">Jika suara perangkat tidak tersedia, gunakan audio resmi dari Referensi. Transkrip latihan muncul sesudah pengumpulan jawaban.</p></div>'
-  );
-}
-
-export { basicAudioControls, passageHtml, practiceSummary };
+export { passageHtml, practiceSummary };

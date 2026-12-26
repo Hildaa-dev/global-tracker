@@ -1,3 +1,4 @@
+import { questionsView } from './questions.js';
 import { practiceSelection } from '../../models/core/runtime.js';
 import { wordCount } from '../../models/practice/scoring.js';
 import { draftFor, getSet } from '../../models/practice/session.js';
@@ -60,45 +61,7 @@ function practiceTest(s) {
             ? 'Choose the best answer.'
             : 'Answer in English. Follow the word limit for each item.',
         ) +
-        s.questions
-          .map(
-            (q, i) =>
-              '<fieldset class="question"><legend><span>' +
-              (i + 1) +
-              '.</span> ' +
-              esc(q.prompt) +
-              '</legend>' +
-              (q.options
-                ? '<div class="q-options">' +
-                  q.options
-                    .map(
-                      (o) =>
-                        '<label><input type="radio" name="q-' +
-                        i +
-                        '" data-answer="' +
-                        i +
-                        '" value="' +
-                        esc(o) +
-                        '" ' +
-                        (d.answers[i] === o ? 'checked' : '') +
-                        '> <span>' +
-                        esc(o) +
-                        '</span></label>',
-                    )
-                    .join('') +
-                  '</div>'
-                : '<input type="text" style="width:' +
-                  (q.answer?.[0]?.trim().split(/\s+/).length === 1 ? '16ch' : '32ch') +
-                  ';max-width:100%" aria-label="Jawaban soal ' +
-                  (i + 1) +
-                  '" data-answer="' +
-                  i +
-                  '" value="' +
-                  esc(d.answers[i] ?? '') +
-                  '" placeholder="Your answer" autocomplete="off">') +
-              '</fieldset>',
-          )
-          .join('') +
+        questionsView(s, d) +
         '</div></div></div>'
       : '<div class="card section"><h2>Prompt</h2>' +
         (s.prompt

@@ -1,4 +1,3 @@
-import { $ } from '../../views/shared/dom.js';
 import { practiceSelection, practiceUI, workspace } from '../../models/core/runtime.js';
 import {
   completeAttempt,
@@ -19,7 +18,7 @@ import { render } from '../core/controller.js';
 import { modal } from '../core/forms.js';
 import { go } from '../core/router.js';
 import { save } from '../core/store.js';
-import { shSpeak } from '../listening/dictation.js';
+import { playRecordingForSet, stopRecording } from './packs.js';
 import { stopPracticeAudio } from '../listening/player.js';
 import { studioAction } from './annotations.js';
 import { pausePracticeTimer, resumePracticeTimer } from './timer.js';
@@ -38,34 +37,6 @@ function startPractice(id) {
     top: 0,
     behavior: 'instant',
   });
-}
-
-function playPractice() {
-  const s = getSet(practiceSelection.activeSet),
-    d = draftFor(practiceSelection.activeSet);
-  if (!s?.audio) return;
-  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
-    toast('Audio perangkat tidak tersedia. Buka referensi Listening resmi.');
-    return;
-  }
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(s.audio);
-  u.lang = 'en-GB';
-  u.rate = s.level === 'Hard' ? 1 : 0.9;
-  const voice = window.speechSynthesis.getVoices().find((v) => v.lang === 'en-GB');
-  if (voice) u.voice = voice;
-  u.onstart = () => {
-    d.plays++;
-    save(false);
-    const e = $('#audio-status');
-    if (e) e.textContent = d.plays + ' kali diputar · sedang diputar';
-  };
-  u.onend = () => {
-    const e = $('#audio-status');
-    if (e) e.textContent = d.plays + ' kali diputar · selesai';
-  };
-  u.onerror = () => toast('Audio tidak dapat diputar. Coba suara perangkat atau referensi resmi.');
-  shSpeak(u, 0);
 }
 
 function submitPractice(id) {
@@ -186,10 +157,10 @@ function handlePracticeActions(a, id) {
       }
       break;
     case 'paudio':
-      playPractice();
+      playRecordingForSet();
       break;
     case 'pstop':
-      stopPracticeAudio();
+      stopRecording();
       break;
     case 'psubmit':
       submitPractice(id);

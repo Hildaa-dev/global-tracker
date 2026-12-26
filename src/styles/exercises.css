@@ -1,0 +1,119 @@
+/* Playback travels with each question, without an extra floating panel. */
+.listening-intro {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px 18px;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+  margin: 12px 0;
+}
+.listening-intro p {
+  margin: 4px 0;
+  color: var(--muted);
+}
+.listening-intro details {
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+.listening-intro .shsound label {
+  min-width: 0;
+  max-width: 100%;
+}
+.listening-intro summary {
+  color: var(--teal);
+  cursor: pointer;
+  padding: 8px;
+}
+.question .question-audio {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 0 0 12px;
+}
+.question .question-audio button {
+  width: auto;
+  min-height: 36px;
+  padding: 7px 12px;
+  font-size: 14px;
+  line-height: 1.25;
+  flex: none;
+}
+.question .question-audio button:first-child {
+  color: var(--teal);
+  background: var(--surface-selected);
+  border-color: transparent;
+}
+.question .question-audio.is-playing button:first-child {
+  background: #106b5d;
+  color: white;
+}
+.question-audio small {
+  font-size: 13px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.question:has(.question-audio) {
+  scroll-margin-block-start: 190px;
+}
+body .question.repeat-question {
+  margin: 0;
+  padding: 12px 0 14px;
+  border: 0;
+  min-inline-size: 0;
+}
+body .repeat-question + .repeat-question {
+  margin-top: 10px;
+}
+body .repeat-question legend {
+  padding: 0;
+  line-height: 1.5;
+}
+body .repeat-question .g7choice {
+  margin: 0;
+  min-height: 40px;
+  padding: 8px 12px;
+}
+body .repeat-question .g7choice + .g7choice {
+  margin-top: 5px;
+}
+body .repeat-question button {
+  margin: 0 6px 8px 0;
+}
+body .review-item {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid var(--border);
+  background: var(--paper);
+  border-radius: 12px;
+}
+body :not(.gt72-grid, .nGrid) > .review-item + .review-item {
+  margin-top: 10px;
+}
+body .review-item :is(p, details, .row) {
+  margin: 8px 0 0;
+}
+body .review-item .row {
+  gap: 8px;
+}
+body .gt72-grid,
+body .n9 .nGrid {
+  gap: 12px;
+  align-items: start;
+}
+@media (max-width: 740px), (max-height: 560px) {
+  body .practice-timer:has(~ div .listening-intro) {
+    position: static;
+  }
+  .question:has(.question-audio) {
+    scroll-margin-block-start: 80px;
+  }
+  .question .question-audio button {
+    min-height: 44px;
+  }
+}

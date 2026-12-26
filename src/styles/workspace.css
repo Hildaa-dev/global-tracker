@@ -1,0 +1,226 @@
+/* Shared surfaces, type and interaction states. */
+html:root {
+  --bg: light-dark(#f6f7f6, #101720);
+  --paper: light-dark(#fff, #19222e);
+  --surface-inset: light-dark(#f1f5f3, #141c26);
+  --surface-raised: light-dark(#fff, #202b39);
+  --border: light-dark(#d9e0de, #364455);
+  --ink: light-dark(#192927, #ebf0f4);
+  --muted: light-dark(#52645f, #b5c2d0);
+  --teal: light-dark(#09675d, #88ddc9);
+  --radius-panel: 14px;
+  --radius-control: 9px;
+  --radius: var(--radius-panel);
+  --glass-shadow: none;
+  --glass-edge: var(--border);
+  --page-space: clamp(15px, 2vw, 24px);
+}
+html[data-theme] body,
+html body {
+  background: var(--bg);
+  color: var(--ink);
+}
+body::before,
+body::after,
+.guide-hero::after,
+.studio .s-hero::before,
+.studio .s-hero::after {
+  display: none;
+}
+body
+  :is(
+    .sidebar,
+    .topbar,
+    .card,
+    .guide-hero,
+    .studio-shell,
+    .studio .s-hero,
+    .studio .s-paper,
+    .studio .s-tabs,
+    .road-hero,
+    .cl-hero,
+    dialog
+  ) {
+  background: var(--paper);
+  border-color: var(--border);
+  border-radius: var(--radius-panel);
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+body .sidebar,
+body .topbar {
+  border-radius: 0;
+}
+body .sidebar {
+  background: var(--surface-inset);
+}
+body .sidebar nav button {
+  box-shadow: none;
+  border-radius: 9px;
+}
+body .sidebar nav button.active {
+  background: var(--surface-selected);
+  color: var(--teal);
+}
+body .guide-hero,
+body .studio .s-hero {
+  padding: var(--page-space);
+  border: 1px solid var(--border);
+  gap: 20px;
+}
+body .guide-hero-main,
+body .guide-progress {
+  background: transparent;
+}
+body .guide-hero h2,
+body .studio .s-hero h1,
+body .page-head h1 {
+  color: var(--ink);
+  font-weight: 680;
+  line-height: 1.16;
+  letter-spacing: -0.03em;
+  font-size: clamp(24px, 3vw, 34px);
+  text-wrap: balance;
+}
+body .guide-hero p,
+body .studio .s-hero p {
+  color: var(--muted);
+  max-width: 64ch;
+  line-height: 1.55;
+}
+body .studio .s-hero .s-plan {
+  background: var(--surface-inset);
+  border: none;
+  border-radius: 10px;
+  padding: 16px;
+}
+body .studio .s-plan button {
+  min-height: 40px;
+  border-radius: 6px;
+  padding-inline: 5px;
+  color: var(--ink);
+}
+body .studio .s-plan button:hover {
+  background: var(--surface-selected);
+  color: var(--teal);
+}
+body :is(.guide-kicker, .overline, .s-kicker) {
+  letter-spacing: 0.06em;
+  color: var(--teal);
+}
+body .studio .s-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 12px;
+}
+body .studio .s-grid .s-tile {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  grid-template-rows: auto auto auto;
+  align-content: start;
+  align-items: center;
+  gap: 4px 12px;
+  text-align: left;
+  padding: 18px;
+  min-height: 0;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: none;
+  transform: none;
+}
+body .studio .s-grid .s-tile i {
+  grid-area: 1/1/3/2;
+  background: var(--surface-inset);
+  color: var(--teal);
+  border-radius: 9px;
+  width: 38px;
+  height: 38px;
+}
+body .studio .s-grid .s-tile strong {
+  grid-area: 1/2;
+  color: var(--ink);
+  font-size: 17px;
+}
+body .studio .s-grid .s-tile span {
+  grid-area: 2/2;
+  color: var(--muted);
+  font-size: 14px;
+}
+body .studio .s-grid .s-tile small {
+  grid-area: 3/2;
+  margin: 5px 0 0;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+  font-weight: 400;
+}
+body
+  :is(
+    .primary,
+    .secondary,
+    .studio .s-btn,
+    .tool-tile,
+    .role-option,
+    .gt42-plan-item,
+    .gt-coach-item,
+    .project
+  ) {
+  box-shadow: none;
+  border-radius: var(--radius-control);
+  background-image: none;
+}
+body .primary,
+body .studio .s-btn.main {
+  background: #106b5d;
+  color: white;
+  border-color: #106b5d;
+  box-shadow: none;
+}
+body .secondary,
+body .studio .s-btn:not(.main, .active, .s-ai) {
+  color: var(--ink);
+  background: var(--paper);
+  border-color: var(--border);
+}
+body :is(button, a, summary, input, select, textarea):focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 3px;
+}
+body :is(button, .s-btn, .tool-tile) {
+  transition:
+    background-color 120ms,
+    border-color 120ms,
+    color 120ms;
+}
+body button:active:not(:disabled) {
+  filter: brightness(0.93);
+}
+body :is(.s-paper, .card, .s-hero, .s-tile, .fc9, .page-head) {
+  animation: none;
+}
+@media (hover: hover) {
+  body .studio .s-grid .s-tile:hover,
+  body .secondary:hover {
+    border-color: var(--teal);
+    background: var(--surface-inset);
+  }
+  body .primary:hover,
+  body .studio .s-btn.main:hover {
+    background: #095649;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within,
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::after,
+  *::before {
+    transition-duration: 0s !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

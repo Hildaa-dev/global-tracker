@@ -1,3 +1,4 @@
+import { source } from '../../models/practice/explanations.js';
 import { practiceUI } from '../../models/core/runtime.js';
 import { nextReviewDate } from '../../models/learning/schedule.js';
 import {
@@ -135,14 +136,21 @@ function adaptiveQuiz(r) {
 
 function handleAdaptiveActions(a, id) {
   if (!a.startsWith('g7')) return false;
-  if (a === 'g7audio') {
-    const s = getSet(id);
-    if (!s?.audio || !window.speechSynthesis) {
+  if (a === 'g7stop') {
+    stopPracticeAudio();
+    return true;
+  }
+  if (a === 'g7clip' || a === 'g7audio') {
+    const [setId, index] = a === 'g7clip' ? JSON.parse(id) : [id];
+    const s = getSet(setId);
+    const q = s?.questions?.[index];
+    const text = q ? source(s, q).audio : s?.audio;
+    if (!text || !window.speechSynthesis) {
       toast('Audio tidak tersedia di perangkat ini.');
       return true;
     }
     stopPracticeAudio();
-    const u = new SpeechSynthesisUtterance(s.audio);
+    const u = new SpeechSynthesisUtterance(text);
     u.lang = 'en-GB';
     shSpeak(u, 0);
     return true;

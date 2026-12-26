@@ -1,52 +1,56 @@
-import { $ } from '../../views/shared/dom.js';
 import { practiceSelection } from '../../models/core/runtime.js';
-import { draftFor, getSet } from '../../models/practice/session.js';
+import { getSet, draftFor } from '../../models/practice/session.js';
+import { showPlayback } from '../../views/listening/questionAudio.js';
 import { toast } from '../../views/shared/ui.js';
 import { save } from '../core/store.js';
 import { shSpeak } from '../listening/dictation.js';
 import { stopPracticeAudio } from '../listening/player.js';
 
-function play(index) {
-  const s = getSet(practiceSelection.activeSet),
-    r = s?.recordings?.[index];
-  if (!r) return;
-  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
-    toast('Audio perangkat tidak tersedia. Gunakan sumber Listening resmi.');
+let generation = 0;
+export function stopRecording() {
+  generation++;
+  stopPracticeAudio();
+  showPlayback(null, 'Audio dihentikan');
+}
+
+export function playRecordingForSet(index = -1) {
+  const id = practiceSelection.activeSet;
+  const set = getSet(id);
+  const text = index === -1 ? set?.audio : set?.recordings?.[index]?.audio;
+  if (!text) return;
+  if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
+    toast('Suara perangkat tidak tersedia. Coba browser lain.');
     return;
   }
-  const d = draftFor(practiceSelection.activeSet),
-    id = practiceSelection.activeSet;
-  stopPracticeAudio();
-  const u = new SpeechSynthesisUtterance(r.audio);
+  stopRecording();
+  const token = generation;
+  const current = () => token === generation && practiceSelection.activeSet === id;
+  const draft = draftFor(id);
+  const u = new SpeechSynthesisUtterance(text);
   u.lang = 'en-GB';
-  u.rate = s.level === 'Hard' ? 1 : 0.9;
-  const v = window.speechSynthesis.getVoices().find((v) => v.lang === 'en-GB');
-  if (v) u.voice = v;
+  u.rate = set.level === 'Hard' ? 1 : 0.9;
+  const label = index === -1 ? 'Audio' : 'Rekaman ' + (index + 1);
+  showPlayback(index, label + ' · menyiapkan');
   u.onstart = () => {
-    if (id !== practiceSelection.activeSet) return;
-    d.plays = Number(d.plays || 0) + 1;
+    if (!current()) return;
+    draft.plays = Number(draft.plays || 0) + 1;
     save(false);
-    const e = $('#audio-status');
-    if (e) e.textContent = 'Recording ' + (index + 1) + ' · diputar';
+    showPlayback(index, label + ' · diputar');
   };
   u.onend = () => {
-    if (id !== practiceSelection.activeSet) return;
-    const e = $('#audio-status');
-    if (e) e.textContent = 'Recording ' + (index + 1) + ' · selesai';
+    if (current()) showPlayback(null, label + ' · selesai');
   };
-  u.onerror = () => {
-    if (id === practiceSelection.activeSet)
-      toast('Audio gagal diputar. Coba lagi atau gunakan sumber resmi.');
+  u.onerror = (e) => {
+    if (!current()) return;
+    showPlayback(null, 'Audio berhenti');
+    if (!['canceled', 'interrupted'].includes(e.error))
+      toast('Audio gagal diputar. Pilih suara lain.');
   };
-  shSpeak(u, index);
+  shSpeak(u, Math.max(0, index));
 }
 
-function handleRecordingActions(a, id) {
-  if (a === 'gt20-audio') {
-    play(Number(id));
-    return true;
-  }
-  return false;
+export function handleRecordingActions(action, id) {
+  if (action !== 'gt20-audio') return false;
+  playRecordingForSet(Number(id));
+  return true;
 }
-
-export { handleRecordingActions };

@@ -60,7 +60,7 @@ function renderSkillRow(r) {
     hit = r.all.reduce((s, z) => s + z.hits, 0);
   const late = r.all.filter((z) => z.retention).at(-1);
   return (
-    '<article>' +
+    '<article class="review-item">' +
     adaptiveCompare(r) +
     '<details><summary>Riwayat · ' +
     hit +

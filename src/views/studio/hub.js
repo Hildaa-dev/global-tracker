@@ -20,7 +20,7 @@ const skills = [
   [
     8,
     'Latihan dua arah',
-    'Kirim satu jawaban',
+    'Rekam satu jawaban',
     'M9 5a3 3 0 016 0v7a3 3 0 01-6 0zM5 10v2a7 7 0 0014 0v-2M12 19v3M9 22h6',
   ],
   [
@@ -29,7 +29,12 @@ const skills = [
     'Tulis tiga kalimat',
     'M4 16L17 3q1-1 2 0l2 2q1 1 0 2L8 20l-5 1zM15 5l4 4M13 21h8',
   ],
-  [0, 'Kartu, idiom dan kuis', 'Coba satu soal recall', 'M8 4h13v15H8zM4 8H3v14h13M11 9h7M11 13h4'],
+  [
+    0,
+    'Kartu, idiom dan kuis',
+    'Ingat kembali satu kata',
+    'M8 4h13v15H8zM4 8H3v14h13M11 9h7M11 13h4',
+  ],
   [
     10,
     'Rangkuman dan latihan',
@@ -42,7 +47,7 @@ function icon(path) {
 }
 export function studioHeader() {
   const id = studyUI.activePane;
-  return `<div class="s-top">${id === 5 ? '<span class="s-kicker">IELTS ACADEMIC · V14</span>' : goButton('Ruang IELTS', 5)}<div data-studio-status>${usageControl()}</div></div>
+  return `<div class="s-top">${id === 5 ? '<span class="s-kicker">IELTS Academic</span>' : goButton('Ruang IELTS', 5)}<div data-studio-status>${usageControl()}</div></div>
  <div role="status" id="sFeedback" hidden></div>
  ${id === 5 ? '' : `<nav class="s-row s-tabs" aria-label="Pilih keterampilan">${skills.map(([n]) => goButton(n === 0 ? 'Vocabulary Bank' : skillNames[n], n, id === n ? 'main' : '')).join('')}</nav>`}`;
 }
@@ -52,14 +57,14 @@ export function home(total, saved) {
     first = plan.find((id) => !current()[id]);
   const due = scheduled().length + dueTexts().length;
   return `<div class="s-hero"><div>
- <span class="s-kicker">Dari B1 menuju band 8.0</span>
+ <span class="s-kicker">Target band 8.0</span>
  <h1>${done === 3 ? 'Fokus hari ini selesai.' : 'Ruang IELTS'}</h1>
- <p>Listening dan Grammar dulu. Satu fokus tambahan menyesuaikan hasil latihan lo.</p>
+ <p>${first === undefined ? 'Semua latihan hari ini sudah tercatat.' : 'Berikutnya · ' + skills.find(([id]) => id === first)[2] + '.'}</p>
  ${row(goButton(done === 3 ? 'Lihat progres' : 'Mulai ' + skillNames[first], first ?? 2, 'main'), goButton('Review · ' + total, 1))}
  ${due ? goButton(due + ' materi perlu diulang', scheduled().length ? 10 : 9) : ''}
  </div><div class="s-plan"><strong>Fokus hari ini <span>${done} / 3</span></strong>${meter(done, 3)}
  ${plan.map((id) => `<button data-studio="pane" data-val="${id}" class="${current()[id] ? 'done' : ''}"><i>${current()[id] ? '✓' : ''}</i>${skills.find((r) => r[0] === id)[2]}</button>`).join('')}</div></div>
- <div class="s-top"><h2>Pilih ruang latihan</h2><small>${saved} kata tersimpan</small></div>
+ <div class="s-top"><h2>Latihan per keterampilan</h2><small>${saved} kata tersimpan</small></div>
  <div class="s-grid">${skills
    .map(([id, description, , path]) => {
      const last = latest(id);

@@ -1,5 +1,5 @@
 import { preferredVoice, shVoices } from '../../models/listening/playback.js';
-import { practiceWithDrafts, recordingControls } from '../practice/packs.js';
+import { practiceWithDrafts } from '../practice/packs.js';
 import { shBtn } from '../scholarships/hub.js';
 import { option } from '../shared/ui.js';
 
@@ -33,7 +33,8 @@ function shAudioControls() {
 }
 
 function audioHtml(s, d) {
-  return recordingControls(s, d).replace('</h2>', '</h2>' + shAudioControls());
+  return `<div class="listening-intro"><div><strong>Listening</strong><p>Tekan Putar di soal mana pun untuk mendengar ${s.recordings?.length ? 'rekaman kelompoknya' : 'seluruh rekaman'}. Audio memakai suara sintetis.</p>
+ <small id="audio-status" role="status">${Number(d.plays || 0)} kali diputar</small></div>
+ <details><summary>Atur suara</summary>${shAudioControls()}</details></div>`;
 }
-
 export { audioHtml, practiceBank, shOptions };

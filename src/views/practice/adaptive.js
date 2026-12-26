@@ -89,7 +89,7 @@ function adaptiveStats(rows) {
     rows
       .map(
         (r) =>
-          '<div class="gt-coach-item">' +
+          '<div class="gt-coach-item review-item">' +
           adaptiveCompare(r) +
           (!r.t.runs.length
             ? '<span class="gt72-empty">Belum ada tes ulang</span>'
@@ -176,7 +176,7 @@ function adaptiveHome() {
   ][m];
   const key = focus ? encodeURIComponent(focus.k) : 'awal';
   return (
-    '<section class="card section g7home"><div class="between"><h2>Fokus hari ini <small style="font-size:12px;font-weight:500">V7.2</small></h2><strong>' +
+    '<section class="card section g7home"><div class="between"><h2>Fokus hari ini </h2><strong>' +
     (times.reduce((a, b) => a + b, 0) + [5, 15, 30][m]) +
     ' menit</strong></div><div class="row">' +
     ['Ringan', 'Normal', 'Intensif']
@@ -237,8 +237,8 @@ function priority(a, s) {
 function renderAdaptiveQuizContent(qs) {
   return qs
     .map(
-      ({ s, q }, i) =>
-        '<fieldset class="question"><legend>' +
+      ({ s, q, i: originalIndex }, i) =>
+        '<fieldset class="question repeat-question"><legend>' +
         (i + 1) +
         '. ' +
         esc(q.prompt) +
@@ -246,7 +246,9 @@ function renderAdaptiveQuizContent(qs) {
         (s.passage
           ? passageHtml(s)
           : s.audio
-            ? action('Putar audio', 'g7audio', 'secondary', s.id)
+            ? '<div class="question-audio"><button type="button" class="secondary" data-action="g7clip" data-id="' +
+              esc(JSON.stringify([s.id, originalIndex])) +
+              '">▶ Putar</button><button type="button" class="secondary" data-action="g7stop">Stop</button></div>'
             : '') +
         (q.options
           ? q.options
@@ -284,7 +286,7 @@ function renderAdaptiveReview(qs, ok, d) {
   return qs
     .map(
       ({ s, q, i }, j) =>
-        '<div class="gt-coach-item"><strong>' +
+        '<div class="gt-coach-item review-item"><strong>' +
         (ok[j] ? '✓ ' : '✗ ') +
         esc(q.prompt) +
         '</strong><p>Lo memilih ' +
